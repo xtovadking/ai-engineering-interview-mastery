@@ -12,7 +12,16 @@ def benchmark(variant):
     model=merged_model();t=tokenizer_for_model()
     if any(p.dtype != torch.float32 for p in model.parameters()):
         raise RuntimeError("CPU dynamic quantization requires an FP32 merged model")
-    if variant=="int8":
+    manifest=json.loads((ADAPTER/"eaep_manifest.json").read_text())
+    stabilization=manifest.get("training_profile")=="stabilization-v1"
+    rows=[r for r in load_rows() if r["split"]=="test"]
+    v=[r for r in load_rows() if r["split"]=="validation"]
+    selected_names=[];trials=[]
+    if variant=="int8" and stabilization:
+        from eaep.optimization.selective_quantization import choose_on_validation
+        policy=json.loads(Path("eaep/optimization/release_policy.json").read_text())
+        model,selected_names,trials=choose_on_validation(model,t,v,evaluate,policy)
+    elif variant=="int8":
         quantize_dynamic(model.model,{nn.Linear},dtype=torch.qint8,inplace=True)
     quantized_layers = sum(isinstance(m, torch.ao.nn.quantized.dynamic.Linear) for m in model.modules())
     if (variant == "int8") != (quantized_layers > 0):
@@ -36,12 +45,16 @@ def benchmark(variant):
     report=dict(variant=variant,scope="reconstructed_cpu_fixture",input_dtype="float32",quantized_linear_layers=quantized_layers,heldout=evaluate(model,t,rows),validation=evaluate(model,t,v),batch1_cached_p95_ms=one[-1],timings_ms=timings,generated_tokens=tokens,throughput_tokens_per_second=tokens/(sum(ms for _,ms in timings)/1000),serialized_state_bytes=b.tell(),cached_uncached_agree=agreement,production_approved=False)
     manifest=json.loads((ADAPTER/"eaep_manifest.json").read_text())
     report["training_profile"]=manifest.get("training_profile","original-v1")
+    report["quantized_module_names"]=selected_names
+    report["validation_quantization_trials"]=trials
     report["adapter_manifest_sha256"]=__import__("hashlib").sha256((ADAPTER/"eaep_manifest.json").read_bytes()).hexdigest()
     if report["training_profile"]=="stabilization-v1":
         from eaep.optimization.stability_data import stabilization_splits, data_identity
         if manifest["stability_data_sha256"]!=data_identity():
             raise ValueError("Stabilization dataset identity mismatch")
-        report["stability_holdout"]=evaluate(model,t,stabilization_splits(load_rows())["stability_holdout"])
+        splits=stabilization_splits(load_rows())
+        report["stability_holdout"]=evaluate(model,t,splits["stability_holdout"])
+        report["final_holdout"]=evaluate(model,t,splits["final_holdout"])
         report["stability_data_sha256"]=data_identity()
     report["batch1_cached_p50_ms"]=statistics.median(one)
     report["runtime"]={"platform":platform.platform(),"machine":platform.machine(),"python":sys.version.split()[0],"torch":torch.__version__,"cpu_threads":torch.get_num_threads(),"logical_cpus":os.cpu_count()}

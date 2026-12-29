@@ -25,7 +25,13 @@ def demo():
             model=merged_model();t=tokenizer_for_model()
             if report["active"]=="int8":
                 import torch
-                torch.ao.quantization.quantize_dynamic(model.model,{torch.nn.Linear},dtype=torch.qint8,inplace=True)
+                from pathlib import Path
+                evidence=json.loads(Path("reports/benchmark_int8.json").read_text())
+                if evidence.get("training_profile")=="stabilization-v1":
+                    from eaep.optimization.selective_quantization import apply_selected
+                    model=apply_selected(model,evidence["quantized_module_names"])
+                else:
+                    torch.ao.quantization.quantize_dynamic(model.model,{torch.nn.Linear},dtype=torch.qint8,inplace=True)
             scorer=lambda text:score(model,t,{"text":text})
         except Exception:pass
     return route_ticket(ticket,report,scorer)

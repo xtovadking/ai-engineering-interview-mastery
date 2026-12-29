@@ -68,5 +68,19 @@
     "rows": 20,
     "origin": "new synthetic held-out checks fixed before inference; not independently human-labeled",
     "existing_manifest": "judge_stability_holdout.manifest.json"
+  },
+  {
+    "file": "adaptation_final_holdout.jsonl",
+    "sha256": "7ce099ee86e1dd76074954ac72e7c59d2a49ade753827905bf9fe72543b7ac67",
+    "rows": 12,
+    "origin": "original synthetic final holdout fixed before second candidate execution; not independent human-labeled",
+    "existing_manifest": "adaptation_final_holdout.manifest.json"
+  },
+  {
+    "file": "judge_final_holdout.jsonl",
+    "sha256": "89dbb7f33fbdd70b98999b8817106fa2ff25dffe68e20ea75fbf61908e40dd2a",
+    "rows": 16,
+    "origin": "original synthetic final checks fixed before consensus model inference; not independent human annotation",
+    "existing_manifest": "judge_final_holdout.manifest.json"
   }
 ]

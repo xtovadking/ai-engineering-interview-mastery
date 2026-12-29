@@ -36,10 +36,13 @@ def assess():
                 or training.get("stability_data_sha256")!=data_identity()
                 or r.get("adapter_manifest_sha256")!=hashlib.sha256(Path("reports/adaptation.json").read_bytes()).hexdigest()):
                 reasons.append("stabilization_evidence_identity_mismatch")
-            if "stability_holdout" not in r or "stability_holdout" not in training["baseline"]:
-                reasons.append("missing_stability_holdout")
-            else:
-                reasons.extend("stability_"+x for x in heldout_reasons(r["stability_holdout"],training["baseline"]["stability_holdout"],policy))
+            for split in ("stability_holdout","final_holdout"):
+                if split not in r or split not in training["baseline"]:
+                    reasons.append("missing_"+split)
+                else:
+                    reasons.extend(split+"_"+x for x in heldout_reasons(r[split],training["baseline"][split],policy))
+            if variant=="int8" and not r.get("quantized_module_names"):
+                reasons.append("missing_selective_quantization_manifest")
         if r["validation"]["accuracy"]<policy["validation_accuracy_floor"]:reasons.append("validation_below_floor")
         if r["batch1_cached_p95_ms"]>policy["batch1_cached_p95_ms_ceiling"]:reasons.append("latency_above_ceiling")
         if not r["cached_uncached_agree"]:reasons.append("cached_uncached_token_disagreement")

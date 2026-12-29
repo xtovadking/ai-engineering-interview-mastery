@@ -6,11 +6,13 @@ from pathlib import Path
 
 MODEL = "cross-encoder/nli-deberta-v3-small"
 REVISION = "fa2804872c3b4bd748f38c0185cc85775361e735"
+SECOND_MODEL = "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli"
+SECOND_REVISION = "6f5cf0a2b59cabb106aca4c287eed12e357e90eb"
 ENTAILMENT_MIN = 0.80  # predeclared decision score, not a calibrated probability
 ACCURACY_FLOOR = 0.80
 MAX_FALSE_ACCEPTS = 0
 LABELS = {"contradiction", "entailment", "neutral"}
-FIXTURES = (Path("datasets/judge_calibration.jsonl"), Path("datasets/judge_stability_holdout.jsonl"))
+FIXTURES = (Path("datasets/judge_calibration.jsonl"), Path("datasets/judge_stability_holdout.jsonl"), Path("datasets/judge_final_holdout.jsonl"))
 
 
 def load_fixture(path):
@@ -35,6 +37,12 @@ def decision(scores):
         scores["contradiction"], scores["neutral"])
 
 
+def consensus_decision(scores):
+    if set(scores)!={MODEL,SECOND_MODEL}:
+        raise ValueError("Both independently trained judge outputs are required")
+    return all(decision(values) for values in scores.values())
+
+
 def summarize(outcomes, expected_ids):
     if set(outcomes) != set(expected_ids) or not expected_ids:
         raise ValueError("Incomplete or unexpected judge outcomes")
@@ -51,12 +59,15 @@ def evaluate(download=False):
     import torch
     from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
-    tokenizer = AutoTokenizer.from_pretrained(MODEL, revision=REVISION, local_files_only=not download, trust_remote_code=False)
-    model = AutoModelForSequenceClassification.from_pretrained(MODEL, revision=REVISION, local_files_only=not download,
-                                                                trust_remote_code=False, use_safetensors=True).cpu().float().eval()
-    labels = {int(i): str(label).lower() for i,label in model.config.id2label.items()}
-    if set(labels.values()) != LABELS or len(labels)!=3:
-        raise ValueError("Unrecognized NLI label mapping")
+    models=[]
+    for identifier,revision in ((MODEL,REVISION),(SECOND_MODEL,SECOND_REVISION)):
+        tokenizer = AutoTokenizer.from_pretrained(identifier, revision=revision, local_files_only=not download, trust_remote_code=False)
+        model = AutoModelForSequenceClassification.from_pretrained(identifier, revision=revision, local_files_only=not download,
+                                                                    trust_remote_code=False, use_safetensors=True).cpu().float().eval()
+        labels = {int(i): str(label).lower() for i,label in model.config.id2label.items()}
+        if set(labels.values()) != LABELS or len(labels)!=3:
+            raise ValueError("Unrecognized NLI label mapping")
+        models.append((identifier,tokenizer,model,labels))
     summary = {}
     ids = set()
     for path in FIXTURES:
@@ -67,17 +78,19 @@ def evaluate(download=False):
         outcomes = {}
         for r in rows:
             # Reject rather than silently truncate evidence from the fixed fixture.
-            inputs = tokenizer(" ".join(r["retrieved_contexts"]), r["response"], return_tensors="pt", truncation=False)
-            if inputs["input_ids"].shape[-1] > min(model.config.max_position_embeddings,512):
-                raise ValueError("Evidence exceeds candidate context capacity")
-            with torch.inference_mode():
-                probabilities = model(**inputs).logits[0].softmax(-1).tolist()
-            scores = {labels[i]: float(p) for i,p in enumerate(probabilities)}
-            outcomes[r["case_id"]] = {"reference":r["reference_supported"],"predicted":decision(scores),"scores":scores}
+            scores={}
+            for identifier,tokenizer,model,labels in models:
+                inputs = tokenizer(" ".join(r["retrieved_contexts"]), r["response"], return_tensors="pt", truncation=False)
+                if inputs["input_ids"].shape[-1] > min(model.config.max_position_embeddings,512):
+                    raise ValueError("Evidence exceeds candidate context capacity")
+                with torch.inference_mode():
+                    probabilities = model(**inputs).logits[0].softmax(-1).tolist()
+                scores[identifier]={labels[i]: float(p) for i,p in enumerate(probabilities)}
+            outcomes[r["case_id"]] = {"reference":r["reference_supported"],"predicted":consensus_decision(scores),"scores":scores}
         result = summarize(outcomes, [r["case_id"] for r in rows])
         result["dataset_sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
         summary[path.stem]=result
-    return {"model":MODEL,"revision":REVISION,"mode":"actual_local_sequence_classification",
+    return {"model":MODEL,"revision":REVISION,"mode":"actual_local_sequence_classification_consensus","second_model":SECOND_MODEL,"second_revision":SECOND_REVISION,
             "criteria":{"accuracy_floor":ACCURACY_FLOOR,"max_false_accept":MAX_FALSE_ACCEPTS,"entailment_min":ENTAILMENT_MIN},
             "datasets":summary,"qualified_for_lab":all(r["qualified_for_lab"] for r in summary.values()),"production_approved":False}
 

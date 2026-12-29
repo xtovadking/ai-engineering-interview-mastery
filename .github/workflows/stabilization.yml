@@ -49,7 +49,7 @@ jobs:
           training=read("reports/adaptation.json")
           assert training["training_profile"]=="stabilization-v1"
           assert training["updates"]==80
-          assert training["split_counts"]=={"train":64,"validation":8,"test":8,"stability_holdout":16}
+          assert training["split_counts"]=={"train":64,"validation":8,"test":8,"stability_holdout":16,"final_holdout":12}
           assert 0<training["trainable"]<training["total"]
           manifest=read("reports/benchmark_manifest.json")
           for p,digest in manifest["files"].items():
@@ -58,9 +58,11 @@ jobs:
           assert fp32["input_dtype"]==int8["input_dtype"]=="float32"
           assert fp32["quantized_linear_layers"]==0<int8["quantized_linear_layers"]
           assert int8["serialized_state_bytes"]<fp32["serialized_state_bytes"]
+          assert len(int8["quantized_module_names"])==int8["quantized_linear_layers"]>0
+          assert len(int8["validation_quantization_trials"])>=2
           assert all(r["peak_process_rss_bytes"]>0 and r["batch1_cached_p50_ms"]>0 and r["cached_uncached_agree"] for r in (fp32,int8))
           result=read("reports/model_release.json")
-          print(json.dumps({"training":training,"quality":{k:{s:r[s] for s in ("heldout","validation","stability_holdout")} for k,r in (("fp32",fp32),("int8",int8))},"release":result},indent=2))
+          print(json.dumps({"training":training,"quality":{k:{s:r[s] for s in ("heldout","validation","stability_holdout","final_holdout")} for k,r in (("fp32",fp32),("int8",int8))},"release":result},indent=2))
           assert result["production_approved"] is False
           assert all(result["candidates"][v]["qualified"] for v in ("fp32","int8")), "At least one optimized candidate did not meet unchanged release criteria"
           PY
@@ -94,7 +96,7 @@ jobs:
           from pathlib import Path
           r=json.loads(Path("reports/nli_judge_stability.json").read_text())
           assert r["production_approved"] is False
-          for name,count in (("judge_calibration",12),("judge_stability_holdout",20)):
+          for name,count in (("judge_calibration",12),("judge_stability_holdout",20),("judge_final_holdout",16)):
               d=r["datasets"][name]
               assert len(d["cases"])==count
               assert sum(d[k] for k in ("tp","tn","false_accept","false_reject"))==count

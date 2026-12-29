@@ -18,3 +18,5 @@ Reconstructed fixtures: datasets/adaptation.jsonl and datasets/eval_golden.jsonl
 - https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K/tree/1a25a446712ba5ee05982a381eed697ef9b435cf
 
 Stabilization candidate: cross-encoder/nli-deberta-v3-small, revision fa2804872c3b4bd748f38c0185cc85775361e735, Apache-2.0 as declared by the model card. Downloaded weights are not bundled; see STABILIZATION.md for limitations. Model card: https://huggingface.co/cross-encoder/nli-deberta-v3-small/tree/fa2804872c3b4bd748f38c0185cc85775361e735
+
+Second stabilization candidate optional cross-check model: MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli, revision 6f5cf0a2b59cabb106aca4c287eed12e357e90eb; MIT as declared in its model card. No weights bundled. https://huggingface.co/MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli/tree/6f5cf0a2b59cabb106aca4c287eed12e357e90eb
