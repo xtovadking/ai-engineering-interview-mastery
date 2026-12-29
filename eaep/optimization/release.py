@@ -36,13 +36,21 @@ def assess():
                 or training.get("stability_data_sha256")!=data_identity()
                 or r.get("adapter_manifest_sha256")!=hashlib.sha256(Path("reports/adaptation.json").read_bytes()).hexdigest()):
                 reasons.append("stabilization_evidence_identity_mismatch")
-            for split in ("stability_holdout","final_holdout"):
+            for split in ("stability_holdout","final_holdout","release_holdout"):
                 if split not in r or split not in training["baseline"]:
                     reasons.append("missing_"+split)
                 else:
                     reasons.extend(split+"_"+x for x in heldout_reasons(r[split],training["baseline"][split],policy))
-            if variant=="int8" and not r.get("quantized_module_names"):
-                reasons.append("missing_selective_quantization_manifest")
+            if variant=="int8":
+                from eaep.optimization.selective_quantization import MARGINS
+                matches=[t for t in r.get("validation_quantization_trials",[])
+                         if t["modules"]==r.get("quantized_module_names")
+                         and t["review_margin"]==r.get("review_margin")
+                         and t["validation"]==r["validation"]]
+                if not r.get("quantized_module_names") or r.get("review_margin") not in MARGINS or len(matches)!=1:
+                    reasons.append("missing_selective_quantization_manifest")
+                if r["validation"]["review_recall"]<policy["heldout_review_recall_floor"]:
+                    reasons.append("validation_review_recall_below_floor")
         if r["validation"]["accuracy"]<policy["validation_accuracy_floor"]:reasons.append("validation_below_floor")
         if r["batch1_cached_p95_ms"]>policy["batch1_cached_p95_ms_ceiling"]:reasons.append("latency_above_ceiling")
         if not r["cached_uncached_agree"]:reasons.append("cached_uncached_token_disagreement")

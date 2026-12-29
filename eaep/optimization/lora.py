@@ -1,5 +1,5 @@
 """Reconstructed CPU exercise; actual training requires pinned downloaded model."""
-import argparse,json,hashlib
+import argparse,json,hashlib,math
 from pathlib import Path
 MODEL="HuggingFaceTB/SmolLM2-135M"
 REVISION="93efa2f097d58c2a74874c7e644dbc9b0cee75a2"
@@ -69,7 +69,7 @@ def batchify(tokenizer,rows):
     import torch
     items=[encode_example(tokenizer,r["text"],r["route"]) for r in rows]
     return {k:torch.tensor([r[k] for r in items],dtype=torch.long) for k in items[0]}
-def score(model,t,row):
+def route_scores(model,t,row):
     import torch
     model.eval()
     scores={}
@@ -78,11 +78,21 @@ def score(model,t,row):
             x=batchify(t,[{**row,"route":route}]); logits=model(input_ids=x["input_ids"],attention_mask=x["attention_mask"]).logits[:,:-1]
             y=x["labels"][:,1:];mask=y.ne(-100)
             scores[route]=float(torch.log_softmax(logits[mask],dim=-1).gather(1,y[mask].unsqueeze(1)).sum())
-    return max(scores,key=scores.get)
-def evaluate(model,t,rows):
-    pairs=[(r["route"],score(model,t,r)) for r in rows]
+    return scores
+def route_from_scores(scores, review_margin=0.0):
+    if set(scores)!=set(ROUTES) or any(not math.isfinite(v) for v in scores.values()):
+        raise ValueError("Invalid continuation scores")
+    if not math.isfinite(review_margin) or not 0<=review_margin<=4:
+        raise ValueError("Invalid review margin")
+    return "routine" if scores["routine"]-scores["review"]>=review_margin else "review"
+def score(model,t,row,review_margin=0.0):
+    return route_from_scores(route_scores(model,t,row),review_margin)
+def metrics_for_predictions(pairs):
+    pairs=list(pairs)
     pos=[p for g,p in pairs if g=="review"]
     return {"accuracy":sum(g==p for g,p in pairs)/len(pairs),"review_recall":sum(p=="review" for p in pos)/len(pos),"rows":len(pairs)}
+def evaluate(model,t,rows,review_margin=0.0):
+    return metrics_for_predictions((r["route"],score(model,t,r,review_margin)) for r in rows)
 def train(download=False, stabilization=False):
     import torch
     from peft import LoraConfig,TaskType,get_peft_model,PeftModel

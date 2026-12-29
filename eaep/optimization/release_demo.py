@@ -22,7 +22,7 @@ def demo():
         try:
             from eaep.optimization.benchmark import merged_model
             from eaep.optimization.lora import tokenizer_for_model,score
-            model=merged_model();t=tokenizer_for_model()
+            model=merged_model();t=tokenizer_for_model();review_margin=0.0
             if report["active"]=="int8":
                 import torch
                 from pathlib import Path
@@ -30,9 +30,10 @@ def demo():
                 if evidence.get("training_profile")=="stabilization-v1":
                     from eaep.optimization.selective_quantization import apply_selected
                     model=apply_selected(model,evidence["quantized_module_names"])
+                    review_margin=evidence["review_margin"]
                 else:
                     torch.ao.quantization.quantize_dynamic(model.model,{torch.nn.Linear},dtype=torch.qint8,inplace=True)
-            scorer=lambda text:score(model,t,{"text":text})
+            scorer=lambda text:score(model,t,{"text":text},review_margin)
         except Exception:pass
     return route_ticket(ticket,report,scorer)
 if __name__=="__main__":print(json.dumps(demo(),indent=2))

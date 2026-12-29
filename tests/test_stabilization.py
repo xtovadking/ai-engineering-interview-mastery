@@ -1,5 +1,5 @@
 import unittest
-from eaep.optimization.lora import load_rows
+from eaep.optimization.lora import load_rows, route_from_scores, metrics_for_predictions
 from eaep.optimization.stability_data import stabilization_splits, data_identity
 from eaep.evaluation.nli_judge import decision, summarize, load_fixture, FIXTURES, consensus_decision, MODEL, SECOND_MODEL
 
@@ -8,12 +8,25 @@ class StabilizationTests(unittest.TestCase):
     def test_training_extension_and_holdout_are_separate(self):
         original=load_rows()
         splits=stabilization_splits(original)
-        self.assertEqual({k:len(v) for k,v in splits.items()}, {"train":64,"validation":8,"test":8,"stability_holdout":16,"final_holdout":12})
+        self.assertEqual({k:len(v) for k,v in splits.items()}, {"train":64,"validation":8,"test":8,"stability_holdout":16,"final_holdout":12,"release_holdout":12})
         self.assertEqual(splits["test"], [r for r in original if r["split"]=="test"])
         self.assertEqual(splits["validation"], [r for r in original if r["split"]=="validation"])
-        self.assertEqual(len(data_identity()),3)
+        self.assertEqual(len(data_identity()),4)
         for k,v in splits.items():
             self.assertEqual(sum(r["route"]=="review" for r in v)*2,len(v))
+
+    def test_conservative_margin_and_invalid_scores(self):
+        scores={"routine":-1.0,"review":-1.2}
+        self.assertEqual(route_from_scores(scores), "routine")
+        self.assertEqual(route_from_scores(scores,0.25), "review")
+        self.assertEqual(route_from_scores({"routine":-1,"review":-1}), "routine")
+        for invalid in (float("nan"),-1,5):
+            with self.assertRaises(ValueError):
+                route_from_scores(scores,invalid)
+        with self.assertRaises(ValueError):
+            route_from_scores({"routine":float("nan"),"review":-1})
+        self.assertEqual(metrics_for_predictions([("review","review"),("routine","review")]),
+                         {"accuracy":0.5,"review_recall":1.0,"rows":2})
 
     def test_nli_rejects_neutral_contradiction_uncertainty_and_bad_scores(self):
         self.assertTrue(decision({"entailment":.9,"neutral":.05,"contradiction":.05}))

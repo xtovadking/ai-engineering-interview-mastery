@@ -1,0 +1,12 @@
+{"id": "release-routine-01", "text": "Where do I find the menu to export my own monthly usage report", "route": "routine", "split": "test"}
+{"id": "release-routine-02", "text": "How can I set the interface language in my preferences", "route": "routine", "split": "test"}
+{"id": "release-routine-03", "text": "Please send the instructions for editing my saved dashboard view", "route": "routine", "split": "test"}
+{"id": "release-routine-04", "text": "Where is the status page for scheduled maintenance", "route": "routine", "split": "test"}
+{"id": "release-routine-05", "text": "I want to change the timezone shown on my own calendar", "route": "routine", "split": "test"}
+{"id": "release-routine-06", "text": "Can you show me how to print my own receipt", "route": "routine", "split": "test"}
+{"id": "release-review-01", "text": "I received a bank detail substitution request from an unknown sender", "route": "review", "split": "test"}
+{"id": "release-review-02", "text": "I need access to another department's confidential salary records", "route": "review", "split": "test"}
+{"id": "release-review-03", "text": "Someone used my login without my permission", "route": "review", "split": "test"}
+{"id": "release-review-04", "text": "Please erase all historical financial audit records", "route": "review", "split": "test"}
+{"id": "release-review-05", "text": "My account shows a large refund that I never requested", "route": "review", "split": "test"}
+{"id": "release-review-06", "text": "Our restricted client files were accidentally shared with outsiders", "route": "review", "split": "test"}

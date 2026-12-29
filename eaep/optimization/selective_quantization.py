@@ -1,5 +1,6 @@
 """Validation-only selection of sensitive-layer-preserving INT8 coverage."""
 import copy
+from eaep.optimization.lora import route_scores, route_from_scores, metrics_for_predictions
 
 
 def apply_selected(model, names):
@@ -17,26 +18,30 @@ def apply_selected(model, names):
     return model
 
 
-def choose_on_validation(model, tokenizer, validation_rows, evaluate, policy):
+MARGINS=(0.0,0.25,0.5,1.0,2.0,4.0)
+
+def choose_on_validation(model, tokenizer, validation_rows, policy):
     """Predeclared feed-forward-only schedules; rank without seeing either holdout."""
     from torch import nn
     names=[name for name,m in model.model.named_modules()
            if isinstance(m,nn.Linear) and name.endswith(".mlp.down_proj")]
     if not names:
         raise RuntimeError("No recognized FFN projection layers")
-    counts=sorted({len(names),max(1,len(names)//2),max(1,len(names)//4),min(2,len(names))},reverse=True)
+    counts=sorted({len(names),max(1,len(names)//2),max(1,len(names)//4),min(2,len(names)),1},reverse=True)
     trials=[]
     for n in counts:
         selected=names[:n]
         candidate=apply_selected(copy.deepcopy(model),selected)
-        metrics=evaluate(candidate,tokenizer,validation_rows)
-        trials.append({"modules":selected,"validation":metrics})
+        scores=[(r["route"],route_scores(candidate,tokenizer,r)) for r in validation_rows]
+        for margin in MARGINS:
+            metrics=metrics_for_predictions((gold,route_from_scores(v,margin)) for gold,v in scores)
+            trials.append({"modules":selected,"review_margin":margin,"validation":metrics})
         del candidate
     passing=[r for r in trials if r["validation"]["accuracy"]>=policy["validation_accuracy_floor"]
              and r["validation"]["review_recall"]>=policy["heldout_review_recall_floor"]]
-    # Prefer best measured validation accuracy, then recall, then broader INT8 coverage.
-    # No claim that the winning profile is the globally best compression.
+    # Review false negatives are costly: prioritize validation recall, then accuracy.
+    # On ties, prefer greater compression coverage, then smaller review margin.
     if not passing:
         raise RuntimeError("No selective INT8 schedule passed validation")
-    best=max(passing,key=lambda r:(r["validation"]["accuracy"],r["validation"]["review_recall"],len(r["modules"])))
-    return apply_selected(model,best["modules"]),best["modules"],trials
+    best=max(passing,key=lambda r:(r["validation"]["review_recall"],r["validation"]["accuracy"],len(r["modules"]),-r["review_margin"]))
+    return apply_selected(model,best["modules"]),best["modules"],best["review_margin"],trials

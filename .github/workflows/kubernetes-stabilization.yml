@@ -1,0 +1,64 @@
+name: EAEP Isolated Kubernetes Capstone
+on:
+  push:
+    branches: [stabilization/kubernetes-capstone, stabilization/first-edition-v1]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kind-capstone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.16"
+      - name: Install pinned disposable cluster tools
+        run: |
+          mkdir -p "$RUNNER_TEMP/eaep-bin"
+          cd "$RUNNER_TEMP/eaep-bin"
+          curl -fsSL https://github.com/kubernetes-sigs/kind/releases/download/v0.31.0/kind-linux-amd64 -o kind
+          echo "eb244cbafcc157dff60cf68693c14c9a75c4e6e6fedaf9cd71c58117cb93e3fa  kind" | sha256sum -c -
+          curl -fsSL https://dl.k8s.io/release/v1.35.0/bin/linux/amd64/kubectl -o kubectl
+          curl -fsSL https://dl.k8s.io/release/v1.35.0/bin/linux/amd64/kubectl.sha256 -o kubectl.sha256
+          printf '%s  kubectl\n' "$(cat kubectl.sha256)" | sha256sum -c -
+          chmod +x kind kubectl
+          echo "$RUNNER_TEMP/eaep-bin" >> "$GITHUB_PATH"
+      - name: Build and load exact capstone image
+        run: |
+          kind version
+          kind create cluster --name eaep-stability --image kindest/node:v1.35.0@sha256:452d707d4862f52530247495d180205e029056831160e22870e37e3f6c1ac31f --wait 120s
+          kubectl --context kind-eaep-stability version
+          docker build -f deployment/capstone.Dockerfile -t eaep-capstone:local .
+          docker image inspect eaep-capstone:local --format '{{.Id}}'
+          token="$(python -c 'import secrets;print(secrets.token_hex(32))')"
+          echo "::add-mask::$token"
+          docker run --rm --read-only --cap-drop=ALL --security-opt=no-new-privileges -e EAEP_LAB_TOKEN="$token" eaep-capstone:local python -c 'from eaep.capstone import create_app; create_app(); print("Read-only image startup passed")'
+          unset token
+          kind load docker-image eaep-capstone:local --name eaep-stability
+      - name: Deploy isolated fixtures and run actual recovery
+        run: |
+          kubectl --context kind-eaep-stability create namespace eaep-stability-lab
+          token="$(python -c 'import secrets;print(secrets.token_hex(32))')"
+          echo "::add-mask::$token"
+          kubectl --context kind-eaep-stability -n eaep-stability-lab create secret generic eaep-capstone-secret --from-literal=token="$token"
+          unset token
+          kubectl --context kind-eaep-stability -n eaep-stability-lab apply -f k8s/capstone.yaml
+          kubectl --context kind-eaep-stability -n eaep-stability-lab rollout status deployment/eaep-capstone --timeout=180s
+          python scripts/kubernetes_capstone_check.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kubernetes-stability-evidence
+          path: reports/kubernetes_stability.json
+          if-no-files-found: warn
+      - name: Diagnostics and remove disposable cluster
+        if: always()
+        run: |
+          kubectl --context kind-eaep-stability -n eaep-stability-lab get pods -o wide || true
+          kubectl --context kind-eaep-stability -n eaep-stability-lab get events --sort-by=.lastTimestamp || true
+          for pod in $(kubectl --context kind-eaep-stability -n eaep-stability-lab get pods -l app=eaep-capstone -o name 2>/dev/null); do
+            kubectl --context kind-eaep-stability -n eaep-stability-lab logs "$pod" --previous --tail=60 2>/dev/null || true
+          done
+          kind delete cluster --name eaep-stability
