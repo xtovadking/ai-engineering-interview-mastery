@@ -1,0 +1,5 @@
+# Kubernetes capstone verification candidate
+
+This isolated kind harness uses the existing optional two-replica Kubernetes capstone. It does not deploy native PostgreSQL or a production cluster. It checks the actual containerized business prediction, scoped retrieval, staff-reviewed draft, authentication, ticket scope denial and service DNS from each replica; deletes a pod, requires a replacement UID and two ready replicas, and repeats business checks on both. No live customer data, persistent infrastructure, paid cloud or provider credentials.
+
+See the workflow `.github/workflows/kubernetes-stabilization.yml`, using kind v0.31.0, Kubernetes v1.35.0 and the exact node image digest documented at https://github.com/kubernetes-sigs/kind/releases/tag/v0.31.0. The official kind binary is checked against the release SHA-256. The script is restricted to the named disposable context and namespace, and the token is generated on the runner. No credentials are stored in the repository. A green cleanup step cannot establish success; the actual recovery step must pass. This is separate from the previously verified native database and worker recovery lab.
