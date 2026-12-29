@@ -5,6 +5,10 @@ Master Python Coding, Machine Learning, LLMs, RAG, AI Agents, MCP, System Design
 
 The Enterprise AI Engineering Platform is a fictional multi-tenant support-ticket teaching project. This ZIP includes 260 question records, 35 coding challenges, 12 design cases and rubrics, five complete mock rounds, original synthetic data, source, tests and deployment instructions. Original synthetic candidate artifacts are preserved; fresh execution evidence is in VERIFICATION.md. Chapters 6.3–9 were reconstructed where the later source checkpoint was unavailable; reconstructed training and evaluation fixtures are explicitly separate from historical outcomes. See VERIFICATION.md and CHAPTER_RESOURCES.csv.
 
+## Get the Book
+
+[Kindle](https://www.amazon.com/dp/B0HWDXCFSX) · [Paperback](https://www.amazon.com/dp/B0HY8VVJDN) · [Hardcover](https://www.amazon.com/dp/B0HY99BQKB)
+
 ## Installation and usage
 
 From the extracted root, use Python 3.12.16. Linux/macOS:
