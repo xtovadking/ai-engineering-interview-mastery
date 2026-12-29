@@ -32,6 +32,10 @@ jobs:
           kubectl --context kind-eaep-stability version
           docker build -f deployment/capstone.Dockerfile -t eaep-capstone:local .
           docker image inspect eaep-capstone:local --format '{{.Id}}'
+          token="$(python -c 'import secrets;print(secrets.token_hex(32))')"
+          echo "::add-mask::$token"
+          docker run --rm --read-only --cap-drop=ALL --security-opt=no-new-privileges -e EAEP_LAB_TOKEN="$token" eaep-capstone:local python -c 'from eaep.capstone import create_app; create_app(); print("Read-only image startup passed")'
+          unset token
           kind load docker-image eaep-capstone:local --name eaep-stability
       - name: Deploy isolated fixtures and run actual recovery
         run: |
@@ -54,4 +58,7 @@ jobs:
         run: |
           kubectl --context kind-eaep-stability -n eaep-stability-lab get pods -o wide || true
           kubectl --context kind-eaep-stability -n eaep-stability-lab get events --sort-by=.lastTimestamp || true
+          for pod in $(kubectl --context kind-eaep-stability -n eaep-stability-lab get pods -l app=eaep-capstone -o name 2>/dev/null); do
+            kubectl --context kind-eaep-stability -n eaep-stability-lab logs "$pod" --previous --tail=60 2>/dev/null || true
+          done
           kind delete cluster --name eaep-stability
