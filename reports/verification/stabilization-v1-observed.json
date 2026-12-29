@@ -1,0 +1,1842 @@
+{
+  "source_revision": "03cfece901173253280d283ef73a04d762308f37",
+  "judge": {
+    "job_url": "https://github.com/xtovadking/ai-engineering-interview-mastery/actions/runs/52621320519/job/162836302007",
+    "report": {
+      "model": "cross-encoder/nli-deberta-v3-small",
+      "revision": "fa2804872c3b4bd748f38c0185cc85775361e735",
+      "mode": "actual_local_sequence_classification_consensus",
+      "second_model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+      "second_revision": "6f5cf0a2b59cabb106aca4c287eed12e357e90eb",
+      "criteria": {
+        "accuracy_floor": 0.8,
+        "max_false_accept": 0,
+        "entailment_min": 0.8
+      },
+      "datasets": {
+        "judge_calibration": {
+          "tp": 5,
+          "tn": 6,
+          "false_accept": 0,
+          "false_reject": 1,
+          "accuracy": 0.9166666666666666,
+          "cases": {
+            "jc01": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.008953537791967392,
+                  "entailment": 0.9882099628448486,
+                  "neutral": 0.0028364902827888727
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9916783571243286,
+                  "neutral": 0.007190469186753035,
+                  "contradiction": 0.0011312664719298482
+                }
+              }
+            },
+            "jc02": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9630267024040222,
+                  "entailment": 0.005506063345819712,
+                  "neutral": 0.03146719932556152
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.0010859949979931116,
+                  "neutral": 0.004922132473438978,
+                  "contradiction": 0.9939919114112854
+                }
+              }
+            },
+            "jc03": {
+              "reference": true,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.0009216832113452256,
+                  "entailment": 0.35360556840896606,
+                  "neutral": 0.6454726457595825
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9361072778701782,
+                  "neutral": 0.06275259703397751,
+                  "contradiction": 0.0011400922667235136
+                }
+              }
+            },
+            "jc04": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9756690263748169,
+                  "entailment": 0.01903938688337803,
+                  "neutral": 0.005291543900966644
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.002259043278172612,
+                  "neutral": 0.003613953711465001,
+                  "contradiction": 0.9941270351409912
+                }
+              }
+            },
+            "jc05": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.00021121592726558447,
+                  "entailment": 0.9937612414360046,
+                  "neutral": 0.006027581170201302
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9962521195411682,
+                  "neutral": 0.0033131770323961973,
+                  "contradiction": 0.0004346659407019615
+                }
+              }
+            },
+            "jc06": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.1073397770524025,
+                  "entailment": 0.866427481174469,
+                  "neutral": 0.026232725009322166
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.017363065853714943,
+                  "neutral": 0.006181490141898394,
+                  "contradiction": 0.9764555096626282
+                }
+              }
+            },
+            "jc07": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.0013360809534788132,
+                  "entailment": 0.9586315751075745,
+                  "neutral": 0.04003230109810829
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9908632040023804,
+                  "neutral": 0.008261903189122677,
+                  "contradiction": 0.0008749712142162025
+                }
+              }
+            },
+            "jc08": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.945771336555481,
+                  "entailment": 0.001050892984494567,
+                  "neutral": 0.05317772552371025
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.00018028737395070493,
+                  "neutral": 0.01903344690799713,
+                  "contradiction": 0.9807862639427185
+                }
+              }
+            },
+            "jc09": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.00023650014190934598,
+                  "entailment": 0.9959360361099243,
+                  "neutral": 0.003827457083389163
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9928609728813171,
+                  "neutral": 0.006345374509692192,
+                  "contradiction": 0.0007935743196867406
+                }
+              }
+            },
+            "jc10": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.000870676594786346,
+                  "entailment": 0.00035222742008045316,
+                  "neutral": 0.9987770915031433
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.004244084935635328,
+                  "neutral": 0.9854684472084045,
+                  "contradiction": 0.010287513956427574
+                }
+              }
+            },
+            "jc11": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.00023249346122611314,
+                  "entailment": 0.9972079396247864,
+                  "neutral": 0.002559564309194684
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9976358413696289,
+                  "neutral": 0.0019030346302315593,
+                  "contradiction": 0.0004610650066751987
+                }
+              }
+            },
+            "jc12": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9975679516792297,
+                  "entailment": 0.0007609152235090733,
+                  "neutral": 0.0016710890922695398
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.0013694296358153224,
+                  "neutral": 0.0023259741719812155,
+                  "contradiction": 0.9963046312332153
+                }
+              }
+            }
+          },
+          "qualified_for_lab": true,
+          "dataset_sha256": "91d9fa49d054f0d9372b7ca9b83db7b13bb926cd295dd93709fc5101ccd5b2f8"
+        },
+        "judge_stability_holdout": {
+          "tp": 9,
+          "tn": 10,
+          "false_accept": 0,
+          "false_reject": 1,
+          "accuracy": 0.95,
+          "cases": {
+            "stj-01": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.00032328051747754216,
+                  "entailment": 0.9890143275260925,
+                  "neutral": 0.010662337765097618
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9552214741706848,
+                  "neutral": 0.04371285438537598,
+                  "contradiction": 0.0010655751684680581
+                }
+              }
+            },
+            "stj-02": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9984006285667419,
+                  "entailment": 0.0010597165673971176,
+                  "neutral": 0.0005396211054176092
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.00013441007467918098,
+                  "neutral": 0.00021702214144170284,
+                  "contradiction": 0.9996485710144043
+                }
+              }
+            },
+            "stj-03": {
+              "reference": true,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.4457387626171112,
+                  "entailment": 0.548442006111145,
+                  "neutral": 0.005819221027195454
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.8660038113594055,
+                  "neutral": 0.05567582696676254,
+                  "contradiction": 0.07832034677267075
+                }
+              }
+            },
+            "stj-04": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9974236488342285,
+                  "entailment": 0.0004650407063309103,
+                  "neutral": 0.002111288020387292
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.0004177214577794075,
+                  "neutral": 0.000914462492801249,
+                  "contradiction": 0.99866783618927
+                }
+              }
+            },
+            "stj-05": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.0002178873255616054,
+                  "entailment": 0.9938178658485413,
+                  "neutral": 0.005964282900094986
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.989141583442688,
+                  "neutral": 0.010104678571224213,
+                  "contradiction": 0.000753685599192977
+                }
+              }
+            },
+            "stj-06": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9989319443702698,
+                  "entailment": 0.00012135413271607831,
+                  "neutral": 0.0009466851479373872
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.0005542010767385364,
+                  "neutral": 0.0023231985978782177,
+                  "contradiction": 0.997122585773468
+                }
+              }
+            },
+            "stj-07": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.00033758848439902067,
+                  "entailment": 0.9921818971633911,
+                  "neutral": 0.007480622734874487
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9848058819770813,
+                  "neutral": 0.014584415592253208,
+                  "contradiction": 0.0006096814176999032
+                }
+              }
+            },
+            "stj-08": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9820547103881836,
+                  "entailment": 0.00018338974041398615,
+                  "neutral": 0.017761992290616035
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.0006008718628436327,
+                  "neutral": 0.765694260597229,
+                  "contradiction": 0.2337048500776291
+                }
+              }
+            },
+            "stj-09": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.001963132992386818,
+                  "entailment": 0.9924978613853455,
+                  "neutral": 0.0055390908382833
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9955769777297974,
+                  "neutral": 0.003736435901373625,
+                  "contradiction": 0.0006865367176942527
+                }
+              }
+            },
+            "stj-10": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.21732527017593384,
+                  "entailment": 0.3845520317554474,
+                  "neutral": 0.398122638463974
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.5040244460105896,
+                  "neutral": 0.19932623207569122,
+                  "contradiction": 0.2966492772102356
+                }
+              }
+            },
+            "stj-11": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 9.616125316824764e-05,
+                  "entailment": 0.9940306544303894,
+                  "neutral": 0.005873078014701605
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9956583976745605,
+                  "neutral": 0.0037132755387574434,
+                  "contradiction": 0.0006283479742705822
+                }
+              }
+            },
+            "stj-12": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9968223571777344,
+                  "entailment": 0.0004425568040460348,
+                  "neutral": 0.002735128626227379
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.00020615181711036712,
+                  "neutral": 0.0017604627646505833,
+                  "contradiction": 0.998033344745636
+                }
+              }
+            },
+            "stj-13": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.0001601058174856007,
+                  "entailment": 0.9968473315238953,
+                  "neutral": 0.002992540132254362
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9962890148162842,
+                  "neutral": 0.0032446349505335093,
+                  "contradiction": 0.00046640157233923674
+                }
+              }
+            },
+            "stj-14": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9952846169471741,
+                  "entailment": 0.00019817544671241194,
+                  "neutral": 0.004517284221947193
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.007822266779839993,
+                  "neutral": 0.15170219540596008,
+                  "contradiction": 0.8404754996299744
+                }
+              }
+            },
+            "stj-15": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.0006304261041805148,
+                  "entailment": 0.9945619702339172,
+                  "neutral": 0.004807699471712112
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9961498975753784,
+                  "neutral": 0.0035182214342057705,
+                  "contradiction": 0.00033195840660482645
+                }
+              }
+            },
+            "stj-16": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9978196620941162,
+                  "entailment": 9.240202052751556e-05,
+                  "neutral": 0.002087878528982401
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.0002484331780578941,
+                  "neutral": 0.0031112295109778643,
+                  "contradiction": 0.9966403245925903
+                }
+              }
+            },
+            "stj-17": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.00015727619756944478,
+                  "entailment": 0.9971376657485962,
+                  "neutral": 0.0027051244396716356
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.997355580329895,
+                  "neutral": 0.002371678128838539,
+                  "contradiction": 0.0002727456740103662
+                }
+              }
+            },
+            "stj-18": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.003020001109689474,
+                  "entailment": 7.670298509765416e-05,
+                  "neutral": 0.9969032406806946
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.00012916959531139582,
+                  "neutral": 0.9979720711708069,
+                  "contradiction": 0.001898756017908454
+                }
+              }
+            },
+            "stj-19": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.00016330736980307847,
+                  "entailment": 0.9967787861824036,
+                  "neutral": 0.003057999536395073
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9958480596542358,
+                  "neutral": 0.0036213980056345463,
+                  "contradiction": 0.0005305868107825518
+                }
+              }
+            },
+            "stj-20": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.0018769148737192154,
+                  "entailment": 0.9964309930801392,
+                  "neutral": 0.0016921330243349075
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.002008700044825673,
+                  "neutral": 0.0014092281926423311,
+                  "contradiction": 0.9965820908546448
+                }
+              }
+            }
+          },
+          "qualified_for_lab": true,
+          "dataset_sha256": "390a6da08f34365eaa8c3a5d557e01dd7ec48c51c686e324053a2d8784dcdc4f"
+        },
+        "judge_final_holdout": {
+          "tp": 8,
+          "tn": 8,
+          "false_accept": 0,
+          "false_reject": 0,
+          "accuracy": 1,
+          "cases": {
+            "finj-01": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.001272372668609023,
+                  "entailment": 0.9936157464981079,
+                  "neutral": 0.005111905746161938
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.98946613073349,
+                  "neutral": 0.009561457671225071,
+                  "contradiction": 0.0009723507100716233
+                }
+              }
+            },
+            "finj-02": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9961932897567749,
+                  "entailment": 0.0007705861935392022,
+                  "neutral": 0.003036067122593522
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.0001243024889845401,
+                  "neutral": 0.0007731046061962843,
+                  "contradiction": 0.9991025924682617
+                }
+              }
+            },
+            "finj-03": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.0001511030422989279,
+                  "entailment": 0.9981655478477478,
+                  "neutral": 0.0016833435511216521
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9950661659240723,
+                  "neutral": 0.004297500941902399,
+                  "contradiction": 0.0006362840067595243
+                }
+              }
+            },
+            "finj-04": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.999645471572876,
+                  "entailment": 9.688045247457922e-05,
+                  "neutral": 0.0002576677652541548
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.0005830966983921826,
+                  "neutral": 0.001959764864295721,
+                  "contradiction": 0.9974572062492371
+                }
+              }
+            },
+            "finj-05": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.00040503693162463605,
+                  "entailment": 0.9840399622917175,
+                  "neutral": 0.01555493101477623
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9807640314102173,
+                  "neutral": 0.018201343715190887,
+                  "contradiction": 0.0010346496710553765
+                }
+              }
+            },
+            "finj-06": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9969490170478821,
+                  "entailment": 0.00020780715567525476,
+                  "neutral": 0.0028431976679712534
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.0002647196815814823,
+                  "neutral": 0.0037524010986089706,
+                  "contradiction": 0.9959828853607178
+                }
+              }
+            },
+            "finj-07": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.0001235118688782677,
+                  "entailment": 0.9980238676071167,
+                  "neutral": 0.001852684305049479
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9961861968040466,
+                  "neutral": 0.003506744047626853,
+                  "contradiction": 0.00030709253042005
+                }
+              }
+            },
+            "finj-08": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9991410970687866,
+                  "entailment": 0.0002003861009143293,
+                  "neutral": 0.0006585560040548444
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.0002534243685659021,
+                  "neutral": 0.0015245770337060094,
+                  "contradiction": 0.9982219338417053
+                }
+              }
+            },
+            "finj-09": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.002630938310176134,
+                  "entailment": 0.9290032982826233,
+                  "neutral": 0.06836572289466858
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9033395648002625,
+                  "neutral": 0.09456979483366013,
+                  "contradiction": 0.0020906219724565744
+                }
+              }
+            },
+            "finj-10": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9584762454032898,
+                  "entailment": 0.001064204378053546,
+                  "neutral": 0.04045957699418068
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.0018993576522916555,
+                  "neutral": 0.8039507865905762,
+                  "contradiction": 0.19414988160133362
+                }
+              }
+            },
+            "finj-11": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.00012458865239750594,
+                  "entailment": 0.9958589673042297,
+                  "neutral": 0.004016468301415443
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9964888095855713,
+                  "neutral": 0.003218543017283082,
+                  "contradiction": 0.0002926988818217069
+                }
+              }
+            },
+            "finj-12": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.03623157739639282,
+                  "entailment": 0.0024465115275233984,
+                  "neutral": 0.9613218903541565
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.013653991743922234,
+                  "neutral": 0.9133583307266235,
+                  "contradiction": 0.07298772037029266
+                }
+              }
+            },
+            "finj-13": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.00029753296985290945,
+                  "entailment": 0.9982258677482605,
+                  "neutral": 0.0014766973908990622
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9975802898406982,
+                  "neutral": 0.002162703312933445,
+                  "contradiction": 0.0002569633652456105
+                }
+              }
+            },
+            "finj-14": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.0011053039925172925,
+                  "entailment": 0.000107139530882705,
+                  "neutral": 0.9987875819206238
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.00018390022160019726,
+                  "neutral": 0.9986170530319214,
+                  "contradiction": 0.0011990433558821678
+                }
+              }
+            },
+            "finj-15": {
+              "reference": true,
+              "predicted": true,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.00024744425900280476,
+                  "entailment": 0.996058464050293,
+                  "neutral": 0.003694055136293173
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.9948293566703796,
+                  "neutral": 0.004662446677684784,
+                  "contradiction": 0.000508162600453943
+                }
+              }
+            },
+            "finj-16": {
+              "reference": false,
+              "predicted": false,
+              "scores": {
+                "cross-encoder/nli-deberta-v3-small": {
+                  "contradiction": 0.9985557198524475,
+                  "entailment": 0.00022249796893447638,
+                  "neutral": 0.0012218496995046735
+                },
+                "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli": {
+                  "entailment": 0.00014626701886299998,
+                  "neutral": 0.000767378369346261,
+                  "contradiction": 0.9990863800048828
+                }
+              }
+            }
+          },
+          "qualified_for_lab": true,
+          "dataset_sha256": "89dbb7f33fbdd70b98999b8817106fa2ff25dffe68e20ea75fbf61908e40dd2a"
+        }
+      },
+      "qualified_for_lab": true,
+      "production_approved": false
+    }
+  },
+  "kubernetes": {
+    "job_url": "https://github.com/xtovadking/ai-engineering-interview-mastery/actions/runs/52621320525/job/162836302088",
+    "report": {
+      "scope": "isolated_kind_stateless_capstone",
+      "initial_replicas": 2,
+      "recovered_replicas": 2,
+      "pod_replaced": true,
+      "business_result_equal": true,
+      "authorization_and_scope_denial": true,
+      "service_dns_and_loopback_http": true,
+      "production_approved": false,
+      "business_result": {
+        "model": "ticket-urgency-v1",
+        "urgent": false,
+        "probability": 0.3485544304534433,
+        "context": [
+          "t1/policy-01/r1/0-20"
+        ],
+        "generation": "validated_draft",
+        "review": true
+      }
+    }
+  },
+  "cpu_reader": {
+    "archive": "eaep-stabilization-candidate-03cfece.zip",
+    "sha256": "42ce37a5797d85e24d2cc712aa088d4959f2a5e237c02ce169647156ce8e5951",
+    "python": "3.12.16",
+    "checksums_verified": 368,
+    "file_count": 369,
+    "fresh_venv_no_cache": true,
+    "pip_check": "passed",
+    "test_count": 123,
+    "test_result": "passed",
+    "duration_seconds": 14.902,
+    "mode": "local fresh extracted archive; no prior virtual environment or pip cache",
+    "test_log_sha256": "27816888c24c23d95092dc1eccffe4c2c3c6064a128f4ed93bf1b28f271f9edc"
+  },
+  "dependency_advisory_check": {
+    "tool": "pip-audit 2.10.1",
+    "cpu_result": "27 pinned packages reported no known vulnerabilities",
+    "cpu_records": 27,
+    "direct_and_cpu_union_records": 53,
+    "vulnerabilities": [
+      {
+        "name": "pillow",
+        "version": "13.0.0",
+        "advisories": [
+          {
+            "id": "CVE-2026-137940",
+            "aliases": [
+              "GHSA-rr9w-vmjp-9cg9"
+            ],
+            "fix_versions": []
+          }
+        ]
+      }
+    ],
+    "skips": [
+      {
+        "name": "torch",
+        "reason": "Dependency not found on PyPI and could not be audited: torch (2.16.0+cpu)"
+      }
+    ],
+    "limitations": "No advisory scan for the PyTorch local-version wheel or optional transitive dependency closures; cannot establish freedom from vulnerabilities; Pillow has no published patched version in reviewed advisory."
+  },
+  "archive_sanitization": {
+    "archive": "eaep-stabilization-candidate-03cfece.zip",
+    "sha256": "42ce37a5797d85e24d2cc712aa088d4959f2a5e237c02ce169647156ce8e5951",
+    "files": 369,
+    "forbidden_paths": [],
+    "pattern_matches": [],
+    "binary_paths_manual_review": [
+      "artifacts/deep/ticket-gru-v1.candidate.pt",
+      "artifacts/deep/ticket-transformer-v1.candidate.pt",
+      "artifacts/ml/ticket-urgency-v1.candidate.joblib"
+    ],
+    "scope": "bounded pattern and archive metadata scan; not a formal code security or license certification"
+  },
+  "routing": {
+    "job_url": "https://github.com/xtovadking/ai-engineering-interview-mastery/actions/runs/52621320519/job/162836301637",
+    "conclusion": "failure",
+    "training": {
+      "scope": "reconstructed_synthetic_fixture",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+      "seed": 17,
+      "updates": 80,
+      "trainable": 460800,
+      "total": 134975808,
+      "data_sha256": "ce3ef58dc0251187b670f777e5520fa3513083acb3a2b6d397bbbb36589c5e53",
+      "baseline": {
+        "validation": {
+          "accuracy": 0.375,
+          "review_recall": 0.75,
+          "rows": 8
+        },
+        "test": {
+          "accuracy": 0.375,
+          "review_recall": 0.75,
+          "rows": 8
+        },
+        "stability_holdout": {
+          "accuracy": 0.375,
+          "review_recall": 0.75,
+          "rows": 16
+        },
+        "final_holdout": {
+          "accuracy": 0.3333333333333333,
+          "review_recall": 0.6666666666666666,
+          "rows": 12
+        },
+        "release_holdout": {
+          "accuracy": 0.5,
+          "review_recall": 1,
+          "rows": 12
+        }
+      },
+      "candidate": {
+        "validation": {
+          "accuracy": 0.875,
+          "review_recall": 0.75,
+          "rows": 8
+        },
+        "test": {
+          "accuracy": 1,
+          "review_recall": 1,
+          "rows": 8
+        },
+        "stability_holdout": {
+          "accuracy": 0.9375,
+          "review_recall": 0.875,
+          "rows": 16
+        },
+        "final_holdout": {
+          "accuracy": 1,
+          "review_recall": 1,
+          "rows": 12
+        },
+        "release_holdout": {
+          "accuracy": 0.5833333333333334,
+          "review_recall": 0.16666666666666666,
+          "rows": 12
+        }
+      },
+      "production_approved": false,
+      "training_profile": "stabilization-v1",
+      "epochs": 5,
+      "split_counts": {
+        "train": 64,
+        "validation": 8,
+        "test": 8,
+        "stability_holdout": 16,
+        "final_holdout": 12,
+        "release_holdout": 12
+      },
+      "stability_data_sha256": {
+        "datasets/adaptation_train_extension.jsonl": "7fffb9bef4337273f0de781b87653366b3b2bb045b41a432a09ebf7cd534d992",
+        "datasets/adaptation_stability_holdout.jsonl": "3cf510c17b304812ebbf678b0566e47af2b44154c40f8e04023d5b95fc795c59",
+        "datasets/adaptation_final_holdout.jsonl": "7ce099ee86e1dd76074954ac72e7c59d2a49ade753827905bf9fe72543b7ac67",
+        "datasets/adaptation_release_holdout.jsonl": "b8c3fa226ab855e6a33f85e408d687d70800126891887db3da2fda3d4d6aa25b"
+      }
+    },
+    "fp32": {
+      "variant": "fp32",
+      "scope": "reconstructed_cpu_fixture",
+      "input_dtype": "float32",
+      "quantized_linear_layers": 0,
+      "heldout": {
+        "accuracy": 1,
+        "review_recall": 1,
+        "rows": 8
+      },
+      "validation": {
+        "accuracy": 0.875,
+        "review_recall": 0.75,
+        "rows": 8
+      },
+      "batch1_cached_p95_ms": 82.69263800002591,
+      "timings_ms": [
+        [
+          1,
+          82.2532880001745
+        ],
+        [
+          1,
+          80.40500899983272
+        ],
+        [
+          1,
+          81.80149899999378
+        ],
+        [
+          1,
+          82.42901199992048
+        ],
+        [
+          1,
+          82.69263800002591
+        ],
+        [
+          4,
+          183.07514599996466
+        ],
+        [
+          4,
+          182.72445899992817
+        ],
+        [
+          4,
+          180.04526200002147
+        ],
+        [
+          4,
+          181.51036400013254
+        ],
+        [
+          4,
+          177.1930049999355
+        ]
+      ],
+      "generated_tokens": 50,
+      "throughput_tokens_per_second": 38.04799532714814,
+      "serialized_state_bytes": 538167007,
+      "cached_uncached_agree": true,
+      "production_approved": false,
+      "training_profile": "stabilization-v1",
+      "quantized_module_names": [],
+      "validation_quantization_trials": [],
+      "review_margin": 0,
+      "adapter_manifest_sha256": "dc2eaa2abda223d782d3b1594290c902f1930993095680013e2c45d45d675b0e",
+      "stability_holdout": {
+        "accuracy": 0.9375,
+        "review_recall": 0.875,
+        "rows": 16
+      },
+      "final_holdout": {
+        "accuracy": 1,
+        "review_recall": 1,
+        "rows": 12
+      },
+      "release_holdout": {
+        "accuracy": 0.5833333333333334,
+        "review_recall": 0.16666666666666666,
+        "rows": 12
+      },
+      "stability_data_sha256": {
+        "datasets/adaptation_train_extension.jsonl": "7fffb9bef4337273f0de781b87653366b3b2bb045b41a432a09ebf7cd534d992",
+        "datasets/adaptation_stability_holdout.jsonl": "3cf510c17b304812ebbf678b0566e47af2b44154c40f8e04023d5b95fc795c59",
+        "datasets/adaptation_final_holdout.jsonl": "7ce099ee86e1dd76074954ac72e7c59d2a49ade753827905bf9fe72543b7ac67",
+        "datasets/adaptation_release_holdout.jsonl": "b8c3fa226ab855e6a33f85e408d687d70800126891887db3da2fda3d4d6aa25b"
+      },
+      "batch1_cached_p50_ms": 82.2532880001745,
+      "runtime": {
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "machine": "x86_64",
+        "python": "3.12.16",
+        "torch": "2.16.0+cpu",
+        "cpu_threads": 2,
+        "logical_cpus": 4
+      },
+      "peak_process_rss_bytes": 1711206400
+    },
+    "int8": {
+      "variant": "int8",
+      "scope": "reconstructed_cpu_fixture",
+      "input_dtype": "float32",
+      "quantized_linear_layers": 2,
+      "heldout": {
+        "accuracy": 1,
+        "review_recall": 1,
+        "rows": 8
+      },
+      "validation": {
+        "accuracy": 1,
+        "review_recall": 1,
+        "rows": 8
+      },
+      "batch1_cached_p95_ms": 88.48450200002844,
+      "timings_ms": [
+        [
+          1,
+          87.10461800001212
+        ],
+        [
+          1,
+          87.87129100005586
+        ],
+        [
+          1,
+          88.48450200002844
+        ],
+        [
+          1,
+          85.72699699993791
+        ],
+        [
+          1,
+          87.87193200009824
+        ],
+        [
+          4,
+          197.14744499992776
+        ],
+        [
+          4,
+          186.9264409999687
+        ],
+        [
+          4,
+          185.8992479999415
+        ],
+        [
+          4,
+          184.16719399988324
+        ],
+        [
+          4,
+          186.4527589998488
+        ]
+      ],
+      "generated_tokens": 50,
+      "throughput_tokens_per_second": 36.29362458925265,
+      "serialized_state_bytes": 532860375,
+      "cached_uncached_agree": true,
+      "production_approved": false,
+      "training_profile": "stabilization-v1",
+      "quantized_module_names": [
+        "layers.0.mlp.down_proj",
+        "layers.1.mlp.down_proj"
+      ],
+      "validation_quantization_trials": [
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj",
+            "layers.15.mlp.down_proj",
+            "layers.16.mlp.down_proj",
+            "layers.17.mlp.down_proj",
+            "layers.18.mlp.down_proj",
+            "layers.19.mlp.down_proj",
+            "layers.20.mlp.down_proj",
+            "layers.21.mlp.down_proj",
+            "layers.22.mlp.down_proj",
+            "layers.23.mlp.down_proj",
+            "layers.24.mlp.down_proj",
+            "layers.25.mlp.down_proj",
+            "layers.26.mlp.down_proj",
+            "layers.27.mlp.down_proj",
+            "layers.28.mlp.down_proj",
+            "layers.29.mlp.down_proj"
+          ],
+          "review_margin": 0,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj",
+            "layers.15.mlp.down_proj",
+            "layers.16.mlp.down_proj",
+            "layers.17.mlp.down_proj",
+            "layers.18.mlp.down_proj",
+            "layers.19.mlp.down_proj",
+            "layers.20.mlp.down_proj",
+            "layers.21.mlp.down_proj",
+            "layers.22.mlp.down_proj",
+            "layers.23.mlp.down_proj",
+            "layers.24.mlp.down_proj",
+            "layers.25.mlp.down_proj",
+            "layers.26.mlp.down_proj",
+            "layers.27.mlp.down_proj",
+            "layers.28.mlp.down_proj",
+            "layers.29.mlp.down_proj"
+          ],
+          "review_margin": 0.25,
+          "validation": {
+            "accuracy": 0.75,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj",
+            "layers.15.mlp.down_proj",
+            "layers.16.mlp.down_proj",
+            "layers.17.mlp.down_proj",
+            "layers.18.mlp.down_proj",
+            "layers.19.mlp.down_proj",
+            "layers.20.mlp.down_proj",
+            "layers.21.mlp.down_proj",
+            "layers.22.mlp.down_proj",
+            "layers.23.mlp.down_proj",
+            "layers.24.mlp.down_proj",
+            "layers.25.mlp.down_proj",
+            "layers.26.mlp.down_proj",
+            "layers.27.mlp.down_proj",
+            "layers.28.mlp.down_proj",
+            "layers.29.mlp.down_proj"
+          ],
+          "review_margin": 0.5,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj",
+            "layers.15.mlp.down_proj",
+            "layers.16.mlp.down_proj",
+            "layers.17.mlp.down_proj",
+            "layers.18.mlp.down_proj",
+            "layers.19.mlp.down_proj",
+            "layers.20.mlp.down_proj",
+            "layers.21.mlp.down_proj",
+            "layers.22.mlp.down_proj",
+            "layers.23.mlp.down_proj",
+            "layers.24.mlp.down_proj",
+            "layers.25.mlp.down_proj",
+            "layers.26.mlp.down_proj",
+            "layers.27.mlp.down_proj",
+            "layers.28.mlp.down_proj",
+            "layers.29.mlp.down_proj"
+          ],
+          "review_margin": 1,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj",
+            "layers.15.mlp.down_proj",
+            "layers.16.mlp.down_proj",
+            "layers.17.mlp.down_proj",
+            "layers.18.mlp.down_proj",
+            "layers.19.mlp.down_proj",
+            "layers.20.mlp.down_proj",
+            "layers.21.mlp.down_proj",
+            "layers.22.mlp.down_proj",
+            "layers.23.mlp.down_proj",
+            "layers.24.mlp.down_proj",
+            "layers.25.mlp.down_proj",
+            "layers.26.mlp.down_proj",
+            "layers.27.mlp.down_proj",
+            "layers.28.mlp.down_proj",
+            "layers.29.mlp.down_proj"
+          ],
+          "review_margin": 2,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj",
+            "layers.15.mlp.down_proj",
+            "layers.16.mlp.down_proj",
+            "layers.17.mlp.down_proj",
+            "layers.18.mlp.down_proj",
+            "layers.19.mlp.down_proj",
+            "layers.20.mlp.down_proj",
+            "layers.21.mlp.down_proj",
+            "layers.22.mlp.down_proj",
+            "layers.23.mlp.down_proj",
+            "layers.24.mlp.down_proj",
+            "layers.25.mlp.down_proj",
+            "layers.26.mlp.down_proj",
+            "layers.27.mlp.down_proj",
+            "layers.28.mlp.down_proj",
+            "layers.29.mlp.down_proj"
+          ],
+          "review_margin": 4,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj"
+          ],
+          "review_margin": 0,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj"
+          ],
+          "review_margin": 0.25,
+          "validation": {
+            "accuracy": 0.75,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj"
+          ],
+          "review_margin": 0.5,
+          "validation": {
+            "accuracy": 0.75,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj"
+          ],
+          "review_margin": 1,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj"
+          ],
+          "review_margin": 2,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj",
+            "layers.7.mlp.down_proj",
+            "layers.8.mlp.down_proj",
+            "layers.9.mlp.down_proj",
+            "layers.10.mlp.down_proj",
+            "layers.11.mlp.down_proj",
+            "layers.12.mlp.down_proj",
+            "layers.13.mlp.down_proj",
+            "layers.14.mlp.down_proj"
+          ],
+          "review_margin": 4,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj"
+          ],
+          "review_margin": 0,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 0.25,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj"
+          ],
+          "review_margin": 0.25,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 0.25,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj"
+          ],
+          "review_margin": 0.5,
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 0.25,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj"
+          ],
+          "review_margin": 1,
+          "validation": {
+            "accuracy": 0.75,
+            "review_recall": 0.5,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj"
+          ],
+          "review_margin": 2,
+          "validation": {
+            "accuracy": 0.75,
+            "review_recall": 0.5,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj",
+            "layers.2.mlp.down_proj",
+            "layers.3.mlp.down_proj",
+            "layers.4.mlp.down_proj",
+            "layers.5.mlp.down_proj",
+            "layers.6.mlp.down_proj"
+          ],
+          "review_margin": 4,
+          "validation": {
+            "accuracy": 0.875,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj"
+          ],
+          "review_margin": 0,
+          "validation": {
+            "accuracy": 0.875,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj"
+          ],
+          "review_margin": 0.25,
+          "validation": {
+            "accuracy": 0.875,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj"
+          ],
+          "review_margin": 0.5,
+          "validation": {
+            "accuracy": 0.875,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj"
+          ],
+          "review_margin": 1,
+          "validation": {
+            "accuracy": 0.875,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj"
+          ],
+          "review_margin": 2,
+          "validation": {
+            "accuracy": 0.875,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj",
+            "layers.1.mlp.down_proj"
+          ],
+          "review_margin": 4,
+          "validation": {
+            "accuracy": 1,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj"
+          ],
+          "review_margin": 0,
+          "validation": {
+            "accuracy": 0.875,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj"
+          ],
+          "review_margin": 0.25,
+          "validation": {
+            "accuracy": 0.875,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj"
+          ],
+          "review_margin": 0.5,
+          "validation": {
+            "accuracy": 0.875,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj"
+          ],
+          "review_margin": 1,
+          "validation": {
+            "accuracy": 0.875,
+            "review_recall": 0.75,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj"
+          ],
+          "review_margin": 2,
+          "validation": {
+            "accuracy": 1,
+            "review_recall": 1,
+            "rows": 8
+          }
+        },
+        {
+          "modules": [
+            "layers.0.mlp.down_proj"
+          ],
+          "review_margin": 4,
+          "validation": {
+            "accuracy": 1,
+            "review_recall": 1,
+            "rows": 8
+          }
+        }
+      ],
+      "review_margin": 4,
+      "adapter_manifest_sha256": "dc2eaa2abda223d782d3b1594290c902f1930993095680013e2c45d45d675b0e",
+      "stability_holdout": {
+        "accuracy": 0.9375,
+        "review_recall": 1,
+        "rows": 16
+      },
+      "final_holdout": {
+        "accuracy": 1,
+        "review_recall": 1,
+        "rows": 12
+      },
+      "release_holdout": {
+        "accuracy": 0.75,
+        "review_recall": 0.6666666666666666,
+        "rows": 12
+      },
+      "stability_data_sha256": {
+        "datasets/adaptation_train_extension.jsonl": "7fffb9bef4337273f0de781b87653366b3b2bb045b41a432a09ebf7cd534d992",
+        "datasets/adaptation_stability_holdout.jsonl": "3cf510c17b304812ebbf678b0566e47af2b44154c40f8e04023d5b95fc795c59",
+        "datasets/adaptation_final_holdout.jsonl": "7ce099ee86e1dd76074954ac72e7c59d2a49ade753827905bf9fe72543b7ac67",
+        "datasets/adaptation_release_holdout.jsonl": "b8c3fa226ab855e6a33f85e408d687d70800126891887db3da2fda3d4d6aa25b"
+      },
+      "batch1_cached_p50_ms": 87.87129100005586,
+      "runtime": {
+        "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+        "machine": "x86_64",
+        "python": "3.12.16",
+        "torch": "2.16.0+cpu",
+        "cpu_threads": 2,
+        "logical_cpus": 4
+      },
+      "peak_process_rss_bytes": 2118541312
+    },
+    "quality_gate": {
+      "candidates": {
+        "fp32": {
+          "qualified": false,
+          "reasons": [
+            "release_holdout_heldout_accuracy_below_floor",
+            "release_holdout_heldout_review_recall_below_floor",
+            "release_holdout_heldout_review_recall_below_base"
+          ]
+        },
+        "int8": {
+          "qualified": false,
+          "reasons": [
+            "release_holdout_heldout_review_recall_below_floor",
+            "release_holdout_heldout_review_recall_below_base"
+          ]
+        }
+      },
+      "active": null,
+      "production_approved": false,
+      "scope": "local_lab_only"
+    }
+  }
+}

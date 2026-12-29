@@ -1,3 +1,11 @@
+# EAEP verification record — First Edition, educational maintenance v1.0.0
+
+The acceptance scope is defined in EDUCATIONAL_RELEASE_SCOPE.md. The original edition evidence below is preserved as history, not an assertion of new execution. Positive routing-model qualification is **failed**, not waived or passed. The educational guard verifies actual measured rejection and manual-review fallback. Independent production acceptance is **not claimed**. Actual final exact-release evidence (commit, workflow job results, archive SHA-256 and clean reader walkthrough) is attached separately to the tagged release, since the archive cannot contain its own digest or resulting post-build run IDs.
+
+See reports/verification/stabilization-v1-observed.json for preserved actual third-candidate measurements (source 03cfece901173253280d283ef73a04d762308f37), STABILIZATION.md for the full progression, KUBERNETES_STABILIZATION.md for measured isolated recovery, and THIRD_PARTY_NOTICES.md for bounded dependency and licensing review. The third-candidate strict qualification failure is publicly retained: https://github.com/xtovadking/ai-engineering-interview-mastery/actions/runs/52621320519. All 123 predecessor CPU regression checks passed; the final source adds a separate fail-closed educational regression test and must be freshly verified. The original first-edition public release remains unchanged.
+
+## Historical edition records
+
 # EAEP First Edition educational pre-release 0.2.6
 
 **Verification scope:** controlled educational labs, not production acceptance. Source tag `v0.2.6-first-edition`. The edition-specific verification summary attached to this release identifies the exact final source, archive digest and observed final hosted and download checks. Prior evidence is not presented as a new exact-revision result.

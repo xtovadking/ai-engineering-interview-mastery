@@ -1,3 +1,16 @@
+# v1.0.0 — stable educational maintenance companion
+
+**AI Engineering Interview Mastery — Xto Vadking, First Edition.** Educational stability only. No production approval.
+
+- Preserve the immutable `v0.2.6-first-edition` ZIP and all 70-section resources; book edition links unchanged.
+- Correct missing knowledge manifest in capstone Docker image; actual isolated Kubernetes recovery harness with two replicas, pod replacement, and equal recovered business outcome.
+- Supplemental consensus NLI judge with pinned two-model inference, synthetic 48-case evaluation, and zero false acceptances in the preceding actual candidate run. Original causal-LM judge failure retained.
+- Stabilized routing training, validation-only selective quantization and risk-sensitive margin, frozen holdout sets. Both optimized variants failed the fresh holdout quality gate. No model promoted. The educational exercise checks the real measured rejection and manual-review fallback; the strict positive qualification gate remains unchanged.
+- Disclose optional Pillow advisory with no published patch, PyTorch advisory-query gap, and absent independent legal/security review. Use generated RGB fixtures only. Live paid APIs, GPU/Q-LoRA/vLLM, and hosted telemetry remain optional/unverified.
+- Reader package, source revision, SHA-256, exact final run links and statuses in the separate release verification summary. Setup: Python 3.12.16; README instructions. Individual educational use only, see USAGE.md. Report sanitized reproducible issues via GitHub Issues.
+
+## Original first-edition release history
+
 # First Edition educational pre-release 0.2.6
 
 **AI Engineering Interview Mastery — Xto Vadking**. Edition tag: `v0.2.6-first-edition`. Individual educational use only; see USAGE.md and THIRD_PARTY_NOTICES.md.

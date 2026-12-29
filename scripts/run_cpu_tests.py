@@ -14,7 +14,7 @@ MODULES = [
       ("partition", "regression", "clustering", "calibrated_oof", "error_slices", "threshold")],
     "tests.test_ml_candidate", "tests.test_generation", "tests.test_governed_generation",
     "tests.test_retrieval", "tests.test_hybrid_retrieval", "tests.test_rag_pipeline",
-    "tests.test_capstone", "tests.test_live_local", "tests.test_reader_recovery", "tests.test_restored_core", "tests.test_agent_integration", "tests.test_evaluation_security", "tests.test_mock_solutions", "tests.test_rubric", "tests.test_readiness", "tests.test_stabilization",
+    "tests.test_capstone", "tests.test_live_local", "tests.test_reader_recovery", "tests.test_restored_core", "tests.test_agent_integration", "tests.test_evaluation_security", "tests.test_mock_solutions", "tests.test_rubric", "tests.test_readiness", "tests.test_stabilization", "tests.test_educational_release",
 ]
 if __name__ == "__main__":
     suite = unittest.defaultTestLoader.loadTestsFromNames(MODULES)

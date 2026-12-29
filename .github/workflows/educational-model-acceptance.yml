@@ -1,0 +1,75 @@
+name: EAEP Educational Model Acceptance
+on:
+  push:
+    branches: [release/educational-v1, main]
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  HF_HUB_DISABLE_TELEMETRY: "1"
+  HF_HUB_DISABLE_IMPLICIT_TOKEN: "1"
+  OMP_NUM_THREADS: "4"
+  MKL_NUM_THREADS: "4"
+jobs:
+  routing-fail-closed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.16"
+      - run: python -m pip install -r environment/requirements-dl.txt
+      - run: python -m pip install -r environment/requirements-core.txt -r environment/requirements-optimization.txt
+      - run: python -m pip check
+      - run: python -m eaep.optimization.lora --download --stabilization
+      - run: python -m eaep.optimization.benchmark --variant fp32
+      - run: python -m eaep.optimization.benchmark --variant int8
+      - run: python -m eaep.optimization.release
+      - name: Verify measured rejection and business fallback (not positive model qualification)
+        run: python -m scripts.verify_educational_routing
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: educational-route-evidence
+          path: |
+            reports/adaptation.json
+            reports/benchmark_fp32.json
+            reports/benchmark_int8.json
+            reports/benchmark_manifest.json
+            reports/model_release.json
+            reports/educational_routing_gate.json
+          if-no-files-found: error
+  nli-judge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.16"
+      - run: python -m pip install -r environment/requirements-dl.txt
+      - run: python -m pip install -r environment/requirements-core.txt -r environment/requirements-optimization.txt
+      - run: python -m pip check
+      - run: python -m eaep.evaluation.nli_judge --download
+      - name: Require actual positive entailment judge qualification
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("reports/nli_judge_stability.json").read_text())
+          assert r["production_approved"] is False
+          for name,count in (("judge_calibration",12),("judge_stability_holdout",20),("judge_final_holdout",16)):
+              d=r["datasets"][name]
+              assert len(d["cases"])==count
+              assert sum(d[k] for k in ("tp","tn","false_accept","false_reject"))==count
+              assert d["accuracy"]>=0.8 and d["false_accept"]==0
+              assert d["qualified_for_lab"] is True
+          assert r["qualified_for_lab"] is True
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: educational-judge-evidence
+          path: reports/nli_judge_stability.json
+          if-no-files-found: warn

@@ -1,7 +1,7 @@
 # AI Engineering Interview Mastery — EAEP companion
 Master Python Coding, Machine Learning, LLMs, RAG, AI Agents, MCP, System Design, MLOps, and LLMOps with Practical Questions, Challenges, and Mock Interviews
 
-**Xto Vadking — First Edition, educational pre-release 0.2.6. Not production approved.** The clean 0.2.5 source passed all nine hosted workflow jobs; both optimization candidates and the local semantic judge failed qualification. The exact edition revision is independently checked before release; see the attached edition verification summary for its observed results.
+**Xto Vadking — First Edition, stable educational companion v1.0.0. Not production approved.** Stability applies to reproducible teaching material and lab behavior, not the qualification of every experimental model. The original first-edition download remains immutable. The optional routing-model positive quality gate failed: both candidate variants were rejected and manual review is the safe outcome. The original causal-LM judge also failed; the supplemental consensus NLI judge passed its synthetic calibration and holdouts. See [Educational Release Scope](EDUCATIONAL_RELEASE_SCOPE.md), [Stabilization](STABILIZATION.md) and [Verification](VERIFICATION.md).
 
 The Enterprise AI Engineering Platform is a fictional multi-tenant support-ticket teaching project. This ZIP includes 260 question records, 35 coding challenges, 12 design cases and rubrics, five complete mock rounds, original synthetic data, source, tests and deployment instructions. Original synthetic candidate artifacts are preserved; fresh execution evidence is in VERIFICATION.md. Chapters 6.3–9 were reconstructed where the later source checkpoint was unavailable; reconstructed training and evaluation fixtures are explicitly separate from historical outcomes. See VERIFICATION.md and CHAPTER_RESOURCES.csv.
 
@@ -9,7 +9,7 @@ The Enterprise AI Engineering Platform is a fictional multi-tenant support-ticke
 
 [Kindle](https://www.amazon.com/dp/B0HWDXCFSX) · [Paperback](https://www.amazon.com/dp/B0HY8VVJDN) · [Hardcover](https://www.amazon.com/dp/B0HY99BQKB)
 
-This development branch includes an additional [stabilization candidate](STABILIZATION.md). It does not replace the published first-edition archive.
+This maintenance edition supplements the published first-edition companion (the earlier version-specific tag and ZIP remain available). The approved educational scope explicitly excludes production model qualification and optional external services.
 
 ## Installation and usage
 
@@ -34,7 +34,7 @@ Windows PowerShell uses .\.venv\Scripts\Activate.ps1. The basic CPU profile need
 | 6 | requirements-agents.txt and requirements-graph.txt; python -m eaep.agents.graph_demo; python -m eaep.mcp.client; python -m eaep.agents.orchestration_demo |
 | 7 | CPU torch + requirements-optimization.txt; python -m eaep.optimization.lora --download; python -m eaep.optimization.benchmark --variant fp32 (repeat int8); python -m eaep.optimization.release; python -m eaep.optimization.release_demo |
 | 8 | requirements-distributed.txt; python -m eaep.distributed.demo; python -m eaep.distributed.load; python -m eaep.distributed.recovery; capstone.md for Compose |
-| 8 multimodal | requirements-multimodal.txt + CPU torch; python -m eaep.cases.multimodal --download |
+| 8 multimodal | requirements-multimodal.txt + CPU torch; python -m eaep.cases.multimodal --download (generated RGB fixtures only; see security notice) |
 | 9 | separate requirements-ragas.txt and requirements-deepeval.txt; requirements-ops.txt; optional requirements-langfuse.txt; python -m eaep.ops.release; python -m eaep.ops.diagnostics; python -m eaep.ops.mlflow_train artifacts/mlflow |
 | 10 | capstone.md; python -m eaep.ops.interview_incident; tests/test_capstone.py; eaep.enterprise for native integration |
 | A–C | interview/questions.jsonl, challenges/inventory.jsonl, design/inventory.jsonl, mock/README.md, mock/assessment-guide.md, interview/competency-map.csv |
@@ -68,7 +68,7 @@ Work in a disposable copy of the extracted repository when regenerating data, tr
     python -m eaep.retrieval.evaluate
     python -m eaep.rag.evaluate
 
-The explicit EAEP_TEST_PRETRAINED switch enables execution after the pinned download succeeds (PowerShell: set $env:EAEP_TEST_PRETRAINED = "1" before the command). A skipped pretrained test means the model or profile is unavailable, not a pass. The optional adaptation profile is core + CPU torch + requirements-optimization.txt; run the chapter's LoRA download/training, benchmark and gate commands only after the model is accessible. Do not invent results when download fails.
+The explicit EAEP_TEST_PRETRAINED switch enables execution after the pinned download succeeds (PowerShell: set $env:EAEP_TEST_PRETRAINED = "1" before the command). A skipped pretrained test means the model or profile is unavailable, not a pass. The optional adaptation profile is core + CPU torch + requirements-optimization.txt; run the chapter's LoRA download/training, benchmark and gate commands only after the model is accessible. The supplemental stabilization lab is documented in STABILIZATION.md. No candidate is approved by a failed gate. Do not invent results when download fails.
 
 For the isolated operations venv install:
 
@@ -83,7 +83,7 @@ On Windows PowerShell set `$env:EAEP_REGISTRY_TEST = "1"`. Use a disposable proj
 - Run the pinned LoRA training commands for the new 40-row synthetic fixture. The adapter and reports/adaptation.json are generated on execution; the lost historical weights are not fabricated. The CPU baseline and merged adapter normalize parameters to FP32 before dynamic INT8 quantization; this avoids unsupported BF16 activation input. Run FP32 and INT8 benchmarks; batch-one p50/p95, aggregate throughput, quality, cache agreement, serialized state bytes and platform-specific peak process RSS (not GPU memory) are recorded. reports/benchmark_manifest.json is generated when both reports exist. Export optional merged weights via python -m eaep.optimization.export_for_vllm; see serve_vllm.md.
 - Golden evaluation data are newly reconstructed. The curated judge replay exercises disagreement logic, not actual LLM inference. The local judge uses real pretrained weights and a separately labeled 12-case calibration: from the CPU optimization environment run python -m eaep.evaluation.local_judge --download --calibrate. The lab qualification rule is accuracy >=0.8 and zero false acceptances; results never authorize production. Optional hosted judge requires separately approved provider access.
 - After registering a model, run python -m eaep.ops.governed_release "sqlite:///$(pwd)/artifacts/mlflow/tracking.db" for actual registry/release evidence. The historical metrics are not fresh executions.
-- Native deployment, checkpoint and effect orchestration are in capstone.md. Clean-repository source run 52552845395 passed all nine jobs: native PostgreSQL/Redis recovery, MiniLM, native pgvector/RLS, joined enterprise fixture, actual adapter/INT8 benchmarks and the independent local semantic judge calibration. The judge failed qualification and the adapted candidates were rejected. Earlier run IDs in VERIFICATION.md are historical staging records, not public run links. Local actual MCP v2 and MLflow SQLite tests are recorded separately. Optional Kubernetes is for the synthetic capstone.
+- Native deployment, checkpoint and effect orchestration are in capstone.md. Clean-repository source run 52552845395 passed all nine jobs: native PostgreSQL/Redis recovery, MiniLM, native pgvector/RLS, joined enterprise fixture, actual adapter/INT8 benchmarks and the independent local semantic judge calibration. The original judge failed qualification and the adapted candidates were rejected. Earlier run IDs in VERIFICATION.md are historical staging records, not public run links. Local actual MCP v2 and MLflow SQLite tests are recorded separately. The supplemental pinned consensus judge passed its 48 synthetic cases with zero false accepts; optional Kubernetes has actual isolated two-replica pod recovery evidence. The attached v1.0.0 verification summary records the exact new release revision.
 
 ## Focused verification
 
@@ -94,14 +94,16 @@ Run optional and native tests in their declared environments. Native tests requi
 
 ## Security and use
 
-Generate .env with python scripts/create_local_env.py; it refuses to overwrite existing credentials. .env.example contains inert values. Never commit secrets, private employer/customer data, caches or the manuscript. Keep endpoints local and use synthetic inputs. See USAGE.md and THIRD_PARTY_NOTICES.md. Paid APIs, hosted observability, GPU, cloud and cluster services are optional and may incur charges.
+Generate .env with python scripts/create_local_env.py; it refuses to overwrite existing credentials. .env.example contains inert values. Never commit secrets, private employer/customer data, caches or the manuscript. Keep endpoints local and use synthetic inputs. See USAGE.md and THIRD_PARTY_NOTICES.md. Paid APIs, hosted observability, GPU, cloud and cluster services are optional and may incur charges. **Optional multimodal security limitation:** Pillow 13.0.0 has advisory [GHSA-rr9w-vmjp-9cg9](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9) with no patched release listed at the 29 December 2026 check. The lab uses only locally generated RGB PNGs and does not invoke ImageMath. Do not use arbitrary or untrusted uploaded images; do not expose this exercise as a public service. Reassess the pin when a fix is available. No external independent legal/security certification is claimed.
 
 ## Edition and release download
 
 Repository: https://github.com/xtovadking/ai-engineering-interview-mastery
 
-First Edition release: https://github.com/xtovadking/ai-engineering-interview-mastery/releases/tag/v0.2.6-first-edition
+Stable educational maintenance release: https://github.com/xtovadking/ai-engineering-interview-mastery/releases/tag/v1.0.0
 
-Download the attached `ai-engineering-interview-mastery-eaep-v0.2.6-first-edition.zip` and its release verification summary; the summary identifies the exact ZIP SHA-256 and source revision. Check the digest before extraction (Linux: `sha256sum ai-engineering-interview-mastery-eaep-v0.2.6-first-edition.zip`; macOS: `shasum -a 256 ai-engineering-interview-mastery-eaep-v0.2.6-first-edition.zip`; PowerShell: `Get-FileHash ai-engineering-interview-mastery-eaep-v0.2.6-first-edition.zip -Algorithm SHA256`). Do not use GitHub's automatically generated source archive as a substitute. The internal SHA256SUMS.txt covers the payload after extraction. This is the approved individual-study resource, not a production-ready system or an open-source licensing grant. The edition-specific pre-release tag remains fixed; later corrections should use new release tags.
+Download the attached `ai-engineering-interview-mastery-eaep-v1.0.0.zip` and release verification summary. The attached summary identifies the source revision and exact archive SHA-256. Check the digest before extraction (Linux: `sha256sum ai-engineering-interview-mastery-eaep-v1.0.0.zip`; macOS: `shasum -a 256 ai-engineering-interview-mastery-eaep-v1.0.0.zip`; PowerShell: `Get-FileHash ai-engineering-interview-mastery-eaep-v1.0.0.zip -Algorithm SHA256`). Do not use GitHub's automatic source archive in its place. The internal SHA256SUMS.txt covers the payload after extraction. From an exact clean source checkout, reconstruct the archive using `python scripts/build_educational_archive.py --output /tmp/ai-engineering-interview-mastery-eaep-v1.0.0.zip`. Windows users may use any writable absolute output path outside the source tree.
+
+Original edition-specific release retained for readers following the printed book: https://github.com/xtovadking/ai-engineering-interview-mastery/releases/tag/v0.2.6-first-edition — original attached `ai-engineering-interview-mastery-eaep-v0.2.6-first-edition.zip` (original SHA-256 `3aced9925c8cefe7222a5bcc73d7cba93a494247dca4cb80498383d97e224b5c`). Neither the original archive nor the printed-book instructions is replaced. This is an individual-study resource, not a production-ready system or a general open-source licensing grant.
 
 Report reproducible issues through GitHub Issues using the repository Issues tab: include section/challenge ID, Python/platform, sanitized command and traceback, and expected versus observed behavior. Never include API tokens, actual customer data, full manuscript pages or confidential employer materials. See USAGE.md for approved educational-use terms and THIRD_PARTY_NOTICES.md for independent third-party terms.

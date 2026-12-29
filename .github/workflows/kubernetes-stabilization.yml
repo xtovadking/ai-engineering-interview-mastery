@@ -1,7 +1,7 @@
 name: EAEP Isolated Kubernetes Capstone
 on:
   push:
-    branches: [stabilization/kubernetes-capstone, stabilization/first-edition-v1]
+    branches: [stabilization/kubernetes-capstone, stabilization/first-edition-v1, release/educational-v1, main]
   workflow_dispatch:
 permissions:
   contents: read
