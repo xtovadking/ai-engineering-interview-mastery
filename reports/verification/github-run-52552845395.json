@@ -1,0 +1,888 @@
+{
+  "repository": "xtovadking/ai-engineering-interview-mastery",
+  "commit": "c5ef9700dccf0bea8f6b35bf23fe09324cdae64c",
+  "tree": "145c185f5c7b42a8ef9d4d371644e3d30b681a4b",
+  "workflow": {
+    "id": 52552845395,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/xtovadking/ai-engineering-interview-mastery/actions/runs/52552845395",
+    "jobs": [
+      {
+        "id": 162599471070,
+        "name": "local-judge",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-optimization.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-dl.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run python -m pip check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run python -m eaep.evaluation.local_judge --download --calibrate",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Confirm measured calibration and fail-closed policy",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17
+          }
+        ],
+        "evidence": [
+          "2026-12-29T15:34:00.2637183Z   \"tp\": 6,",
+          "2026-12-29T15:34:00.2637605Z   \"tn\": 0,",
+          "2026-12-29T15:34:00.2638039Z   \"false_accept\": 6,",
+          "2026-12-29T15:34:00.2638511Z   \"false_reject\": 0,",
+          "2026-12-29T15:34:00.2638969Z   \"accuracy\": 0.5,",
+          "2026-12-29T15:34:00.2641503Z   \"qualified_for_lab\": false,",
+          "2026-12-29T15:34:00.2642034Z   \"production_approved\": false",
+          "2026-12-29T15:33:43.4822364Z No broken requirements found."
+        ]
+      },
+      {
+        "id": 162599471443,
+        "name": "cpu",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-test.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run python scripts/verify_environment.py",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run python -m pip check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run python scripts/verify_companion.py",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Run python scripts/run_cpu_tests.py",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17
+          }
+        ],
+        "evidence": [
+          "2026-12-29T15:30:23.7224632Z No broken requirements found.",
+          "2026-12-29T15:30:23.8418770Z   \"production_approved\": false",
+          "2026-12-29T15:30:29.4372394Z Ran 117 tests in 3.890s",
+          "2026-12-29T15:30:29.4372994Z OK"
+        ]
+      },
+      {
+        "id": 162599471498,
+        "name": "deep-ml",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-ml.txt -r environment/requirements-test.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-dl.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run python -m pip check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run python -m unittest tests.challenges.test_ml_modeling tests.challenges.test_attention tests.challenges.test_neural_basics tests.challenges.test_pretraining tests.test_deep_candidate tests.challenges.test_distillation -v",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          }
+        ],
+        "evidence": [
+          "2026-12-29T15:30:54.9980843Z No broken requirements found.",
+          "2026-12-29T15:31:02.1544829Z Ran 25 tests in 4.086s",
+          "2026-12-29T15:31:02.1545394Z OK"
+        ]
+      },
+      {
+        "id": 162599471510,
+        "name": "native-queue",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-distributed.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run python scripts/create_local_env.py",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run docker compose config --quiet",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run docker compose up -d --build --wait",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Run docker image inspect --format '{{json .RepoDigests}}' postgres:17.12-trixie redis:8.4.10-trixie",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Run python -m scripts.native_queue_recovery",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Run EAEP_NATIVE_TEST=1 python -m scripts.native_queue_load --workers 1",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Run docker compose up -d --scale worker=2 --wait",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Run EAEP_NATIVE_TEST=1 python -m scripts.native_queue_load --workers 2",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12
+          },
+          {
+            "name": "Run docker compose ps -a",
+            "status": "completed",
+            "conclusion": "skipped",
+            "number": 13
+          },
+          {
+            "name": "Run docker compose down -v",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 27
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 28
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 29
+          }
+        ],
+        "evidence": [
+          "2026-12-29T15:31:57.0243935Z   \"database_restart_preserved_result\": true,",
+          "2026-12-29T15:31:57.0244817Z   \"duplicate_admission_conflict_validated\": true,",
+          "2026-12-29T15:32:03.1493483Z   \"submitted\": 60,",
+          "2026-12-29T15:32:03.1494266Z   \"completed\": 60,",
+          "2026-12-29T15:32:03.1494646Z   \"errors\": 0,",
+          "2026-12-29T15:32:03.1495579Z   \"admission\": {",
+          "2026-12-29T15:32:03.1495985Z     \"p50_ms\": 62.42052600001102,",
+          "2026-12-29T15:32:03.1496406Z     \"p95_ms\": 110.96707300004027",
+          "2026-12-29T15:32:03.1497183Z   \"completion\": {",
+          "2026-12-29T15:32:03.1497591Z     \"p50_ms\": 589.1255755000202,",
+          "2026-12-29T15:32:03.1498013Z     \"p95_ms\": 783.6159350000003",
+          "2026-12-29T15:32:03.1498857Z   \"throughput_per_second\": 12.720015950849204,",
+          "2026-12-29T15:32:10.7035598Z   \"submitted\": 60,",
+          "2026-12-29T15:32:10.7036487Z   \"completed\": 60,",
+          "2026-12-29T15:32:10.7036775Z   \"errors\": 0,",
+          "2026-12-29T15:32:10.7037514Z   \"admission\": {",
+          "2026-12-29T15:32:10.7037818Z     \"p50_ms\": 91.15627750000499,",
+          "2026-12-29T15:32:10.7038138Z     \"p95_ms\": 135.53448700002946",
+          "2026-12-29T15:32:10.7038715Z   \"completion\": {",
+          "2026-12-29T15:32:10.7039006Z     \"p50_ms\": 407.4620784999752,",
+          "2026-12-29T15:32:10.7039329Z     \"p95_ms\": 510.69678999999724",
+          "2026-12-29T15:32:10.7039940Z   \"throughput_per_second\": 18.05234481189182,",
+          "2026-12-29T15:31:57.0245303Z   \"production_approved\": false",
+          "2026-12-29T15:32:03.1499297Z   \"production_approved\": false",
+          "2026-12-29T15:32:10.7040309Z   \"production_approved\": false",
+          "2026-12-29T15:31:57.0242025Z   \"redis_stopped_fallback\": true,",
+          "2026-12-29T15:31:57.0242462Z   \"stopped_worker_pending_recovered\": true,",
+          "2026-12-29T15:31:57.0244551Z   \"new_work_after_database_restart\": true,",
+          "2026-12-29T15:31:57.0245096Z   \"scope_denied\": true,",
+          "2026-12-29T15:32:03.1495086Z   \"idempotent_replays_and_prediction_equality\": true,",
+          "2026-12-29T15:32:10.7037116Z   \"idempotent_replays_and_prediction_equality\": true,"
+        ]
+      },
+      {
+        "id": 162599471610,
+        "name": "agent-provider",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-graph.txt -r environment/requirements-providers.txt -r environment/requirements-test.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run python -m pip check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run NO_PROXY=\"*\" no_proxy=\"*\" python -m unittest tests.test_resume tests.test_mcp tests.test_tools tests.test_providers -v",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13
+          }
+        ],
+        "evidence": [
+          "2026-12-29T15:30:27.1738152Z No broken requirements found.",
+          "2026-12-29T15:30:34.0629697Z Ran 30 tests in 4.736s",
+          "2026-12-29T15:30:34.0630059Z OK"
+        ]
+      },
+      {
+        "id": 162599471660,
+        "name": "operations",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-ops.txt -r environment/requirements-test.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run python -m pip check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run NO_PROXY=\"*\" no_proxy=\"*\" EAEP_REGISTRY_TEST=1 python -m unittest tests.test_release tests.test_ops -v",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13
+          }
+        ],
+        "evidence": [
+          "2026-12-29T15:30:48.1322109Z No broken requirements found.",
+          "2026-12-29T15:30:57.6896153Z Ran 3 tests in 9.435s",
+          "2026-12-29T15:30:57.6897079Z OK"
+        ]
+      },
+      {
+        "id": 162599471675,
+        "name": "multimodal",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-multimodal.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-dl.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run python -m pip check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run python -m eaep.cases.multimodal --download",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Check actual scoped multimodal output",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 17
+          }
+        ],
+        "evidence": [
+          "2026-12-29T15:31:20.1280320Z   \"queries\": [",
+          "2026-12-29T15:31:20.1306465Z   \"recall_at_3\": 1.0,",
+          "2026-12-29T15:31:20.1328701Z   \"qualified_for_lab\": true,",
+          "2026-12-29T15:31:20.1329170Z   \"all_scope_and_self_retrieval_checks\": true,",
+          "2026-12-29T15:31:20.1329683Z   \"production_approved\": false",
+          "2026-12-29T15:31:02.4709717Z No broken requirements found."
+        ]
+      },
+      {
+        "id": 162599471803,
+        "name": "adaptation",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-dl.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-optimization.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run python -m pip check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run python -m eaep.optimization.lora --download",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Run python -m eaep.optimization.benchmark --variant fp32",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Run python -m eaep.optimization.benchmark --variant int8",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Run python -m eaep.optimization.release",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Check measured artifacts and policy outcomes",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 21
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 22
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 23
+          }
+        ],
+        "evidence": [
+          "2026-12-29T15:32:27.9880701Z       \"accuracy\": 0.375,",
+          "2026-12-29T15:32:27.9882410Z       \"accuracy\": 0.375,",
+          "2026-12-29T15:32:27.9884144Z       \"accuracy\": 0.625,",
+          "2026-12-29T15:32:27.9886361Z       \"accuracy\": 0.5,",
+          "2026-12-29T15:32:27.9887661Z   \"production_approved\": false",
+          "2026-12-29T15:32:56.5295460Z     \"accuracy\": 0.5,",
+          "2026-12-29T15:32:56.5296803Z     \"accuracy\": 0.625,",
+          "2026-12-29T15:32:56.5297833Z   \"batch1_cached_p95_ms\": 238.453743000008,",
+          "2026-12-29T15:32:56.5308301Z   \"throughput_tokens_per_second\": 28.657780129009975,",
+          "2026-12-29T15:32:56.5308674Z   \"serialized_state_bytes\": 538167007,",
+          "2026-12-29T15:32:56.5309580Z   \"production_approved\": false,",
+          "2026-12-29T15:32:56.5309900Z   \"batch1_cached_p50_ms\": 234.660851000001,",
+          "2026-12-29T15:32:56.5312569Z   \"peak_process_rss_bytes\": 1683734528",
+          "2026-12-29T15:33:12.5741573Z     \"accuracy\": 0.375,",
+          "2026-12-29T15:33:12.5743380Z     \"accuracy\": 0.125,",
+          "2026-12-29T15:33:12.5744793Z   \"batch1_cached_p95_ms\": 118.64605599998868,",
+          "2026-12-29T15:33:12.5760434Z   \"throughput_tokens_per_second\": 62.771124059899655,",
+          "2026-12-29T15:33:12.5761027Z   \"serialized_state_bytes\": 219825175,",
+          "2026-12-29T15:33:12.5761902Z   \"production_approved\": false,",
+          "2026-12-29T15:33:12.5762336Z   \"batch1_cached_p50_ms\": 112.69153899999651,",
+          "2026-12-29T15:33:12.5766067Z   \"peak_process_rss_bytes\": 1560354816",
+          "2026-12-29T15:33:13.5110690Z       \"qualified\": false,",
+          "2026-12-29T15:33:13.5115027Z       \"qualified\": false,",
+          "2026-12-29T15:33:13.5119867Z   \"active\": null,",
+          "2026-12-29T15:33:13.5120299Z   \"production_approved\": false,",
+          "2026-12-29T15:33:13.5507781Z       \"qualified\": false,",
+          "2026-12-29T15:33:13.5510390Z       \"qualified\": false,",
+          "2026-12-29T15:33:13.5512440Z   \"active\": null,",
+          "2026-12-29T15:33:13.5512941Z   \"production_approved\": false,",
+          "2026-12-29T15:31:08.6917032Z No broken requirements found."
+        ]
+      },
+      {
+        "id": 162599472017,
+        "name": "pretrained-native",
+        "status": "completed",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 2
+          },
+          {
+            "name": "Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 3
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-dl.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 4
+          },
+          {
+            "name": "Run python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-distributed.txt -r environment/requirements-graph.txt -r environment/requirements-embeddings.txt -r environment/requirements-retrieval.txt -r environment/requirements-providers.txt -r environment/requirements-ops.txt -r environment/requirements-test.txt",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 5
+          },
+          {
+            "name": "Run python -m pip check",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 6
+          },
+          {
+            "name": "Run python -m eaep.retrieval.minilm --download",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 7
+          },
+          {
+            "name": "Run EAEP_TEST_PRETRAINED=1 python -m unittest tests.test_pretrained_embeddings -v",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 8
+          },
+          {
+            "name": "Run python -m eaep.retrieval.evaluate",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 9
+          },
+          {
+            "name": "Run python -m eaep.rag.evaluate",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 10
+          },
+          {
+            "name": "Resolve versioned pgvector image to immutable digest",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 11
+          },
+          {
+            "name": "Run python scripts/create_local_env.py",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 12
+          },
+          {
+            "name": "Run docker compose -f compose.yaml -f compose.enterprise.yaml config --quiet",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 13
+          },
+          {
+            "name": "Run docker compose -f compose.yaml -f compose.enterprise.yaml up -d --build --wait",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 14
+          },
+          {
+            "name": "Exercise native scoped retrieval and checkpoint/release workflow",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 15
+          },
+          {
+            "name": "Run if [ -n \"${EAEP_PGVECTOR_IMAGE:-}\" ]; then",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 16
+          },
+          {
+            "name": "Post Run actions/setup-python@v5",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 31
+          },
+          {
+            "name": "Post Run actions/checkout@v4",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 32
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 33
+          }
+        ],
+        "evidence": [
+          "2026-12-29T15:32:03.6450239Z   \"recall_at_5\": 1.0,",
+          "2026-12-29T15:32:03.6451049Z   \"cases\": [",
+          "2026-12-29T15:32:03.6454698Z       \"passed\": true",
+          "2026-12-29T15:32:03.6457348Z       \"passed\": true",
+          "2026-12-29T15:32:03.6459997Z       \"passed\": true",
+          "2026-12-29T15:32:03.6464464Z       \"passed\": true",
+          "2026-12-29T15:32:03.6468634Z       \"passed\": true",
+          "2026-12-29T15:32:03.6472992Z       \"passed\": true",
+          "2026-12-29T15:32:03.6477006Z       \"passed\": true",
+          "2026-12-29T15:32:03.6483778Z       \"passed\": true",
+          "2026-12-29T15:32:03.6486422Z       \"passed\": true",
+          "2026-12-29T15:32:03.6489584Z       \"passed\": true",
+          "2026-12-29T15:32:03.6490409Z   \"passed\": 10,",
+          "2026-12-29T15:32:03.6491511Z   \"production_approved\": false",
+          "2026-12-29T15:33:51.6792485Z   \"production_approved\": false,",
+          "2026-12-29T15:33:51.6792846Z   \"prediction\": \"complete\",",
+          "2026-12-29T15:33:51.6793071Z   \"rag\": \"validated_draft\",",
+          "2026-12-29T15:33:51.6793283Z   \"tool_recovery\": \"staged_once\",",
+          "2026-12-29T15:33:51.6793772Z   \"spans\": 5",
+          "2026-12-29T15:31:38.7593197Z No broken requirements found.",
+          "2026-12-29T15:31:51.7957551Z Ran 2 tests in 4.133s",
+          "2026-12-29T15:31:51.7958088Z OK",
+          "2026-12-29T15:33:28.0735045Z Ran 3 tests in 5.336s",
+          "2026-12-29T15:33:28.0735999Z OK",
+          "2026-12-29T15:32:03.6449672Z   \"release_id\": \"aec22b64b8c664479cc6a8da1ad9e309de806b6276fff15a5662107f52918063\",",
+          "2026-12-29T15:33:27.6030172Z {\"hnsw_recall_at_3\": 1.0, \"index\": \"knowledge_vector_idx\", \"scope\": \"synthetic tenant t1\", \"forced_plan\": true, \"production_approved\": false}"
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "No independent production or legal/security certification.",
+    "Judge qualification failed (50% vs >=80%; six false accepts vs zero allowed). Adaptation candidates rejected by fixed thresholds.",
+    "Paid external API, GPU/vLLM/QLoRA, optional Kubernetes and hosted telemetry not executed. SDK mock transport and local isolated lab verified."
+  ]
+}

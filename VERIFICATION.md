@@ -1,3 +1,13 @@
+# EAEP First Edition educational pre-release 0.2.6
+
+**Verification scope:** controlled educational labs, not production acceptance. Source tag `v0.2.6-first-edition`. The edition-specific verification summary attached to this release identifies the exact final source, archive digest and observed final hosted and download checks. Prior evidence is not presented as a new exact-revision result.
+
+## Verified predecessor: clean repository candidate 0.2.5
+The exact clean source c5ef9700dccf0bea8f6b35bf23fe09324cdae64c (tree 145c185f5c7b42a8ef9d4d371644e3d30b681a4b) passed all nine jobs in https://github.com/xtovadking/ai-engineering-interview-mastery/actions/runs/52552845395. CPU 117, deep-ML 25, agent/provider 30, operations 3, MiniLM 2 and native 3 tests passed; counts overlap. Native queue recovery and replay completed, both worker configurations 60/60 with zero errors. CLIP Recall@3=1.0 and scope/self-retrieval checks passed; RAG Recall@5=1.0 and 10/10 fixture cases passed; HNSW Recall@3=1.0 on the scoped synthetic query. Both CPU adaptation candidates failed quality gates. Actual local judge TP=6, TN=0, false accepts=6, false rejects=0, accuracy=0.50 against 0.80 minimum and zero false accepts; the gate rejected qualification. The successful workflow asserts correct rejection. No live paid calls, GPU vLLM/QLoRA, optional Kubernetes or hosted telemetry acceptance. Independent rights and security certification not performed. The earlier clean extracted 0.2.5 reader walkthrough used Python 3.12.16, Linux x86_64, no inherited virtual environment, and passed all 117 CPU tests. See reports/verification/github-run-52552845395.json for the clean source's sanitized job and result evidence.
+
+## Historical verification records
+The records below intentionally preserve original statuses (including failed and blocked checks), which later observations above may supersede. Old run IDs may refer to private staging and are not intended as current public links. Model/provider-quality, optional environment and production limitations still apply.
+
 # Historical local EAEP verification candidate 0.2.0 — 28 December 2026
 **AI Engineering Interview Mastery | Xto Vadking | First Edition**  
 Status: **HOLD.** Local acceptance passed for the exercised profiles. Native enterprise, pretrained-model access, independent semantic judgment, public reader-download gate, hosted CI and full release authorization remain open. No production deployment or paid service was used.

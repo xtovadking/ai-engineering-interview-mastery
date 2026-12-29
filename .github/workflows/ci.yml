@@ -11,6 +11,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify release commit privacy without printing email values
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          python3 - <<'PYVERIFY'
+          import re, subprocess
+          allowed = re.compile(r"^(?:noreply@github\.com|[^@\s]+@users\.noreply\.github\.com)$", re.I)
+          commits = subprocess.check_output(["git", "rev-list", "HEAD"], text=True).splitlines()
+          for commit in commits:
+              def matches(fmt):
+                  value = subprocess.check_output(["git", "show", "-s", fmt, commit], text=True).strip()
+                  return bool(allowed.fullmatch(value))
+              author, committer = matches("--format=%ae"), matches("--format=%ce")
+              print(f"{commit}: author_noreply={author}; committer_noreply={committer}")
+              assert author and committer, "Release history privacy verification failed"
+          print(f"Verified {len(commits)} reachable release commits.")
+          PYVERIFY
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

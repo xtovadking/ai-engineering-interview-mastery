@@ -1,3 +1,17 @@
+# First Edition educational pre-release 0.2.6
+
+**AI Engineering Interview Mastery — Xto Vadking**. Edition tag: `v0.2.6-first-edition`. Individual educational use only; see USAGE.md and THIRD_PARTY_NOTICES.md.
+
+- 260 original questions and worked answers, 35 coding challenges, 12 design cases and five complete mock interviews; 70-section resource mapping preserved.
+- Same practical EAEP implementations as the clean-repository candidate 0.2.5. Release 0.2.6 revises reader-facing download instructions and records its predecessor evidence, adds fail-closed commit metadata verification, and regenerates integrity hashes.
+- Previous exact run 52552845395 passed all nine hosted jobs. Both FP32/INT8 optimization candidates were rejected by quality thresholds; the actual local judge failed qualification (50% accuracy and six false accepts). Correct rejection is a successful exercise, not a qualified model or judge.
+- Paid OpenAI/Anthropic live inference, GPU vLLM/QLoRA, optional Kubernetes and hosted telemetry are not verified; no production claim. Synthetic fixtures only. Downloaded third-party pretrained weights are not bundled. Independent security and licensing certification has not been performed.
+- Download the attached `ai-engineering-interview-mastery-eaep-v0.2.6-first-edition.zip` at https://github.com/xtovadking/ai-engineering-interview-mastery/releases/tag/v0.2.6-first-edition. The attached edition verification summary records exact revision, SHA-256, observed test results, and remaining checks. Use Python 3.12.16 and the README setup instructions. Report reproducible sanitized issues through the repository Issues tab.
+
+## Historical staging changelog
+
+The following entries record their original checkpoint status, not current release status. Older workflow IDs belong to private staging unless otherwise stated.
+
 # First Edition verification candidate 0.2.5
 Author: Xto Vadking. Private, unpublished.
 - Seven scenario-specific design-case worked follow-ups and rubrics; capacity assumptions aligned with manuscript.
