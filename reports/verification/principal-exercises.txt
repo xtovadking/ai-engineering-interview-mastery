@@ -1,0 +1,265 @@
+COMMAND python -m eaep.generate_data
+{
+  "schema_version": 1,
+  "seed": 17,
+  "rows": 600,
+  "sha256": "fde1bb1ba12d238c3ae2ee575b48f89939f83904f9f2f110cef5d9bc132df1e6",
+  "class_counts": {
+    "0": 283,
+    "1": 317
+  }
+}
+exit=0
+COMMAND python -m eaep.ml.train
+{
+  "model_version": "ticket-urgency-v1",
+  "model": "sigmoid-calibrated logistic regression",
+  "dataset_sha256": "fde1bb1ba12d238c3ae2ee575b48f89939f83904f9f2f110cef5d9bc132df1e6",
+  "seed": 17,
+  "development_rows": 480,
+  "test_rows": 120,
+  "features": [
+    "text",
+    "age_hours",
+    "retries"
+  ],
+  "threshold": 0.4,
+  "minimum_recall": 0.85,
+  "held_out_metrics": {
+    "precision": 0.5851063829787234,
+    "recall": 0.873015873015873,
+    "macro_f1": 0.5671859412170976,
+    "confusion_matrix": [
+      [
+        18,
+        39
+      ],
+      [
+        8,
+        55
+      ]
+    ]
+  },
+  "held_out_default_metrics": {
+    "precision": 0.609375,
+    "recall": 0.6190476190476191,
+    "macro_f1": 0.590272454881193,
+    "confusion_matrix": [
+      [
+        32,
+        25
+      ],
+      [
+        24,
+        39
+      ]
+    ]
+  },
+  "held_out_dummy_metrics": {
+    "precision": 0.525,
+    "recall": 1.0,
+    "macro_f1": 0.3442622950819672,
+    "confusion_matrix": [
+      [
+        0,
+        57
+      ],
+      [
+        0,
+        63
+      ]
+    ]
+  },
+  "held_out_brier": 0.23279264588750834,
+  "fixture_gate_passed": true,
+  "production_approved": false,
+  "artifact": "ticket-urgency-v1.candidate.joblib",
+  "artifact_sha256": "99886dff9be54fbe05afeb1742a3d2e395987930aea022316602975fecbae02c",
+  "dependencies": {
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3"
+  }
+}
+exit=0
+COMMAND python -m eaep.generation.demo
+valid validated_draft draft True
+malformed invalid_output needs_review True
+refused refused needs_review True
+incomplete incomplete needs_review True
+budget routing_unavailable needs_review True
+fallback validated_draft draft True
+{
+  "response": {
+    "status": "draft",
+    "summary": "Customer cannot access account.",
+    "reply": "Please use the approved password reset process. If access is not restored, our support team can review the issue.",
+    "evidence_ids": [
+      "policy-01"
+    ],
+    "review_reason": ""
+  },
+  "audit": {
+    "request_id": "4b6e77f6-4933-4f48-b611-c2795b111525",
+    "tenant_id": "t1",
+    "ticket_id": "T-10003",
+    "prompt_version": "support-response-v1",
+    "evidence_ids": [
+      "policy-01"
+    ],
+    "prompt_sha256": "7311c72f0ba5f12feeec97334b3eed085d27ed2776847097c6e539f6a1248479",
+    "evidence_sha256": {
+      "policy-01": "6bc2db602c68e09526a7a15c0dd781cd133c988b46c15ebb53f97314c80a01e7"
+    },
+    "attempts": [
+      {
+        "provider": "fixture",
+        "model": "support-fixture-v1",
+        "estimated_input_tokens": 180,
+        "reserved_tokens": 480,
+        "outcome": "completed",
+        "status_code": null
+      }
+    ],
+    "provider": "fixture",
+    "model": "support-fixture-v1",
+    "response_id": "fixture-response",
+    "input_tokens": 180,
+    "output_tokens": 70,
+    "outcome": "validated_draft"
+  },
+  "staff_review_required": true
+}
+exit=0
+COMMAND python -m eaep.retrieval.evaluate
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<disposable-workspace>/walkthrough/eaep/retrieval/evaluate.py", line 93, in <module>
+    report = evaluate()
+             ^^^^^^^^^^
+  File "<disposable-workspace>/walkthrough/eaep/retrieval/evaluate.py", line 47, in evaluate
+    import torch
+ModuleNotFoundError: No module named 'torch'
+exit=1
+COMMAND python -m eaep.rag.evaluate
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<disposable-workspace>/walkthrough/eaep/rag/evaluate.py", line 74, in <module>
+    result = evaluate()
+             ^^^^^^^^^^
+  File "<disposable-workspace>/walkthrough/eaep/rag/evaluate.py", line 16, in evaluate
+    import torch
+ModuleNotFoundError: No module named 'torch'
+exit=1
+COMMAND python -m eaep.distributed.demo
+{
+  "job_id": "6e94ef44-693d-44a5-84c1-a651f020e3c0",
+  "state": "complete",
+  "release_id": "99886dff9be54fbe05afeb1742a3d2e395987930aea022316602975fecbae02c",
+  "attempts": 1,
+  "result": {
+    "tenant_id": "t1",
+    "ticket_id": "T-10003",
+    "urgency_probability": 0.3485544304534433,
+    "predicted_urgent": false,
+    "model_version": "ticket-urgency-v1"
+  }
+}
+exit=0
+COMMAND python -m eaep.distributed.load
+{
+  "one_worker": {
+    "scope": "SQLite and in-memory cache; local async tasks not HTTP or native services",
+    "workers": 1,
+    "clients": 8,
+    "submitted": 60,
+    "distinct_jobs": 60,
+    "completed": 60,
+    "errors": 0,
+    "elapsed_seconds": 2.2979068630002075,
+    "admission": {
+      "p50_ms": 8.137909499964735,
+      "p95_ms": 45.32891799999561
+    },
+    "completion": {
+      "p50_ms": 287.80583899970225,
+      "p95_ms": 438.6329260000821
+    },
+    "throughput_per_second": 26.110718831163776
+  },
+  "two_workers": {
+    "scope": "SQLite and in-memory cache; local async tasks not HTTP or native services",
+    "workers": 2,
+    "clients": 8,
+    "submitted": 60,
+    "distinct_jobs": 60,
+    "completed": 60,
+    "errors": 0,
+    "elapsed_seconds": 1.3530949199998759,
+    "admission": {
+      "p50_ms": 17.82954049986074,
+      "p95_ms": 99.64902499996242
+    },
+    "completion": {
+      "p50_ms": 156.74361250012225,
+      "p95_ms": 266.14936999976635
+    },
+    "throughput_per_second": 44.34278712686727
+  },
+  "production_approved": false
+}
+exit=0
+COMMAND python -m eaep.distributed.recovery
+{'old_lease_rejected': True, 'new_lease_accepted': True, 'attempts': 2, 'scope': 'local SQLite fixture'}
+exit=0
+COMMAND python -m eaep.ops.release
+{'model': 'support-fixture-v1', 'prompt_version': 'support-response-v1', 'prompt_manifest_sha256': '5434db27726088728fd5f047ab0aa11f5c120f39697bf11ffb47d07649c5f443', 'golden_sha256': '632310b24424ecec62323b2936b6400bf4906d303749fb9c4c8c3b38f6b3c4af', 'golden_rows': 8, 'semantic_evaluation_status': 'pending_independent_review', 'production_approved': False}
+exit=0
+COMMAND python -m eaep.ops.diagnostics
+{
+  "judge_fixture": {
+    "examples": 7,
+    "false_acceptances": 0,
+    "false_rejections": 2
+  },
+  "drift": {
+    "status": "shift_detected",
+    "distance": 0.4
+  },
+  "release_evidence": "pending_run_governed_release",
+  "production_approved": false
+}
+exit=0
+COMMAND python -m eaep.ops.interview_incident
+{
+  "baseline": {
+    "retrieval_status": "retrieved",
+    "response_status": "draft",
+    "provider_calls": 1
+  },
+  "incompatible_candidate": {
+    "retrieval_status": "unavailable",
+    "response_status": "needs_review",
+    "provider_calls": 0
+  },
+  "restored": {
+    "retrieval_status": "retrieved",
+    "response_status": "draft",
+    "provider_calls": 1
+  }
+}
+exit=0
+COMMAND python -m eaep.optimization.release_demo
+{
+  "assessment": {
+    "tenant_id": "t1",
+    "ticket_id": "OPT-DEMO",
+    "requires_review": true
+  },
+  "source": "manual_review",
+  "reason": "no_qualified_local_model"
+}
+exit=0

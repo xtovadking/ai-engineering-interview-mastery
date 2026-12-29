@@ -1,0 +1,9 @@
+{
+  "model": "support-fixture-v1",
+  "prompt_version": "support-response-v1",
+  "prompt_manifest_sha256": "5434db27726088728fd5f047ab0aa11f5c120f39697bf11ffb47d07649c5f443",
+  "golden_sha256": "632310b24424ecec62323b2936b6400bf4906d303749fb9c4c8c3b38f6b3c4af",
+  "golden_rows": 8,
+  "semantic_evaluation_status": "pending_independent_review",
+  "production_approved": false
+}

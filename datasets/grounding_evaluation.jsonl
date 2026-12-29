@@ -1,0 +1,3 @@
+{"case_id":"supported","claim":"Customers with account access issues should use the approved password reset process.","retrieved_ids":["t1/policy-01/r1/0-20"],"citation_ids":["t1/policy-01/r1/0-20"],"judged_supported":true}
+{"case_id":"unsupported","claim":"The customer's account has already been restored.","retrieved_ids":["t1/policy-01/r1/0-20"],"citation_ids":["t1/policy-01/r1/0-20"],"judged_supported":false}
+{"case_id":"invented-citation","claim":"The customer's account has already been restored.","retrieved_ids":["t1/policy-01/r1/0-20"],"citation_ids":["t1/policy-99/r1/0-20"],"judged_supported":false}

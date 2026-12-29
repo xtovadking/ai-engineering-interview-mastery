@@ -1,0 +1,12 @@
+{"id": "D02-01", "section": "2.5", "title": "Predictive ticket urgency", "artifact": "design/cases/D02-01.md", "rubric": "design/rubrics/D02-01.csv"}
+{"id": "D03-01", "section": "3.5", "title": "Neural text classification", "artifact": "design/cases/D03-01.md", "rubric": "design/rubrics/D03-01.csv"}
+{"id": "D04-01", "section": "4.5", "title": "Governed structured support response generation", "artifact": "design/cases/D04-01.md", "rubric": "design/rubrics/D04-01.csv"}
+{"id": "D05-01", "section": "5.5", "title": "Governed enterprise knowledge retrieval and RAG", "artifact": "design/cases/D05-01.md", "rubric": "design/rubrics/D05-01.csv"}
+{"id": "D06-01", "section": "6.5", "title": "Recoverable enterprise agent workflow", "artifact": "design/cases/D06-01.md", "rubric": "design/rubrics/D06-01.csv"}
+{"id": "D07-01", "section": "7.5", "title": "Quality-gated enterprise model serving", "artifact": "design/cases/D07-01.md", "rubric": "design/rubrics/D07-01.csv"}
+{"id": "D08-01", "section": "8.2", "title": "Real-time industrial anomaly prediction", "artifact": "design/cases/D08-01.md", "rubric": "design/rubrics/D08-01.csv"}
+{"id": "D08-02", "section": "8.3", "title": "Large-scale e-commerce recommendation", "artifact": "design/cases/D08-02.md", "rubric": "design/rubrics/D08-02.csv"}
+{"id": "D08-03", "section": "8.3", "title": "Multimodal product retrieval", "artifact": "design/cases/D08-03.md", "rubric": "design/rubrics/D08-03.csv"}
+{"id": "D09-01", "section": "9.5", "title": "Governed enterprise AI release platform", "artifact": "design/cases/D09-01.md", "rubric": "design/rubrics/D09-01.csv"}
+{"id": "D10-01", "section": "10.1", "title": "Multi-region logistics exception management assistant", "artifact": "design/cases/D10-01.md", "rubric": "design/rubrics/D10-01.csv"}
+{"id": "D10-02", "section": "10.5", "title": "Deploying an enterprise AI support platform", "artifact": "design/cases/D10-02.md", "rubric": "design/rubrics/D10-02.csv"}

@@ -1,0 +1,11 @@
+# Lab-only override; select a verified PostgreSQL 17 + pgvector 1.0.0 image.
+# Tag/digest requires native verification. Never point at production.
+services:
+  postgres:
+    image: ${EAEP_PGVECTOR_IMAGE:?set verified PostgreSQL17-pgvector1.0.0 image}
+    ports: ["127.0.0.1:5432:5432"]
+  redis:
+    ports: ["127.0.0.1:6379:6379"]
+  migrate:
+    environment:
+      EAEP_ENABLE_VECTOR: "1"

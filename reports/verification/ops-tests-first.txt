@@ -1,0 +1,25 @@
+No broken requirements found.
+test_gates (tests.test_release.RegistryTests.test_gates) ... 2026/12/28 17:57:34 INFO mlflow.agent.hint: Load the `mlflow-trace-instrumentation` skill at <disposable-workspace>/venv-ops/lib/python3.12/site-packages/mlflow/assistant/skills/mlflow-trace-instrumentation/SKILL.md before writing any tracing code; it ships with this MLflow install. Set MLFLOW_DISABLE_AGENT_HINT=1 to silence this.
+2026/12/28 17:57:36 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/12/28 17:57:36 INFO mlflow.store.db.utils: Updating database tables
+2026/12/28 17:57:37 INFO mlflow.tracking.fluent: Experiment with name 'eaep-local' does not exist. Creating a new experiment.
+<disposable-workspace>/venv-ops/lib/python3.12/site-packages/mlflow/types/utils.py:440: UserWarning: Hint: Inferred schema contains integer column(s). Integer columns in Python cannot represent missing values. If your input data contains missing values at inference time, it will be encoded as floats and will cause a schema enforcement error. The best way to avoid this problem is to infer the model schema based on a realistic data sample (training dataset) that includes missing values. Alternatively, you can declare integer columns as doubles (float64) whenever these columns may have missing values. See `Handling Integers With Missing Values <https://www.mlflow.org/docs/latest/models.html#handling-integers-with-missing-values>`_ for more details.
+  warnings.warn(
+Successfully registered model 'eaep-ticket-urgency'.
+Created version '1' of model 'eaep-ticket-urgency'.
+ok
+test_telemetry (tests.test_ops.OpsTests.test_telemetry) ... FAIL
+
+======================================================================
+FAIL: test_telemetry (tests.test_ops.OpsTests.test_telemetry)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<disposable-workspace>/walkthrough/tests/test_ops.py", line 10, in test_telemetry
+    self.assertEqual(len(t.exporter.get_finished_spans()),2)
+AssertionError: 0 != 2
+
+----------------------------------------------------------------------
+Ran 2 tests in 12.482s
+
+FAILED (failures=1)
+test exit=1

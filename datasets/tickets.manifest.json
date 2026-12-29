@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "seed": 17,
+  "rows": 600,
+  "sha256": "fde1bb1ba12d238c3ae2ee575b48f89939f83904f9f2f110cef5d9bc132df1e6",
+  "class_counts": {
+    "0": 283,
+    "1": 317
+  }
+}

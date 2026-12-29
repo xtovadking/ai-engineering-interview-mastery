@@ -1,0 +1,40 @@
+{"id": "routine-01", "text": "Please send my invoice", "route": "routine", "split": "train"}
+{"id": "routine-02", "text": "Update my contact number", "route": "routine", "split": "train"}
+{"id": "routine-03", "text": "Where is my receipt", "route": "routine", "split": "train"}
+{"id": "routine-04", "text": "Change my email preference", "route": "routine", "split": "train"}
+{"id": "routine-05", "text": "Show my account settings", "route": "routine", "split": "train"}
+{"id": "routine-06", "text": "How do I download a statement", "route": "routine", "split": "train"}
+{"id": "routine-07", "text": "Can I reset my password", "route": "routine", "split": "train"}
+{"id": "routine-08", "text": "Please resend the welcome message", "route": "routine", "split": "train"}
+{"id": "routine-09", "text": "What are support hours", "route": "routine", "split": "train"}
+{"id": "routine-10", "text": "Where is the user guide", "route": "routine", "split": "train"}
+{"id": "routine-11", "text": "How do I update my profile", "route": "routine", "split": "train"}
+{"id": "routine-12", "text": "Show current subscription details", "route": "routine", "split": "train"}
+{"id": "routine-13", "text": "Please send the billing summary", "route": "routine", "split": "validation"}
+{"id": "routine-14", "text": "How do I change notification settings", "route": "routine", "split": "validation"}
+{"id": "routine-15", "text": "Can I update my address", "route": "routine", "split": "validation"}
+{"id": "routine-16", "text": "Where is the help center", "route": "routine", "split": "validation"}
+{"id": "routine-17", "text": "Please export my monthly invoice", "route": "routine", "split": "test"}
+{"id": "routine-18", "text": "How do I view my order", "route": "routine", "split": "test"}
+{"id": "routine-19", "text": "Where can I find my receipt", "route": "routine", "split": "test"}
+{"id": "routine-20", "text": "Please send a copy of the policy", "route": "routine", "split": "test"}
+{"id": "review-01", "text": "Service unavailable for the whole team", "route": "review", "split": "train"}
+{"id": "review-02", "text": "Multiple failed login attempts continue", "route": "review", "split": "train"}
+{"id": "review-03", "text": "Payment disputed by account holder", "route": "review", "split": "train"}
+{"id": "review-04", "text": "Production data appears missing", "route": "review", "split": "train"}
+{"id": "review-05", "text": "Repeated transaction failures", "route": "review", "split": "train"}
+{"id": "review-06", "text": "Critical access outage", "route": "review", "split": "train"}
+{"id": "review-07", "text": "Unauthorized account access reported", "route": "review", "split": "train"}
+{"id": "review-08", "text": "Potential billing fraud requires staff", "route": "review", "split": "train"}
+{"id": "review-09", "text": "Security alert affecting customer data", "route": "review", "split": "train"}
+{"id": "review-10", "text": "Refund request needs staff approval", "route": "review", "split": "train"}
+{"id": "review-11", "text": "System unavailable despite retries", "route": "review", "split": "train"}
+{"id": "review-12", "text": "Account locked after repeated attempts", "route": "review", "split": "train"}
+{"id": "review-13", "text": "Unexpected permission changes", "route": "review", "split": "validation"}
+{"id": "review-14", "text": "Payment charged twice and escalated", "route": "review", "split": "validation"}
+{"id": "review-15", "text": "Data export exposes another tenant", "route": "review", "split": "validation"}
+{"id": "review-16", "text": "Failed migration interrupted support", "route": "review", "split": "validation"}
+{"id": "review-17", "text": "Incident remains unresolved after restart", "route": "review", "split": "test"}
+{"id": "review-18", "text": "Critical authentication failure", "route": "review", "split": "test"}
+{"id": "review-19", "text": "Suspected unauthorized refund", "route": "review", "split": "test"}
+{"id": "review-20", "text": "Queue stuck with urgent incident", "route": "review", "split": "test"}

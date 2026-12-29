@@ -1,0 +1,39 @@
+{
+  "architecture": "gru",
+  "model_version": "ticket-gru-v1",
+  "dataset_sha256": "fde1bb1ba12d238c3ae2ee575b48f89939f83904f9f2f110cef5d9bc132df1e6",
+  "vocabulary": {
+    "<pad>": 0,
+    "<unk>": 1,
+    "access": 2,
+    "account": 3,
+    "application": 4,
+    "billing": 5,
+    "cannot": 6,
+    "failed": 7,
+    "password": 8,
+    "question": 9,
+    "request": 10,
+    "reset": 11,
+    "service": 12,
+    "statement": 13,
+    "unavailable": 14
+  },
+  "max_length": 16,
+  "numeric_features": [
+    "age_hours",
+    "retries"
+  ],
+  "mean": [
+    35.73533333333334,
+    2.5861111111111112
+  ],
+  "scale": [
+    20.606173047576466,
+    1.6627709098866963
+  ],
+  "threshold": 0.41000000000000003,
+  "torch": "2.16.0+cpu",
+  "production_approved": false,
+  "artifact_sha256": "c357bdd2cdeda55fdac830921286dd0f682a7058b7170c6c20a6e5e63f5345c8"
+}

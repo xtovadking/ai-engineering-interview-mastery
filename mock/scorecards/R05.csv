@@ -1,0 +1,13 @@
+task,criterion,max_points,awarded_points
+1,Correct estimates,10,
+1,Active and spare replicas,8,
+1,Assumptions and validation,7,
+2,Workload separation and data architecture,10,
+2,Security and idempotency,9,
+2,Failure handling,6,
+3,Release identity and tests,10,
+3,Controlled rollout and monitoring,8,
+3,Compatible rollback,7,
+4,Evidence and hypotheses,10,
+4,Containment and recovery,9,
+4,Validation and communication,6,

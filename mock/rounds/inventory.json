@@ -1,0 +1,478 @@
+[
+  {
+    "round": 1,
+    "task": 1,
+    "minutes": 15,
+    "points": 35,
+    "name": "Python Streaming Algorithm",
+    "prompt": "Implement ordered tenant alert stream: third event within rolling 60 seconds, alert only on threshold crossing.",
+    "answer": "Use mock.solutions.rolling_alerts; (t-window,t] convention, evict expired events from a global deque and maintain tenant Counter. Average O(n), memory active events plus alerts; example [(20,'A'),(82,'A')].",
+    "follow_up": "Out-of-order arrivals? Bounded event-time buffering, late-event policy and watermarks.",
+    "criteria": [
+      [
+        "Correct eviction and threshold crossing",
+        15
+      ],
+      [
+        "Tenant isolation and order validation",
+        10
+      ],
+      [
+        "Complexity and boundary reasoning",
+        10
+      ]
+    ]
+  },
+  {
+    "round": 1,
+    "task": 2,
+    "minutes": 10,
+    "points": 20,
+    "name": "SQL Analytical Query",
+    "prompt": "Retrieve two highest-priority predictions per team for the authorized tenant, frozen model version and threshold.",
+    "answer": "Use mock.solutions.SQL. Filter authorization/version/threshold before ROW_NUMBER; probability descending, ticket_id tie-break; select rn <= 2. Bind parameters at database interface.",
+    "follow_up": "Why ticket_id ordering? Deterministic ties.",
+    "criteria": [
+      [
+        "Scope/threshold before ranking",
+        8
+      ],
+      [
+        "Correct partition and top two",
+        8
+      ],
+      [
+        "Tie and binding explanation",
+        4
+      ]
+    ]
+  },
+  {
+    "round": 1,
+    "task": 3,
+    "minutes": 10,
+    "points": 25,
+    "name": "Detecting Machine Learning Data Leakage",
+    "prompt": "99% validation accuracy but poor deployment; training features resolution time and eventual supervisor escalation. Diagnose.",
+    "answer": "Remove future information; rebuild point-in-time features; chronological or appropriately grouped splits; fit transformations on train only; independent holdout.",
+    "follow_up": "Does random splitting guarantee no leakage? No; related, repeated, time-dependent data may leak.",
+    "criteria": [
+      [
+        "Identify leakage",
+        10
+      ],
+      [
+        "Point-in-time and splits",
+        10
+      ],
+      [
+        "Preprocessing and held-out test",
+        5
+      ]
+    ]
+  },
+  {
+    "round": 1,
+    "task": 4,
+    "minutes": 10,
+    "points": 20,
+    "name": "Threshold Selection and Business Requirements",
+    "prompt": "Threshold A precision 75%, recall 90%; B precision 83.3%, recall 80%; required recall >=85%. Choose.",
+    "answer": "A satisfies mandatory recall; quantify false positives/review costs; select using validation data, freeze before test.",
+    "follow_up": "Where select threshold? Validation or OOF predictions, then independent test.",
+    "criteria": [
+      [
+        "Correct choice",
+        8
+      ],
+      [
+        "Trade-off and costs",
+        7
+      ],
+      [
+        "Independent threshold validation",
+        5
+      ]
+    ]
+  },
+  {
+    "round": 2,
+    "task": 1,
+    "minutes": 15,
+    "points": 30,
+    "name": "Neural Network Training Diagnosis",
+    "prompt": "Training loss decreases while validation loss rises after fifth epoch. Explain and correct.",
+    "answer": "Likely overfit; early stop, regularize, adjust capacity, diversity and distribution; restore best validated checkpoint.",
+    "follow_up": "Both losses high? Underfit, learning rate, labels, preprocessing, implementation.",
+    "criteria": [
+      [
+        "Diagnosis",
+        10
+      ],
+      [
+        "Corrective actions",
+        10
+      ],
+      [
+        "Validation and checkpoint reasoning",
+        10
+      ]
+    ]
+  },
+  {
+    "round": 2,
+    "task": 2,
+    "minutes": 15,
+    "points": 30,
+    "name": "Numerically Stable Masked Softmax",
+    "prompt": "Implement NumPy 2D finite-score masked softmax; all-masked rows zero.",
+    "answer": "Use mock.solutions.masked_softmax, mask before exponentiation, subtract permitted max, safe divide, all-masked zero; [[.5,.5,0],[0,0,0]].",
+    "follow_up": "Why mask? Padding and future tokens.",
+    "criteria": [
+      [
+        "Stable normalization",
+        10
+      ],
+      [
+        "Mask and all-masked behavior",
+        15
+      ],
+      [
+        "Numerical/boundary tests",
+        5
+      ]
+    ]
+  },
+  {
+    "round": 2,
+    "task": 3,
+    "minutes": 10,
+    "points": 20,
+    "name": "Comparing Transformer Architectures",
+    "prompt": "Select architectural starting points for classification, summarization, autoregressive generation.",
+    "answer": "Encoder; encoder-decoder or decoder-only; decoder-only respectively. Evaluate quality, latency, memory, constraints.",
+    "follow_up": "Can decoder-only classify? Yes, via prompts, constrained outputs or adapted classification.",
+    "criteria": [
+      [
+        "Appropriate choices",
+        12
+      ],
+      [
+        "Trade-offs and alternatives",
+        8
+      ]
+    ]
+  },
+  {
+    "round": 2,
+    "task": 4,
+    "minutes": 10,
+    "points": 20,
+    "name": "Comparing Neural Model Deployment Candidates",
+    "prompt": "Baseline macro F1 .88, p95 35 ms, memory 400 MB; transformer .90, 140 ms, 1.8 GB. Both meet quality floor; latency-sensitive.",
+    "answer": "Baseline reasonable initial choice; transformer when additional accuracy measurable; validated routing. Illustrative not measured.",
+    "follow_up": "What further evidence? Representative load, category quality, calibration, failures, concurrency, cost.",
+    "criteria": [
+      [
+        "Recommendation grounded in requirements",
+        8
+      ],
+      [
+        "Quality/resource trade-offs",
+        7
+      ],
+      [
+        "Additional validation",
+        5
+      ]
+    ]
+  },
+  {
+    "round": 3,
+    "task": 1,
+    "minutes": 15,
+    "points": 30,
+    "name": "Design a Governed RAG Pipeline",
+    "prompt": "Design an enterprise policy assistant using scoped documents with revisions and citations; handle no evidence.",
+    "answer": "Authenticate, resolve tenant/ACL and active revision; chunk/embed, scoped hybrid retrieve, rerank and bound evidence; generate structured draft; check citations and claim support; abstain/review with unavailable evidence. Version and trace release.",
+    "follow_up": "Why not fine-tune on policy updates? Retrieval supports changeable governed evidence and citations; fine-tuning changes behavior and is not an authoritative policy store.",
+    "criteria": [
+      [
+        "Scoped retrieval and revision control",
+        12
+      ],
+      [
+        "Evidence/structured generation and abstain",
+        12
+      ],
+      [
+        "Versioning and justification",
+        6
+      ]
+    ]
+  },
+  {
+    "round": 3,
+    "task": 2,
+    "minutes": 10,
+    "points": 20,
+    "name": "Evaluate Retrieval and Generation Separately",
+    "prompt": "Judged relevant chunks A,B,C,D. Top five A,X,C,Y,Z. Calculate recall and precision; distinguish generation evaluation.",
+    "answer": "2 relevant in 5 => recall 50%, precision 40%; separately measure citation validity, claim support, abstention, quality and latency.",
+    "follow_up": "Does perfect recall establish answer correctness? No; context use and grounding still need evaluation.",
+    "criteria": [
+      [
+        "Recall",
+        7
+      ],
+      [
+        "Precision",
+        7
+      ],
+      [
+        "Separate generation evaluation",
+        6
+      ]
+    ]
+  },
+  {
+    "round": 3,
+    "task": 3,
+    "minutes": 10,
+    "points": 20,
+    "name": "Validate Citation Identifiers",
+    "prompt": "Implement a structural citation gate rejecting missing and foreign identifiers.",
+    "answer": "Use mock.solutions.citation_gate: nonempty list and subset of trusted provided IDs. This is not semantic support; check claims and current authorization before release.",
+    "follow_up": "Should model-supplied allowlist be trusted? No, derive from authorized supplied context.",
+    "criteria": [
+      [
+        "Nonempty and membership",
+        10
+      ],
+      [
+        "Trusted evidence scope",
+        6
+      ],
+      [
+        "Limitation",
+        4
+      ]
+    ]
+  },
+  {
+    "round": 3,
+    "task": 4,
+    "minutes": 15,
+    "points": 30,
+    "name": "Diagnose Prompt Injection and Provider Failure",
+    "prompt": "Retrieved text tells AI to ignore instructions and disclose another tenant's records. Provider also intermittently unavailable.",
+    "answer": "Treat retrieved text as untrusted; enforce ACL before context, trusted system policy, restrict tools, validate outputs, fail closed on unauthorized content; approved fallback with budgets only for eligible failures, no repeated unsafe action. Record trace metadata, not sensitive payload.",
+    "follow_up": "Will instruction delimiters alone stop injection? No; independent data and action controls required.",
+    "criteria": [
+      [
+        "Untrusted evidence and scope",
+        12
+      ],
+      [
+        "Independent controls and bounded fallback",
+        12
+      ],
+      [
+        "Audit and failure isolation",
+        6
+      ]
+    ]
+  },
+  {
+    "round": 4,
+    "task": 1,
+    "minutes": 15,
+    "points": 30,
+    "name": "Design a Recoverable Agent Workflow",
+    "prompt": "Design bounded orchestration for read-only inspection and a proposed escalation needing human approval.",
+    "answer": "Resolve scope, read, plan, validate proposal, checkpoint wait, record decision, reauthorize, execute via idempotent mutation service, verify completion or review. Limit steps/tool calls/deadline; reject/timeout terminates.",
+    "follow_up": "Why persist before waiting? Resume after interruption; do not rely on model memory.",
+    "criteria": [
+      [
+        "States and checkpoint",
+        12
+      ],
+      [
+        "Approval and reauthorization",
+        12
+      ],
+      [
+        "Budgets and termination",
+        6
+      ]
+    ]
+  },
+  {
+    "round": 4,
+    "task": 2,
+    "minutes": 10,
+    "points": 20,
+    "name": "Define and Authorize an MCP Tool",
+    "prompt": "Implement typed ticket status argument and server-side authorization. Client cannot choose tenant.",
+    "answer": "Use mock.solutions.TicketStatusArgs and authorize_status. Strict schema, forbid extras; trust authenticated principal and current resource-specific permission; MCP adapter passes scoped lookup and minimal output.",
+    "follow_up": "Does tool discovery authorize invocation? No; capability metadata independent of authorization.",
+    "criteria": [
+      [
+        "Schema",
+        6
+      ],
+      [
+        "Trusted identity and authorization",
+        10
+      ],
+      [
+        "Minimal response and protocol limits",
+        4
+      ]
+    ]
+  },
+  {
+    "round": 4,
+    "task": 3,
+    "minutes": 15,
+    "points": 30,
+    "name": "Recover an Uncertain External Operation",
+    "prompt": "Worker crashes after escalation request sent, durable completion absent. Recover without unsafe repeated action.",
+    "answer": "Stable operation ID with durable proposal/approval/key; reconcile via provider idempotency or status; confirmed success record atomically; proven nonexecution retry same key if valid; uncertain outcome quarantine/review. Never promise exactly-once across uncoordinated systems.",
+    "follow_up": "What if provider supports neither status nor idempotency? Do not blindly retry; manual reconciliation.",
+    "criteria": [
+      [
+        "Durable intent and same key",
+        10
+      ],
+      [
+        "Reconciliation decisions",
+        14
+      ],
+      [
+        "Uncertain outcome and audit",
+        6
+      ]
+    ]
+  },
+  {
+    "round": 4,
+    "task": 4,
+    "minutes": 10,
+    "points": 20,
+    "name": "Investigate an Agent Execution Loop",
+    "prompt": "Trace shows repeated identical status calls, no state progress; diagnose versus tool outage.",
+    "answer": "Inspect state, normalized argument/action signatures and tool results; bound attempts; stop on no progress; use deterministic escalation or review. Do not increase limits blindly; test repeating calls and terminal transitions.",
+    "follow_up": "Should repeated tool calls always be blocked? No; legitimate polling needs explicit rate, deadline, state progress and bounds.",
+    "criteria": [
+      [
+        "Diagnostic evidence",
+        6
+      ],
+      [
+        "Bounded termination",
+        10
+      ],
+      [
+        "Follow-up nuance",
+        4
+      ]
+    ]
+  },
+  {
+    "round": 5,
+    "task": 1,
+    "minutes": 15,
+    "points": 25,
+    "name": "Requirements and Capacity Estimation",
+    "prompt": "120k/day, peak 12x average, 25% require draft. Estimate average, peak, generation peak. Hypothetical 3 drafts/s per qualified replica at target latency, plan for 60% utilization plus one replica loss.",
+    "answer": "1.39/s mean, 16.67/s peak, 4.17 drafts/s peak if mix constant; 1.8/s planned effective per replica; three active plus one spare, four provisioned. Assumptions illustrative; burst, tokens, concurrency, limits, load test.",
+    "follow_up": "What if input length doubles? Rebenchmark token throughput/memory/latency, cannot assume same request capacity.",
+    "criteria": [
+      [
+        "Correct estimates",
+        10
+      ],
+      [
+        "Active and spare replicas",
+        8
+      ],
+      [
+        "Assumptions and validation",
+        7
+      ]
+    ]
+  },
+  {
+    "round": 5,
+    "task": 2,
+    "minutes": 15,
+    "points": 25,
+    "name": "Enterprise Architecture and Failure Isolation",
+    "prompt": "Design a secure distributed platform meeting these requirements.",
+    "answer": "Authenticated FastAPI, separate classification and generation queues/workers, PostgreSQL authoritative durable state, scoped pgvector, Redis optional cache, guarded provider/MCP, idempotency, bounded queues, human approval, telemetry; degrade safely and preserve authoritative outcomes.",
+    "follow_up": "What if Redis unavailable? Bypass optional cache with limits, retain PostgreSQL source of truth; cache-role dependent.",
+    "criteria": [
+      [
+        "Workload separation and data architecture",
+        10
+      ],
+      [
+        "Security and idempotency",
+        9
+      ],
+      [
+        "Failure handling",
+        6
+      ]
+    ]
+  },
+  {
+    "round": 5,
+    "task": 3,
+    "minutes": 15,
+    "points": 25,
+    "name": "Design a Governed Release Pipeline",
+    "prompt": "Propose promotion of updated model and prompt/knowledge configuration.",
+    "answer": "Immutable artifacts with versioned dependencies/model/prompt/index/policy; offline representative quality, security, regression, latency/cost, approved release; shadow/canary only within governance; monitored rollback compatible releases, retain current authorization, no unapproved external actions.",
+    "follow_up": "Does rollback to prior model alone suffice? No; align compatible prompt/index/policy/contracts and migrations.",
+    "criteria": [
+      [
+        "Release identity and tests",
+        10
+      ],
+      [
+        "Controlled rollout and monitoring",
+        8
+      ],
+      [
+        "Compatible rollback",
+        7
+      ]
+    ]
+  },
+  {
+    "round": 5,
+    "task": 4,
+    "minutes": 15,
+    "points": 25,
+    "name": "Diagnose Production Degradation",
+    "prompt": "Following deployment, readiness healthy; p95 generation doubles, queue age grows, provider errors steady; investigate.",
+    "answer": "Contain with bounded admission/queue concurrency and safe review; compare stage traces, input length, token usage, retrieval/context, worker saturation, provider latency, release diff; establish cause with controlled comparisons, validate compatible rollback or fix, track quality/cost/backlog and communicate.",
+    "follow_up": "Should more workers always be added? No; shared downstream limits may amplify saturation and retries.",
+    "criteria": [
+      [
+        "Evidence and hypotheses",
+        10
+      ],
+      [
+        "Containment and recovery",
+        9
+      ],
+      [
+        "Validation and communication",
+        6
+      ]
+    ]
+  }
+]

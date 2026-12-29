@@ -1,0 +1,1952 @@
+[
+  {
+    "section": "",
+    "paragraph": 36,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Preface\t8",
+    "lines": 1
+  },
+  {
+    "section": "P.3",
+    "paragraph": 138,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "python3.12 -m venv .venv",
+    "lines": 3
+  },
+  {
+    "section": "P.3",
+    "paragraph": 142,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "py -3.12 -m venv .venv",
+    "lines": 3
+  },
+  {
+    "section": "P.3",
+    "paragraph": 146,
+    "kind": "Python candidate",
+    "head": "numpy==2.3.5",
+    "lines": 6,
+    "syntax": "failed to parse as standalone",
+    "error": "invalid syntax",
+    "line": 1,
+    "excerpt": "numpy==2.3.5"
+  },
+  {
+    "section": "P.3",
+    "paragraph": 153,
+    "kind": "command or shell",
+    "head": "python -m pip install -r environment/requirements-core.txt",
+    "lines": 3
+  },
+  {
+    "section": "P.3",
+    "paragraph": 158,
+    "kind": "command or shell",
+    "head": "docker version",
+    "lines": 2
+  },
+  {
+    "section": "P.4",
+    "paragraph": 163,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "ai-engineering-interview-mastery/",
+    "lines": 12
+  },
+  {
+    "section": "1.2",
+    "paragraph": 203,
+    "kind": "Python candidate",
+    "head": "def deduplicate_events(",
+    "lines": 22,
+    "syntax": "passed"
+  },
+  {
+    "section": "1.2",
+    "paragraph": 226,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "[('t1', 'e1'), ('t2', 'e1'), ('t1', 'e2')]",
+    "lines": 1
+  },
+  {
+    "section": "1.2",
+    "paragraph": 230,
+    "kind": "Python candidate",
+    "head": "from collections import Counter",
+    "lines": 25,
+    "syntax": "passed"
+  },
+  {
+    "section": "1.2",
+    "paragraph": 256,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "[('access', 2), ('billing', 2)]",
+    "lines": 1
+  },
+  {
+    "section": "1.3",
+    "paragraph": 273,
+    "kind": "Python candidate",
+    "head": "from collections.abc import Iterable",
+    "lines": 25,
+    "syntax": "passed"
+  },
+  {
+    "section": "1.3",
+    "paragraph": 301,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "SELECT",
+    "lines": 9
+  },
+  {
+    "section": "1.4",
+    "paragraph": 328,
+    "kind": "Python candidate",
+    "head": "from typing import Literal",
+    "lines": 23,
+    "syntax": "passed"
+  },
+  {
+    "section": "1.4",
+    "paragraph": 352,
+    "kind": "Python candidate",
+    "head": "from fastapi import FastAPI",
+    "lines": 29,
+    "syntax": "passed"
+  },
+  {
+    "section": "1.4",
+    "paragraph": 383,
+    "kind": "Python candidate",
+    "head": "async def test_negative_retries(self):",
+    "lines": 7,
+    "syntax": "passed"
+  },
+  {
+    "section": "1.4",
+    "paragraph": 391,
+    "kind": "command or shell",
+    "head": "python -m unittest discover -s tests -t . -v",
+    "lines": 1
+  },
+  {
+    "section": "1.5",
+    "paragraph": 407,
+    "kind": "Python candidate",
+    "head": "class TicketRecord(TicketInput):",
+    "lines": 2,
+    "syntax": "passed"
+  },
+  {
+    "section": "1.5",
+    "paragraph": 411,
+    "kind": "Python candidate",
+    "head": "import random",
+    "lines": 37,
+    "syntax": "passed"
+  },
+  {
+    "section": "1.5",
+    "paragraph": 450,
+    "kind": "Python candidate",
+    "head": "import json",
+    "lines": 34,
+    "syntax": "passed"
+  },
+  {
+    "section": "1.5",
+    "paragraph": 485,
+    "kind": "command or shell",
+    "head": "python -m eaep.generate_data",
+    "lines": 2
+  },
+  {
+    "section": "1.6",
+    "paragraph": 500,
+    "kind": "command or shell",
+    "head": "python -m compileall -q challenges/python eaep tests",
+    "lines": 2
+  },
+  {
+    "section": "2.1",
+    "paragraph": 517,
+    "kind": "Python candidate",
+    "head": "import numpy as np",
+    "lines": 12,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.1",
+    "paragraph": 530,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "[0.5 1.5]",
+    "lines": 1
+  },
+  {
+    "section": "2.1",
+    "paragraph": 534,
+    "kind": "Python candidate",
+    "head": "values = np.array([2.0, 4.0, 6.0])",
+    "lines": 5,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.1",
+    "paragraph": 540,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Mean: 4.0",
+    "lines": 3
+  },
+  {
+    "section": "2.1",
+    "paragraph": 545,
+    "kind": "Python candidate",
+    "head": "def quadratic_step(",
+    "lines": 17,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.1",
+    "paragraph": 563,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Updated weight: 0.60",
+    "lines": 2
+  },
+  {
+    "section": "2.3",
+    "paragraph": 609,
+    "kind": "Python candidate",
+    "head": "from sklearn.compose import ColumnTransformer",
+    "lines": 13,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.3",
+    "paragraph": 623,
+    "kind": "Python candidate",
+    "head": "from sklearn.linear_model import LogisticRegression",
+    "lines": 45,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.3",
+    "paragraph": 675,
+    "kind": "Python candidate",
+    "head": "import numpy as np",
+    "lines": 39,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.3",
+    "paragraph": 720,
+    "kind": "Python candidate",
+    "head": "from sklearn.cluster import KMeans",
+    "lines": 21,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.3",
+    "paragraph": 742,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Cluster sizes: [152 185 143]",
+    "lines": 2
+  },
+  {
+    "section": "2.4",
+    "paragraph": 764,
+    "kind": "Python candidate",
+    "head": "from sklearn.calibration import CalibratedClassifierCV",
+    "lines": 37,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.4",
+    "paragraph": 802,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Brier score: 0.22554324819358304",
+    "lines": 1
+  },
+  {
+    "section": "2.4",
+    "paragraph": 809,
+    "kind": "Python candidate",
+    "head": "from sklearn.metrics import (",
+    "lines": 43,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.4",
+    "paragraph": 853,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Selected threshold: 0.4",
+    "lines": 1
+  },
+  {
+    "section": "2.4",
+    "paragraph": 857,
+    "kind": "Python candidate",
+    "head": "import pandas as pd",
+    "lines": 23,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.5",
+    "paragraph": 898,
+    "kind": "Python candidate",
+    "head": "from sklearn.calibration import CalibratedClassifierCV",
+    "lines": 49,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.5",
+    "paragraph": 951,
+    "kind": "command or shell",
+    "head": "python -m eaep.ml.train",
+    "lines": 1
+  },
+  {
+    "section": "2.5",
+    "paragraph": 954,
+    "kind": "Python candidate",
+    "head": "import joblib",
+    "lines": 22,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.6",
+    "paragraph": 996,
+    "kind": "Python candidate",
+    "head": "from sklearn.model_selection import cross_validate",
+    "lines": 26,
+    "syntax": "passed"
+  },
+  {
+    "section": "2.6",
+    "paragraph": 1023,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Training F1: 0.6456518793673013",
+    "lines": 2
+  },
+  {
+    "section": "3.1",
+    "paragraph": 1050,
+    "kind": "Python candidate",
+    "head": "import torch",
+    "lines": 15,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.1",
+    "paragraph": 1066,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "torch.Size([8, 16, 32, 32])",
+    "lines": 1
+  },
+  {
+    "section": "3.2",
+    "paragraph": 1092,
+    "kind": "Python candidate",
+    "head": "import torch",
+    "lines": 26,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.2",
+    "paragraph": 1119,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Loss: 0.6931471824645996",
+    "lines": 3
+  },
+  {
+    "section": "3.2",
+    "paragraph": 1128,
+    "kind": "Python candidate",
+    "head": "class TicketMLP(nn.Module):",
+    "lines": 12,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.2",
+    "paragraph": 1141,
+    "kind": "Python candidate",
+    "head": "from torch.utils.data import DataLoader, TensorDataset",
+    "lines": 39,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.2",
+    "paragraph": 1181,
+    "kind": "Python candidate",
+    "head": "model = TicketMLP()",
+    "lines": 31,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.2",
+    "paragraph": 1213,
+    "kind": "Python candidate",
+    "head": "from sklearn.metrics import f1_score",
+    "lines": 15,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.2",
+    "paragraph": 1234,
+    "kind": "Python candidate",
+    "head": "class TicketGRU(nn.Module):",
+    "lines": 36,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.2",
+    "paragraph": 1274,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "torch.manual_seed(17)",
+    "lines": 27
+  },
+  {
+    "section": "3.2",
+    "paragraph": 1302,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Logit dimensions: torch.Size([2, 2])",
+    "lines": 2
+  },
+  {
+    "section": "3.3",
+    "paragraph": 1326,
+    "kind": "Python candidate",
+    "head": "import math",
+    "lines": 25,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.3",
+    "paragraph": 1352,
+    "kind": "Python candidate",
+    "head": "query = torch.tensor([[1.0, 0.0]])",
+    "lines": 20,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.3",
+    "paragraph": 1373,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Attention weights: tensor([[0.4011, 0.1978, 0.4011]])",
+    "lines": 2
+  },
+  {
+    "section": "3.3",
+    "paragraph": 1377,
+    "kind": "Python candidate",
+    "head": "tokens = torch.tensor([",
+    "lines": 16,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.3",
+    "paragraph": 1394,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "tensor([[1.0000, 0.0000, 0.0000],",
+    "lines": 3
+  },
+  {
+    "section": "3.3",
+    "paragraph": 1400,
+    "kind": "Python candidate",
+    "head": "from challenges.torch.attention import toy_bpe",
+    "lines": 8,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.3",
+    "paragraph": 1409,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "['low', 'e', 'r']",
+    "lines": 1
+  },
+  {
+    "section": "3.3",
+    "paragraph": 1412,
+    "kind": "Python candidate",
+    "head": "from challenges.torch.attention import (",
+    "lines": 10,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.3",
+    "paragraph": 1423,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "tensor([[ 0.0000,  1.0000, 0.0000, 1.0000],",
+    "lines": 3
+  },
+  {
+    "section": "3.4",
+    "paragraph": 1443,
+    "kind": "Python candidate",
+    "head": "import torch",
+    "lines": 24,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.4",
+    "paragraph": 1468,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Targets: tensor([[2, 3, 4]])",
+    "lines": 2
+  },
+  {
+    "section": "3.5",
+    "paragraph": 1494,
+    "kind": "Python candidate",
+    "head": "import torch",
+    "lines": 69,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.5",
+    "paragraph": 1566,
+    "kind": "command or shell",
+    "head": "python -m eaep.deep.train",
+    "lines": 1
+  },
+  {
+    "section": "3.5",
+    "paragraph": 1572,
+    "kind": "Python candidate",
+    "head": "from pathlib import Path",
+    "lines": 29,
+    "syntax": "passed"
+  },
+  {
+    "section": "3.5",
+    "paragraph": 1602,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "{",
+    "lines": 7
+  },
+  {
+    "section": "3.6",
+    "paragraph": 1628,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "optimizer.zero_grad()",
+    "lines": 19
+  },
+  {
+    "section": "4.2",
+    "paragraph": 1690,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Draft a support response for staff review using",
+    "lines": 11
+  },
+  {
+    "section": "4.2",
+    "paragraph": 1703,
+    "kind": "Python candidate",
+    "head": "from eaep.contracts import TicketInput",
+    "lines": 20,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.2",
+    "paragraph": 1724,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "support-response-v1",
+    "lines": 2
+  },
+  {
+    "section": "4.2",
+    "paragraph": 1732,
+    "kind": "Python candidate",
+    "head": "selected = []",
+    "lines": 16,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.2",
+    "paragraph": 1749,
+    "kind": "Python candidate",
+    "head": "from eaep.generation.contracts import Evidence",
+    "lines": 33,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.2",
+    "paragraph": 1783,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "['policy-01']",
+    "lines": 1
+  },
+  {
+    "section": "4.2",
+    "paragraph": 1790,
+    "kind": "Python candidate",
+    "head": "from typing import Literal",
+    "lines": 45,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.2",
+    "paragraph": 1836,
+    "kind": "Python candidate",
+    "head": "def validate_response(result, request):",
+    "lines": 21,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.2",
+    "paragraph": 1858,
+    "kind": "Python candidate",
+    "head": "from challenges.generation_examples import (",
+    "lines": 11,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.2",
+    "paragraph": 1870,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "{",
+    "lines": 7
+  },
+  {
+    "section": "4.3",
+    "paragraph": 1898,
+    "kind": "command or shell",
+    "head": "python -m pip install -r environment/requirements-providers.txt",
+    "lines": 1
+  },
+  {
+    "section": "4.3",
+    "paragraph": 1901,
+    "kind": "Python candidate",
+    "head": "from typing import Protocol",
+    "lines": 25,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.3",
+    "paragraph": 1931,
+    "kind": "Python candidate",
+    "head": "def common(self, request):",
+    "lines": 27,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.3",
+    "paragraph": 1961,
+    "kind": "Python candidate",
+    "head": "def common(self, request):",
+    "lines": 28,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.3",
+    "paragraph": 1992,
+    "kind": "Python candidate",
+    "head": "import os",
+    "lines": 39,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.3",
+    "paragraph": 2032,
+    "kind": "Python candidate",
+    "head": "from challenges.generation_examples import example_request",
+    "lines": 19,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.4",
+    "paragraph": 2067,
+    "kind": "Python candidate",
+    "head": "input_tokens = provider.count_input(",
+    "lines": 11,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.4",
+    "paragraph": 2080,
+    "kind": "Python candidate",
+    "head": "from dataclasses import dataclass",
+    "lines": 7,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.4",
+    "paragraph": 2088,
+    "kind": "Python candidate",
+    "head": "input_tokens = provider.count_input(",
+    "lines": 19,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.4",
+    "paragraph": 2111,
+    "kind": "Python candidate",
+    "head": "def collect():",
+    "lines": 27,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.4",
+    "paragraph": 2143,
+    "kind": "Python candidate",
+    "head": "from eaep.generation.routing import (",
+    "lines": 15,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.5",
+    "paragraph": 2177,
+    "kind": "Python candidate",
+    "head": "if result.status != \"completed\":",
+    "lines": 22,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.5",
+    "paragraph": 2202,
+    "kind": "Python candidate",
+    "head": "from eaep.generation.demo import (",
+    "lines": 39,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.5",
+    "paragraph": 2242,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "{",
+    "lines": 9
+  },
+  {
+    "section": "4.5",
+    "paragraph": 2256,
+    "kind": "command or shell",
+    "head": "python -m eaep.generation.evaluate",
+    "lines": 1
+  },
+  {
+    "section": "4.6",
+    "paragraph": 2278,
+    "kind": "Python candidate",
+    "head": "from eaep.generation.evaluate import evaluate_case",
+    "lines": 7,
+    "syntax": "passed"
+  },
+  {
+    "section": "4.6",
+    "paragraph": 2286,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Outcome: unsupported_draft",
+    "lines": 3
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2333,
+    "kind": "Python candidate",
+    "head": "from pydantic import BaseModel",
+    "lines": 7,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2341,
+    "kind": "Python candidate",
+    "head": "def split_words(text, max_words=30, overlap=5):",
+    "lines": 22,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2364,
+    "kind": "Python candidate",
+    "head": "from eaep.retrieval.documents import (",
+    "lines": 22,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2387,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "0 4 one two three four",
+    "lines": 3
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2395,
+    "kind": "Python candidate",
+    "head": "from sklearn.feature_extraction.text import (",
+    "lines": 36,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2434,
+    "kind": "command or shell",
+    "head": "python -m pip install -r environment/requirements-embeddings.txt",
+    "lines": 3
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2438,
+    "kind": "Python candidate",
+    "head": "from eaep.retrieval.minilm import MiniLMEmbedder",
+    "lines": 11,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2450,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "(3, 384)",
+    "lines": 1
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2457,
+    "kind": "command or shell",
+    "head": "python -m pip install -r environment/requirements-retrieval.txt",
+    "lines": 1
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2459,
+    "kind": "Python candidate",
+    "head": "import faiss",
+    "lines": 43,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2503,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "t1/policy-01/r1/0-20 0.9932",
+    "lines": 3
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2511,
+    "kind": "Python candidate",
+    "head": "from eaep.retrieval.faiss_index import (",
+    "lines": 11,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.2",
+    "paragraph": 2523,
+    "kind": "Python candidate",
+    "head": "efSearch=8: Recall@5=0.93",
+    "lines": 2,
+    "syntax": "failed to parse as standalone",
+    "error": "invalid syntax",
+    "line": 1,
+    "excerpt": "efSearch=8: Recall@5=0.93"
+  },
+  {
+    "section": "5.3",
+    "paragraph": 2541,
+    "kind": "Python candidate",
+    "head": "from collections import defaultdict",
+    "lines": 30,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.3",
+    "paragraph": 2575,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "CREATE EXTENSION IF NOT EXISTS vector;",
+    "lines": 27
+  },
+  {
+    "section": "5.3",
+    "paragraph": 2604,
+    "kind": "Python candidate",
+    "head": "from eaep.retrieval.pg import search_candidates",
+    "lines": 10,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.4",
+    "paragraph": 2625,
+    "kind": "Python candidate",
+    "head": "def retrieval_metrics(ranked_ids, relevant_ids, k=3):",
+    "lines": 32,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.4",
+    "paragraph": 2660,
+    "kind": "Python candidate",
+    "head": "def citation_membership(citation_ids, evidence_ids):",
+    "lines": 25,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.5",
+    "paragraph": 2694,
+    "kind": "Python candidate",
+    "head": "from eaep.generation.demo import local_ticket",
+    "lines": 40,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.5",
+    "paragraph": 2736,
+    "kind": "command or shell",
+    "head": "python -m eaep.rag.evaluate",
+    "lines": 2
+  },
+  {
+    "section": "5.6",
+    "paragraph": 2748,
+    "kind": "Python candidate",
+    "head": "from eaep.rag.diagnostics import diagnose_trace",
+    "lines": 16,
+    "syntax": "passed"
+  },
+  {
+    "section": "5.6",
+    "paragraph": 2765,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "context_omission",
+    "lines": 1
+  },
+  {
+    "section": "6.2",
+    "paragraph": 2787,
+    "kind": "Python candidate",
+    "head": "from agents import function_tool, RunContextWrapper",
+    "lines": 31,
+    "syntax": "passed"
+  },
+  {
+    "section": "6.2",
+    "paragraph": 2820,
+    "kind": "Python candidate",
+    "head": "from agents import Agent, ModelSettings",
+    "lines": 27,
+    "syntax": "passed"
+  },
+  {
+    "section": "6.2",
+    "paragraph": 2849,
+    "kind": "command or shell",
+    "head": "pip install -r environment/requirements-agents.txt",
+    "lines": 4
+  },
+  {
+    "section": "6.3",
+    "paragraph": 2865,
+    "kind": "Python candidate",
+    "head": "from langgraph.graph import StateGraph, START, END",
+    "lines": 41,
+    "syntax": "passed"
+  },
+  {
+    "section": "6.3",
+    "paragraph": 2908,
+    "kind": "Python candidate",
+    "head": "from langgraph.types import interrupt",
+    "lines": 38,
+    "syntax": "passed"
+  },
+  {
+    "section": "6.3",
+    "paragraph": 2947,
+    "kind": "command or shell",
+    "head": "pip install -r environment/requirements-graph.txt",
+    "lines": 4
+  },
+  {
+    "section": "6.3",
+    "paragraph": 2952,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Initial phase: awaiting_review",
+    "lines": 4
+  },
+  {
+    "section": "6.4",
+    "paragraph": 2963,
+    "kind": "Python candidate",
+    "head": "from mcp.server import MCPServer",
+    "lines": 30,
+    "syntax": "passed"
+  },
+  {
+    "section": "6.4",
+    "paragraph": 2995,
+    "kind": "Python candidate",
+    "head": "import asyncio",
+    "lines": 29,
+    "syntax": "passed"
+  },
+  {
+    "section": "6.4",
+    "paragraph": 3025,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "2026-07-28",
+    "lines": 3
+  },
+  {
+    "section": "6.4",
+    "paragraph": 3029,
+    "kind": "command or shell",
+    "head": "python -m eaep.mcp.client",
+    "lines": 5
+  },
+  {
+    "section": "6.5",
+    "paragraph": 3046,
+    "kind": "Python candidate",
+    "head": "from agents import function_tool, RunContextWrapper",
+    "lines": 39,
+    "syntax": "passed"
+  },
+  {
+    "section": "6.5",
+    "paragraph": 3087,
+    "kind": "Python candidate",
+    "head": "from eaep.agents.effects import EffectLedger",
+    "lines": 23,
+    "syntax": "passed"
+  },
+  {
+    "section": "6.5",
+    "paragraph": 3111,
+    "kind": "command or shell",
+    "head": "python -m eaep.agents.orchestration_demo",
+    "lines": 3
+  },
+  {
+    "section": "6.5",
+    "paragraph": 3115,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "MCP observation: open retries: 1",
+    "lines": 6
+  },
+  {
+    "section": "6.6",
+    "paragraph": 3131,
+    "kind": "Python candidate",
+    "head": "from eaep.agents.diagnostics import diagnose_checkpoint",
+    "lines": 8,
+    "syntax": "passed"
+  },
+  {
+    "section": "6.6",
+    "paragraph": 3140,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "reconcile_committed_effect",
+    "lines": 1
+  },
+  {
+    "section": "7.2",
+    "paragraph": 3174,
+    "kind": "command or shell",
+    "head": "pip install -r environment/requirements-dl.txt",
+    "lines": 2
+  },
+  {
+    "section": "7.2",
+    "paragraph": 3179,
+    "kind": "Python candidate",
+    "head": "MAX_LENGTH = 96",
+    "lines": 43,
+    "syntax": "passed"
+  },
+  {
+    "section": "7.2",
+    "paragraph": 3225,
+    "kind": "Python candidate",
+    "head": "import torch",
+    "lines": 75,
+    "syntax": "passed"
+  },
+  {
+    "section": "7.2",
+    "paragraph": 3302,
+    "kind": "command or shell",
+    "head": "python -m eaep.optimization.lora --download",
+    "lines": 1
+  },
+  {
+    "section": "7.3",
+    "paragraph": 3321,
+    "kind": "Python candidate",
+    "head": "import torch",
+    "lines": 24,
+    "syntax": "passed"
+  },
+  {
+    "section": "7.3",
+    "paragraph": 3347,
+    "kind": "Python candidate",
+    "head": "import torch.nn.functional as F",
+    "lines": 27,
+    "syntax": "passed"
+  },
+  {
+    "section": "7.4",
+    "paragraph": 3389,
+    "kind": "command or shell",
+    "head": "python -m eaep.optimization.benchmark --variant fp32",
+    "lines": 3
+  },
+  {
+    "section": "7.4",
+    "paragraph": 3396,
+    "kind": "command or shell",
+    "head": "python -m eaep.optimization.export_for_vllm",
+    "lines": 1
+  },
+  {
+    "section": "7.4",
+    "paragraph": 3398,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "vllm serve artifacts/adaptation/support-route-merged-v1 \\",
+    "lines": 6
+  },
+  {
+    "section": "7.4",
+    "paragraph": 3405,
+    "kind": "command or shell",
+    "head": "curl -X POST http://127.0.0.1:8001/v1/completions \\",
+    "lines": 8
+  },
+  {
+    "section": "7.5",
+    "paragraph": 3429,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "{",
+    "lines": 11
+  },
+  {
+    "section": "7.5",
+    "paragraph": 3441,
+    "kind": "Python candidate",
+    "head": "def heldout_reasons(candidate, baseline, policy):",
+    "lines": 19,
+    "syntax": "passed"
+  },
+  {
+    "section": "7.5",
+    "paragraph": 3461,
+    "kind": "command or shell",
+    "head": "python -m eaep.optimization.release",
+    "lines": 1
+  },
+  {
+    "section": "7.5",
+    "paragraph": 3465,
+    "kind": "command or shell",
+    "head": "python -m eaep.optimization.release_demo",
+    "lines": 1
+  },
+  {
+    "section": "7.5",
+    "paragraph": 3467,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "{",
+    "lines": 9
+  },
+  {
+    "section": "7.6",
+    "paragraph": 3492,
+    "kind": "Python candidate",
+    "head": "import torch",
+    "lines": 23,
+    "syntax": "passed"
+  },
+  {
+    "section": "7.6",
+    "paragraph": 3518,
+    "kind": "Python candidate",
+    "head": "from pathlib import Path",
+    "lines": 11,
+    "syntax": "passed"
+  },
+  {
+    "section": "7.6",
+    "paragraph": 3530,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "quantization_quality_regression",
+    "lines": 5
+  },
+  {
+    "section": "8.1",
+    "paragraph": 3553,
+    "kind": "Python candidate",
+    "head": "from design.estimates import capacity",
+    "lines": 13,
+    "syntax": "passed"
+  },
+  {
+    "section": "8.1",
+    "paragraph": 3567,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "average_rps 2.7777777777777777",
+    "lines": 5
+  },
+  {
+    "section": "8.2",
+    "paragraph": 3590,
+    "kind": "Python candidate",
+    "head": "@app.post(\"/predictions\", status_code=202)",
+    "lines": 30,
+    "syntax": "passed"
+  },
+  {
+    "section": "8.2",
+    "paragraph": 3621,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "WITH next_job AS (",
+    "lines": 28
+  },
+  {
+    "section": "8.2",
+    "paragraph": 3652,
+    "kind": "Python candidate",
+    "head": "from redis.asyncio import Redis",
+    "lines": 24,
+    "syntax": "passed"
+  },
+  {
+    "section": "8.2",
+    "paragraph": 3677,
+    "kind": "Python candidate",
+    "head": "job = await store.claim(release_id)",
+    "lines": 23,
+    "syntax": "passed"
+  },
+  {
+    "section": "8.2",
+    "paragraph": 3701,
+    "kind": "command or shell",
+    "head": "pip install -r environment/requirements-distributed.txt",
+    "lines": 3
+  },
+  {
+    "section": "8.3",
+    "paragraph": 3727,
+    "kind": "Python candidate",
+    "head": "from eaep.cases.catalog_fixture import load",
+    "lines": 24,
+    "syntax": "passed"
+  },
+  {
+    "section": "8.3",
+    "paragraph": 3757,
+    "kind": "Python candidate",
+    "head": "import torch",
+    "lines": 36,
+    "syntax": "passed"
+  },
+  {
+    "section": "8.3",
+    "paragraph": 3794,
+    "kind": "command or shell",
+    "head": "python -m eaep.cases.multimodal --download",
+    "lines": 1
+  },
+  {
+    "section": "8.4",
+    "paragraph": 3812,
+    "kind": "Python candidate",
+    "head": "from dataclasses import dataclass",
+    "lines": 32,
+    "syntax": "passed"
+  },
+  {
+    "section": "8.4",
+    "paragraph": 3850,
+    "kind": "command or shell",
+    "head": "python -m eaep.distributed.reliability",
+    "lines": 1
+  },
+  {
+    "section": "8.5",
+    "paragraph": 3867,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "FROM python:3.12.16-slim",
+    "lines": 35
+  },
+  {
+    "section": "8.5",
+    "paragraph": 3905,
+    "kind": "command or shell",
+    "head": "python scripts/create_local_env.py",
+    "lines": 7
+  },
+  {
+    "section": "8.5",
+    "paragraph": 3913,
+    "kind": "command or shell",
+    "head": "docker compose up -d --scale worker=2",
+    "lines": 1
+  },
+  {
+    "section": "8.5",
+    "paragraph": 3917,
+    "kind": "command or shell",
+    "head": "python -m eaep.distributed.load",
+    "lines": 1
+  },
+  {
+    "section": "8.5",
+    "paragraph": 3922,
+    "kind": "command or shell",
+    "head": "python -m eaep.distributed.recovery",
+    "lines": 1
+  },
+  {
+    "section": "8.6",
+    "paragraph": 3936,
+    "kind": "command or shell",
+    "head": "docker compose ps",
+    "lines": 8
+  },
+  {
+    "section": "8.6",
+    "paragraph": 3945,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "SELECT",
+    "lines": 15
+  },
+  {
+    "section": "9.1",
+    "paragraph": 3978,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "{",
+    "lines": 14
+  },
+  {
+    "section": "9.1",
+    "paragraph": 3994,
+    "kind": "Python candidate",
+    "head": "def structural_pass(row):",
+    "lines": 18,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.1",
+    "paragraph": 4013,
+    "kind": "Python candidate",
+    "head": "from eaep.evaluation.golden import load_golden, structural_pass",
+    "lines": 9,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.1",
+    "paragraph": 4024,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "# RAGAS evaluation environment",
+    "lines": 5
+  },
+  {
+    "section": "9.1",
+    "paragraph": 4030,
+    "kind": "Python candidate",
+    "head": "from ragas import SingleTurnSample",
+    "lines": 21,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.1",
+    "paragraph": 4052,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Recall: 1.0",
+    "lines": 2
+  },
+  {
+    "section": "9.1",
+    "paragraph": 4056,
+    "kind": "Python candidate",
+    "head": "from openai import AsyncOpenAI",
+    "lines": 18,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.1",
+    "paragraph": 4075,
+    "kind": "Python candidate",
+    "head": "from deepeval.metrics import FaithfulnessMetric",
+    "lines": 20,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.2",
+    "paragraph": 4123,
+    "kind": "Python candidate",
+    "head": "from dataclasses import dataclass",
+    "lines": 24,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.2",
+    "paragraph": 4149,
+    "kind": "Python candidate",
+    "head": "import re",
+    "lines": 35,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.2",
+    "paragraph": 4193,
+    "kind": "Python candidate",
+    "head": "from eaep.agents.contracts import TicketArgs, TicketView",
+    "lines": 28,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.2",
+    "paragraph": 4222,
+    "kind": "Python candidate",
+    "head": "import json",
+    "lines": 12,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.2",
+    "paragraph": 4235,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "{",
+    "lines": 5
+  },
+  {
+    "section": "9.2",
+    "paragraph": 4241,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "call_read_tool(",
+    "lines": 6
+  },
+  {
+    "section": "9.2",
+    "paragraph": 4248,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "PermissionError: Tool not permitted",
+    "lines": 1
+  },
+  {
+    "section": "9.2",
+    "paragraph": 4258,
+    "kind": "Python candidate",
+    "head": "from eaep.generation.service import generate_support",
+    "lines": 34,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.3",
+    "paragraph": 4316,
+    "kind": "command or shell",
+    "head": "python -m pip install mlflow==3.19.0 skops==0.16.0",
+    "lines": 1
+  },
+  {
+    "section": "9.3",
+    "paragraph": 4318,
+    "kind": "Python candidate",
+    "head": "from pathlib import Path",
+    "lines": 55,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.3",
+    "paragraph": 4375,
+    "kind": "Python candidate",
+    "head": "import numpy as np",
+    "lines": 35,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.3",
+    "paragraph": 4413,
+    "kind": "Python candidate",
+    "head": "from eaep.ops.release import llm_release_manifest",
+    "lines": 9,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.3",
+    "paragraph": 4423,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "support-fixture-v1",
+    "lines": 5
+  },
+  {
+    "section": "9.3",
+    "paragraph": 4429,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "name: EAEP Release Verification",
+    "lines": 34
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4484,
+    "kind": "command or shell",
+    "head": "python -m pip install \\",
+    "lines": 4
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4489,
+    "kind": "Python candidate",
+    "head": "from opentelemetry.sdk.trace import TracerProvider",
+    "lines": 18,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4509,
+    "kind": "Python candidate",
+    "head": "from opentelemetry.propagate import inject, extract",
+    "lines": 33,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4543,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Recorded spans: 5",
+    "lines": 2
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4547,
+    "kind": "Python candidate",
+    "head": "from prometheus_client import (",
+    "lines": 21,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4569,
+    "kind": "Python candidate",
+    "head": "from contextlib import contextmanager",
+    "lines": 39,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4610,
+    "kind": "Python candidate",
+    "head": "from prometheus_client import start_http_server",
+    "lines": 7,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4618,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "global:",
+    "lines": 9
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4628,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "histogram_quantile(",
+    "lines": 10
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4641,
+    "kind": "Python candidate",
+    "head": "from eaep.generation.demo import run_fixture",
+    "lines": 24,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4668,
+    "kind": "Python candidate",
+    "head": "from eaep.ops.drift import check_age_shift",
+    "lines": 22,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.4",
+    "paragraph": 4691,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "{",
+    "lines": 4
+  },
+  {
+    "section": "9.5",
+    "paragraph": 4717,
+    "kind": "Python candidate",
+    "head": "import hashlib",
+    "lines": 37,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.5",
+    "paragraph": 4757,
+    "kind": "Python candidate",
+    "head": "def activate(self, candidate):",
+    "lines": 24,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.5",
+    "paragraph": 4783,
+    "kind": "Python candidate",
+    "head": "def rollback(self, release_id):",
+    "lines": 13,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.5",
+    "paragraph": 4799,
+    "kind": "command or shell",
+    "head": "python -m eaep.ops.mlflow_train artifacts/mlflow",
+    "lines": 4
+  },
+  {
+    "section": "9.6",
+    "paragraph": 4831,
+    "kind": "Python candidate",
+    "head": "def judge_diagnostics(results):",
+    "lines": 21,
+    "syntax": "passed"
+  },
+  {
+    "section": "9.6",
+    "paragraph": 4853,
+    "kind": "command or shell",
+    "head": "python -m eaep.ops.diagnostics",
+    "lines": 1
+  },
+  {
+    "section": "9.6",
+    "paragraph": 4855,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "{",
+    "lines": 13
+  },
+  {
+    "section": "10.2",
+    "paragraph": 4931,
+    "kind": "Python candidate",
+    "head": "from heapq import nsmallest",
+    "lines": 78,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.2",
+    "paragraph": 5011,
+    "kind": "Python candidate",
+    "head": "from eaep.generation.demo import local_ticket",
+    "lines": 41,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.2",
+    "paragraph": 5053,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "T-A 0.6866",
+    "lines": 1
+  },
+  {
+    "section": "10.2",
+    "paragraph": 5062,
+    "kind": "Python candidate",
+    "head": "from itertools import islice",
+    "lines": 42,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.2",
+    "paragraph": 5106,
+    "kind": "Python candidate",
+    "head": "from eaep.generation.service import generate_support",
+    "lines": 63,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.2",
+    "paragraph": 5171,
+    "kind": "Python candidate",
+    "head": "import json",
+    "lines": 51,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.2",
+    "paragraph": 5223,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "validated_draft",
+    "lines": 3
+  },
+  {
+    "section": "10.3",
+    "paragraph": 5247,
+    "kind": "Python candidate",
+    "head": "from design.senior_estimates import generation_capacity",
+    "lines": 13,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.3",
+    "paragraph": 5261,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "daily_drafts 51840.0",
+    "lines": 5
+  },
+  {
+    "section": "10.3",
+    "paragraph": 5270,
+    "kind": "Python candidate",
+    "head": "from design.senior_estimates import token_cost",
+    "lines": 20,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.3",
+    "paragraph": 5296,
+    "kind": "Python candidate",
+    "head": "from eaep.distributed.reliability import summarize",
+    "lines": 17,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.3",
+    "paragraph": 5314,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "0.9985",
+    "lines": 3
+  },
+  {
+    "section": "10.4",
+    "paragraph": 5350,
+    "kind": "Python candidate",
+    "head": "import numpy as np",
+    "lines": 13,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.4",
+    "paragraph": 5364,
+    "kind": "Python candidate",
+    "head": "if embedder.model_id != release.model_id:",
+    "lines": 4,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.4",
+    "paragraph": 5369,
+    "kind": "command or shell",
+    "head": "python -m eaep.ops.interview_incident",
+    "lines": 1
+  },
+  {
+    "section": "10.4",
+    "paragraph": 5371,
+    "kind": "Python candidate",
+    "head": "from eaep.ops.interview_incident import rehearse",
+    "lines": 17,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.4",
+    "paragraph": 5389,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "baseline retrieved draft 1",
+    "lines": 3
+  },
+  {
+    "section": "10.5",
+    "paragraph": 5421,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "FROM python:3.12.16-slim",
+    "lines": 27
+  },
+  {
+    "section": "10.5",
+    "paragraph": 5450,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "services:",
+    "lines": 31
+  },
+  {
+    "section": "10.5",
+    "paragraph": 5482,
+    "kind": "command or shell",
+    "head": "export EAEP_LAB_TOKEN=\"$(python -c 'import secrets; print(secrets.token_hex(32))')\"",
+    "lines": 5
+  },
+  {
+    "section": "10.5",
+    "paragraph": 5488,
+    "kind": "command or shell",
+    "head": "curl -X POST \\",
+    "lines": 3
+  },
+  {
+    "section": "10.5",
+    "paragraph": 5492,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "startupProbe:",
+    "lines": 18
+  },
+  {
+    "section": "10.5",
+    "paragraph": 5511,
+    "kind": "command or shell",
+    "head": "kubectl create secret generic eaep-capstone-secret \\",
+    "lines": 10
+  },
+  {
+    "section": "10.5",
+    "paragraph": 5525,
+    "kind": "Python candidate",
+    "head": "def test_acceptance(self):",
+    "lines": 30,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.5",
+    "paragraph": 5556,
+    "kind": "command or shell",
+    "head": "python -m unittest \\",
+    "lines": 8
+  },
+  {
+    "section": "10.6",
+    "paragraph": 5585,
+    "kind": "Python candidate",
+    "head": "from eaep.rag.diagnostics import diagnose_trace",
+    "lines": 13,
+    "syntax": "passed"
+  },
+  {
+    "section": "10.6",
+    "paragraph": 5599,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "embedding_contract_mismatch",
+    "lines": 1
+  },
+  {
+    "section": "A.1",
+    "paragraph": 5625,
+    "kind": "Python candidate",
+    "head": "from collections import Counter",
+    "lines": 20,
+    "syntax": "passed"
+  },
+  {
+    "section": "A.1",
+    "paragraph": 5646,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "SELECT",
+    "lines": 12
+  },
+  {
+    "section": "B.1",
+    "paragraph": 5686,
+    "kind": "Python candidate",
+    "head": "from collections import Counter, deque",
+    "lines": 41,
+    "syntax": "passed"
+  },
+  {
+    "section": "B.1",
+    "paragraph": 5728,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "[(20, 'A'), (82, 'A')]",
+    "lines": 1
+  },
+  {
+    "section": "B.1",
+    "paragraph": 5735,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "WITH ranked AS (",
+    "lines": 21
+  },
+  {
+    "section": "B.1",
+    "paragraph": 5782,
+    "kind": "Python candidate",
+    "head": "import numpy as np",
+    "lines": 47,
+    "syntax": "passed"
+  },
+  {
+    "section": "B.1",
+    "paragraph": 5830,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "[[0.5 0.5 0. ]",
+    "lines": 2
+  },
+  {
+    "section": "B.2",
+    "paragraph": 5867,
+    "kind": "Python candidate",
+    "head": "def citation_gate(citations, supplied_ids):",
+    "lines": 19,
+    "syntax": "passed"
+  },
+  {
+    "section": "B.2",
+    "paragraph": 5887,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "True",
+    "lines": 3
+  },
+  {
+    "section": "B.2",
+    "paragraph": 5911,
+    "kind": "Python candidate",
+    "head": "from pydantic import BaseModel, ConfigDict",
+    "lines": 28,
+    "syntax": "passed"
+  },
+  {
+    "section": "C.1",
+    "paragraph": 5993,
+    "kind": "command or shell",
+    "head": "python -m venv .venv",
+    "lines": 7
+  },
+  {
+    "section": "C.1",
+    "paragraph": 6001,
+    "kind": "command or shell",
+    "head": ".\\.venv\\Scripts\\Activate.ps1",
+    "lines": 1
+  },
+  {
+    "section": "C.1",
+    "paragraph": 6005,
+    "kind": "command or shell",
+    "head": "python scripts/verify_environment.py",
+    "lines": 7
+  },
+  {
+    "section": "C.1",
+    "paragraph": 6016,
+    "kind": "Python candidate",
+    "head": "import json",
+    "lines": 13,
+    "syntax": "passed"
+  },
+  {
+    "section": "C.1",
+    "paragraph": 6030,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "Model: ticket-urgency-v1",
+    "lines": 4
+  },
+  {
+    "section": "C.2",
+    "paragraph": 6041,
+    "kind": "Python candidate",
+    "head": "from mock.readiness import assess",
+    "lines": 20,
+    "syntax": "passed"
+  },
+  {
+    "section": "C.2",
+    "paragraph": 6062,
+    "kind": "other (data/output/config/math/fragment)",
+    "head": "77.5",
+    "lines": 2
+  }
+]

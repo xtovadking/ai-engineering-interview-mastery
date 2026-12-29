@@ -1,0 +1,58 @@
+{
+  "good": {
+    "activated": true,
+    "fixture_gate_passed": true,
+    "checks": {
+      "identity": true,
+      "not_production": true,
+      "knowledge": true,
+      "generation": true,
+      "runtime": true,
+      "golden": true,
+      "budget": true,
+      "authorized_fixture": true,
+      "tool_policy": true,
+      "registry": true
+    },
+    "provider_calls": 1,
+    "production_approved": false
+  },
+  "rejected": {
+    "activated": false,
+    "fixture_gate_passed": false,
+    "checks": {
+      "identity": true,
+      "not_production": true,
+      "knowledge": true,
+      "generation": true,
+      "runtime": true,
+      "golden": true,
+      "budget": false,
+      "authorized_fixture": false,
+      "tool_policy": true,
+      "registry": true
+    },
+    "provider_calls": 0,
+    "production_approved": false
+  },
+  "active_preserved": true,
+  "rollback": {
+    "activated": true,
+    "fixture_gate_passed": true,
+    "checks": {
+      "identity": true,
+      "not_production": true,
+      "knowledge": true,
+      "generation": true,
+      "runtime": true,
+      "golden": true,
+      "budget": true,
+      "authorized_fixture": true,
+      "tool_policy": true,
+      "registry": true
+    },
+    "provider_calls": 1,
+    "production_approved": false
+  },
+  "production_approved": false
+}

@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "eaep-learning-companion"
+version = "0.2.5"
+requires-python = ">=3.12,<3.13"
+description = "First edition learning companion for AI Engineering Interview Mastery"
+[tool.setuptools.packages.find]
+include = ["eaep*", "challenges*", "design*", "mock*"]

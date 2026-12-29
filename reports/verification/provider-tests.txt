@@ -1,0 +1,16 @@
+test_anthropic_sdk_generate_and_count (tests.test_providers.TestProviderSDKs.test_anthropic_sdk_generate_and_count) ... ok
+test_anthropic_stream (tests.test_providers.TestProviderSDKs.test_anthropic_stream) ... ok
+test_openai_sdk_generate_and_count (tests.test_providers.TestProviderSDKs.test_openai_sdk_generate_and_count) ... ok
+test_openai_stream (tests.test_providers.TestProviderSDKs.test_openai_stream) ... ok
+test_refusal_and_incomplete (tests.test_providers.TestProviderSDKs.test_refusal_and_incomplete) ... ok
+test_transient_and_permanent_http_errors (tests.test_providers.TestProviderSDKs.test_transient_and_permanent_http_errors) ... ok
+test_bounded_fallback_and_reservation (tests.test_providers.TestRouting.test_bounded_fallback_and_reservation) ... ok
+test_context_cap (tests.test_providers.TestRouting.test_context_cap) ... ok
+test_deadline_and_output_cap (tests.test_providers.TestRouting.test_deadline_and_output_cap) ... ok
+test_nonretryable_and_refusal (tests.test_providers.TestRouting.test_nonretryable_and_refusal) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.551s
+
+OK
+test exit=0

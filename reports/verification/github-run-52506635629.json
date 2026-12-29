@@ -1,0 +1,1162 @@
+{
+  "run": 52506635629,
+  "commit": "4a5938ca2719b8c8b07752f1488693b21654e5f3",
+  "url": "https://github.com/xtovadking/ai-engineering-interview-mastery/actions/runs/52506635629",
+  "scope": "Private isolated GitHub Actions; no production approval",
+  "jobs": [
+    {
+      "id": 162441763696,
+      "name": "adaptation",
+      "conclusion": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-dl.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-optimization.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip check",
+          "success"
+        ],
+        [
+          "Run python -m eaep.optimization.lora --download",
+          "success"
+        ],
+        [
+          "Run python -m eaep.optimization.benchmark --variant fp32",
+          "success"
+        ],
+        [
+          "Run python -m eaep.optimization.benchmark --variant int8",
+          "success"
+        ],
+        [
+          "Run python -m eaep.optimization.release",
+          "success"
+        ],
+        [
+          "Check measured artifacts and policy outcomes",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "measured_json": [
+        {
+          "scope": "reconstructed_synthetic_fixture",
+          "model": "HuggingFaceTB/SmolLM2-135M",
+          "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+          "seed": 17,
+          "updates": 12,
+          "trainable": 460800,
+          "total": 134975808,
+          "data_sha256": "ce3ef58dc0251187b670f777e5520fa3513083acb3a2b6d397bbbb36589c5e53",
+          "baseline": {
+            "validation": {
+              "accuracy": 0.375,
+              "review_recall": 0.75,
+              "rows": 8
+            },
+            "test": {
+              "accuracy": 0.375,
+              "review_recall": 0.75,
+              "rows": 8
+            }
+          },
+          "candidate": {
+            "validation": {
+              "accuracy": 0.625,
+              "review_recall": 0.25,
+              "rows": 8
+            },
+            "test": {
+              "accuracy": 0.5,
+              "review_recall": 0.5,
+              "rows": 8
+            }
+          },
+          "production_approved": false
+        },
+        {
+          "variant": "fp32",
+          "scope": "reconstructed_cpu_fixture",
+          "input_dtype": "float32",
+          "quantized_linear_layers": 0,
+          "heldout": {
+            "accuracy": 0.5,
+            "review_recall": 0.5,
+            "rows": 8
+          },
+          "validation": {
+            "accuracy": 0.625,
+            "review_recall": 0.25,
+            "rows": 8
+          },
+          "batch1_cached_p95_ms": 272.0830419999629,
+          "timings_ms": [
+            [
+              1,
+              265.5234050000672
+            ],
+            [
+              1,
+              266.6068109999742
+            ],
+            [
+              1,
+              263.8929920000237
+            ],
+            [
+              1,
+              272.0830419999629
+            ],
+            [
+              1,
+              267.61487199996736
+            ],
+            [
+              4,
+              497.52591300000404
+            ],
+            [
+              4,
+              498.8899099998889
+            ],
+            [
+              4,
+              502.628202999972
+            ],
+            [
+              4,
+              503.1166150000672
+            ],
+            [
+              4,
+              492.03181500001847
+            ]
+          ],
+          "generated_tokens": 100,
+          "throughput_tokens_per_second": 26.11024973890453,
+          "serialized_state_bytes": 538167007,
+          "cached_uncached_agree": true,
+          "production_approved": false,
+          "batch1_cached_p50_ms": 266.6068109999742,
+          "runtime": {
+            "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+            "machine": "x86_64",
+            "python": "3.12.16",
+            "torch": "2.16.0+cpu",
+            "cpu_threads": 1,
+            "logical_cpus": 2
+          },
+          "peak_process_rss_bytes": 1682644992
+        },
+        {
+          "variant": "int8",
+          "scope": "reconstructed_cpu_fixture",
+          "input_dtype": "float32",
+          "quantized_linear_layers": 210,
+          "heldout": {
+            "accuracy": 0.375,
+            "review_recall": 0.5,
+            "rows": 8
+          },
+          "validation": {
+            "accuracy": 0.125,
+            "review_recall": 0.25,
+            "rows": 8
+          },
+          "batch1_cached_p95_ms": 169.77482699996926,
+          "timings_ms": [
+            [
+              1,
+              163.13042699994185
+            ],
+            [
+              1,
+              169.77482699996926
+            ],
+            [
+              1,
+              163.9629019999802
+            ],
+            [
+              1,
+              160.12006300002213
+            ],
+            [
+              1,
+              159.68642899997576
+            ],
+            [
+              4,
+              270.4509469999721
+            ],
+            [
+              4,
+              268.37507400000504
+            ],
+            [
+              4,
+              271.00604099996417
+            ],
+            [
+              4,
+              264.0243240000473
+            ],
+            [
+              4,
+              270.4002389999687
+            ]
+          ],
+          "generated_tokens": 100,
+          "throughput_tokens_per_second": 46.276344486041,
+          "serialized_state_bytes": 219825175,
+          "cached_uncached_agree": false,
+          "production_approved": false,
+          "batch1_cached_p50_ms": 163.13042699994185,
+          "runtime": {
+            "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+            "machine": "x86_64",
+            "python": "3.12.16",
+            "torch": "2.16.0+cpu",
+            "cpu_threads": 1,
+            "logical_cpus": 2
+          },
+          "peak_process_rss_bytes": 1563226112
+        },
+        {
+          "candidates": {
+            "fp32": {
+              "qualified": false,
+              "reasons": [
+                "heldout_accuracy_below_floor",
+                "heldout_review_recall_below_floor",
+                "heldout_review_recall_below_base",
+                "validation_below_floor"
+              ]
+            },
+            "int8": {
+              "qualified": false,
+              "reasons": [
+                "heldout_accuracy_below_floor",
+                "heldout_review_recall_below_floor",
+                "heldout_review_recall_below_base",
+                "validation_below_floor",
+                "cached_uncached_token_disagreement"
+              ]
+            }
+          },
+          "active": null,
+          "production_approved": false,
+          "scope": "local_lab_only"
+        },
+        {
+          "candidates": {
+            "fp32": {
+              "qualified": false,
+              "reasons": [
+                "heldout_accuracy_below_floor",
+                "heldout_review_recall_below_floor",
+                "heldout_review_recall_below_base",
+                "validation_below_floor"
+              ]
+            },
+            "int8": {
+              "qualified": false,
+              "reasons": [
+                "heldout_accuracy_below_floor",
+                "heldout_review_recall_below_floor",
+                "heldout_review_recall_below_base",
+                "validation_below_floor",
+                "cached_uncached_token_disagreement"
+              ]
+            }
+          },
+          "active": null,
+          "production_approved": false,
+          "scope": "local_lab_only"
+        }
+      ],
+      "selected_log_lines": [
+        "2026-12-29T11:03:15.7798601Z Successfully installed MarkupSafe-3.0.3 filelock-4.6.1 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.14.0 torch-2.16.0+cpu typing-extensions-4.16.0",
+        "2026-12-29T11:03:44.7625488Z Successfully installed accelerate-1.16.0 annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 click-8.5.1 cloudpickle-3.1.3 fastapi-0.141.1 h11-0.16.0 hf-xet-1.8.2 httpcore2-2.18.4 httpx2-2.18.4 huggingface-hub-2.8.0 idna-3.22 joblib-1.6.0 kernels-0.19.3 markdown-it-py-4.4.0 mdurl-0.1.2 numpy-2.3.5 packaging-26.4 pandas-2.2.3 peft-0.22.0 psutil-7.2.2 pydantic-2.13.4 pydantic-core-2.46.4 pygments-2.21.1 python-dateutil-4.0.0 pytz-2026.6 pyyaml-6.0.5 regex-2026.12.31 rich-15.0.0 safetensors-0.8.0 scikit-learn-1.8.0 scipy-1.17.0 shellingham-1.5.4 starlette-1.11.2 threadpoolctl-3.8.0 tokenizers-0.23.3 tomlkit-0.15.3 tqdm-4.70.2 transformers-5.27.1 truststore-0.10.5 typer-0.30.3 typing-inspection-0.4.5 tzdata-2026.6",
+        "2026-12-29T11:03:45.2506327Z No broken requirements found."
+      ]
+    },
+    {
+      "id": 162441764022,
+      "name": "operations",
+      "conclusion": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-ops.txt -r environment/requirements-test.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip check",
+          "success"
+        ],
+        [
+          "Run NO_PROXY=\"*\" no_proxy=\"*\" EAEP_REGISTRY_TEST=1 python -m unittest tests.test_release tests.test_ops -v",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "measured_json": [],
+      "selected_log_lines": [
+        "2026-12-29T11:03:32.6113083Z Successfully installed Flask-3.1.3 Flask-CORS-6.1.0 Mako-1.4.3 aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 alembic-1.20.1 annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 attrs-26.1.0 blinker-1.9.0 cachetools-8.0.5 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 contourpy-1.4.0 cryptography-51.0.1 cycler-0.12.1 databricks-sdk-0.180.0 docker-7.2.0 faiss-cpu-1.16.1 fastapi-0.141.1 fonttools-4.69.1 frozenlist-1.8.0 gitdb-4.0.12 gitpython-3.2.1 google-auth-2.63.7 graphene-3.4.3 graphql-core-3.2.14 graphql-relay-3.2.0 gunicorn-27.0.1 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 huey-3.6.0 idna-3.22 itsdangerous-2.2.0 jinja2-3.1.6 joblib-1.5.3 kiwisolver-1.5.1 markupsafe-3.0.4 matplotlib-3.11.2 mlflow-3.19.0 mlflow-skinny-3.19.0 mlflow-tracing-3.19.0 multidict-7.3.0 numpy-2.3.5 opentelemetry-api-1.46.2 opentelemetry-proto-1.46.2 opentelemetry-sdk-1.46.2 opentelemetry-semantic-conventions-0.67b2 packaging-26.4 pandas-2.2.3 pillow-13.0.0 prettytable-3.19.0 prometheus-client-0.27.0 propcache-0.5.4 protobuf-7.37.1 pyarrow-26.0.1 pyasn1-0.6.5 pyasn1-modules-0.4.2 pycparser-3.12 pydantic-2.13.4 pydantic-core-2.46.4 pyparsing-3.3.4 python-dateutil-2.9.0.post0 python-dotenv-1.2.5 python-multipart-0.0.37 pytz-2026.6 pyyaml-6.0.5 requests-2.34.2 scikit-learn-1.8.0 scipy-1.17.0 six-1.17.0 skops-0.16.0 smmap-5.0.3 sqlalchemy-2.1.10 sqlparse-0.6.1 starlette-1.11.2 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.1 uvicorn-0.52.1 wcwidth-0.9.6 werkzeug-3.1.9 yarl-1.25.1",
+        "2026-12-29T11:03:33.3257045Z No broken requirements found.",
+        "2026-12-29T11:03:41.3156447Z test_real_loopback_scrape (tests.test_ops.OpsTests.test_real_loopback_scrape) ... ok",
+        "2026-12-29T11:03:41.3169455Z test_telemetry (tests.test_ops.OpsTests.test_telemetry) ... ok",
+        "2026-12-29T11:03:41.3171335Z Ran 3 tests in 7.884s",
+        "2026-12-29T11:03:41.3171853Z OK"
+      ]
+    },
+    {
+      "id": 162441764027,
+      "name": "cpu",
+      "conclusion": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-test.txt",
+          "success"
+        ],
+        [
+          "Run python scripts/verify_environment.py",
+          "success"
+        ],
+        [
+          "Run python -m pip check",
+          "success"
+        ],
+        [
+          "Run python scripts/verify_companion.py",
+          "success"
+        ],
+        [
+          "Run python scripts/run_cpu_tests.py",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "measured_json": [],
+      "selected_log_lines": [
+        "2026-12-29T11:03:13.9455694Z test_refusal_incomplete_and_size (tests.test_generation.TestGeneration.test_refusal_incomplete_and_size) ... ok",
+        "2026-12-29T11:03:13.9456303Z test_review_response (tests.test_generation.TestGeneration.test_review_response) ... ok",
+        "2026-12-29T11:03:13.9456802Z test_valid_fixture (tests.test_generation.TestGeneration.test_valid_fixture) ... ok",
+        "2026-12-29T11:03:13.9457350Z test_audit_and_review (tests.test_governed_generation.TestGovernedGeneration.test_audit_and_review) ... ok",
+        "2026-12-29T11:03:13.9458065Z test_authorization_precedes_provider (tests.test_governed_generation.TestGovernedGeneration.test_authorization_precedes_provider) ... ok",
+        "2026-12-29T11:03:13.9458838Z test_budget_and_missing_evidence (tests.test_governed_generation.TestGovernedGeneration.test_budget_and_missing_evidence) ... ok",
+        "2026-12-29T11:03:13.9459505Z test_closed_ticket (tests.test_governed_generation.TestGovernedGeneration.test_closed_ticket) ... ok",
+        "2026-12-29T11:03:13.9460090Z test_fallback_audit (tests.test_governed_generation.TestGovernedGeneration.test_fallback_audit) ... ok",
+        "2026-12-29T11:03:13.9460746Z test_full_fixture_suite (tests.test_governed_generation.TestGovernedGeneration.test_full_fixture_suite) ... ok",
+        "2026-12-29T11:03:13.9475190Z test_permanent_error_no_fallback (tests.test_governed_generation.TestGovernedGeneration.test_permanent_error_no_fallback) ... ok",
+        "2026-12-29T11:03:13.9495195Z test_unsupported_claim_not_returned (tests.test_governed_generation.TestGovernedGeneration.test_unsupported_claim_not_returned) ... ok",
+        "2026-12-29T11:03:13.9504983Z test_verifier_failure (tests.test_governed_generation.TestGovernedGeneration.test_verifier_failure) ... ok",
+        "2026-12-29T11:03:13.9515003Z test_chunk_boundaries (tests.test_retrieval.TestDocumentEmbedding.test_chunk_boundaries) ... ok",
+        "2026-12-29T11:03:13.9534781Z test_dataset (tests.test_retrieval.TestDocumentEmbedding.test_dataset) ... ok",
+        "2026-12-29T11:03:13.9554900Z test_embedding_identity (tests.test_retrieval.TestDocumentEmbedding.test_embedding_identity) ... ok",
+        "2026-12-29T11:03:13.9565128Z test_vector_normalization (tests.test_retrieval.TestDocumentEmbedding.test_vector_normalization) ... ok",
+        "2026-12-29T11:03:13.9594984Z test_ann_reference (tests.test_retrieval.TestFaissRetrieval.test_ann_reference) ... ok",
+        "2026-12-29T11:03:13.9604867Z test_exact_result (tests.test_retrieval.TestFaissRetrieval.test_exact_result) ... ok",
+        "2026-12-29T11:03:13.9615085Z test_tenant_and_model_guards (tests.test_retrieval.TestFaissRetrieval.test_tenant_and_model_guards) ... ok",
+        "2026-12-29T11:03:13.9634982Z test_empty_scope (tests.test_hybrid_retrieval.HybridTests.test_empty_scope) ... ok",
+        "2026-12-29T11:03:13.9644876Z test_membership (tests.test_hybrid_retrieval.HybridTests.test_membership) ... ok",
+        "2026-12-29T11:03:13.9668094Z test_metrics (tests.test_hybrid_retrieval.HybridTests.test_metrics) ... ok",
+        "2026-12-29T11:03:13.9675199Z test_parameterization (tests.test_hybrid_retrieval.HybridTests.test_parameterization) ... ok",
+        "2026-12-29T11:03:13.9685016Z test_rrf (tests.test_hybrid_retrieval.HybridTests.test_rrf) ... ok",
+        "2026-12-29T11:03:13.9694857Z test_scope (tests.test_hybrid_retrieval.HybridTests.test_scope) ... ok",
+        "2026-12-29T11:03:13.9704986Z test_vector_validation (tests.test_hybrid_retrieval.HybridTests.test_vector_validation) ... ok",
+        "2026-12-29T11:03:13.9724965Z test_closed_ticket (tests.test_rag_pipeline.RagTests.test_closed_ticket) ... ok",
+        "2026-12-29T11:03:13.9744972Z test_context_budget (tests.test_rag_pipeline.RagTests.test_context_budget) ... ok",
+        "2026-12-29T11:03:13.9764937Z test_cross_tenant_or_unknown_citation (tests.test_rag_pipeline.RagTests.test_cross_tenant_or_unknown_citation) ... ok",
+        "2026-12-29T11:03:13.9765640Z test_diagnostic (tests.test_rag_pipeline.RagTests.test_diagnostic) ... ok",
+        "2026-12-29T11:03:13.9784864Z test_draft_and_provenance (tests.test_rag_pipeline.RagTests.test_draft_and_provenance) ... ok",
+        "2026-12-29T11:03:13.9804846Z test_missing_active_revision (tests.test_rag_pipeline.RagTests.test_missing_active_revision) ... ok",
+        "2026-12-29T11:03:13.9824841Z test_model_mismatch (tests.test_rag_pipeline.RagTests.test_model_mismatch) ... ok",
+        "2026-12-29T11:03:13.9825422Z test_no_access (tests.test_rag_pipeline.RagTests.test_no_access) ... ok",
+        "2026-12-29T11:03:13.9844964Z test_retrieval_exception (tests.test_rag_pipeline.RagTests.test_retrieval_exception) ... ok",
+        "2026-12-29T11:03:13.9853401Z test_revision_release (tests.test_rag_pipeline.RagTests.test_revision_release) ... ok",
+        "2026-12-29T11:03:13.9854105Z test_unsupported_with_valid_citation (tests.test_rag_pipeline.RagTests.test_unsupported_with_valid_citation) ... ok",
+        "2026-12-29T11:03:13.9854959Z test_wrong_ticket_or_tenant (tests.test_rag_pipeline.RagTests.test_wrong_ticket_or_tenant) ... ok",
+        "2026-12-29T11:03:14.0106181Z test_acceptance (tests.test_capstone.CapstoneTests.test_acceptance) ... ok",
+        "2026-12-29T11:03:14.0311842Z test_forged_citation (tests.test_capstone.CapstoneTests.test_forged_citation) ... ok",
+        "2026-12-29T11:03:14.0320350Z test_missing_token_fails_startup (tests.test_capstone.CapstoneTests.test_missing_token_fails_startup) ... ok",
+        "2026-12-29T11:03:14.0438631Z test_unauthorized_and_other_ticket_never_invoke_provider (tests.test_capstone.CapstoneTests.test_unauthorized_and_other_ticket_never_invoke_provider) ... ok",
+        "2026-12-29T11:03:14.0630096Z test_wrong_embedding_release_fails_closed (tests.test_capstone.CapstoneTests.test_wrong_embedding_release_fails_closed) ... ok",
+        "2026-12-29T11:03:15.3907142Z test_http_capstone (tests.test_live_local.LiveCapstone.test_http_capstone) ... ok",
+        "2026-12-29T11:03:15.8504900Z test_killed_claimant_and_replay (tests.test_reader_recovery.ReaderRecovery.test_killed_claimant_and_replay) ... ok",
+        "2026-12-29T11:03:15.8550210Z test_unexpected_worker_error_not_suppressed (tests.test_reader_recovery.ReaderRecovery.test_unexpected_worker_error_not_suppressed) ... ok",
+        "2026-12-29T11:03:15.8767654Z test_admission_and_result_isolation (tests.test_restored_core.APITests.test_admission_and_result_isolation) ... ok",
+        "2026-12-29T11:03:15.8895927Z test_api_transient_store_failure_is_503 (tests.test_restored_core.APITests.test_api_transient_store_failure_is_503) ... ok",
+        "2026-12-29T11:03:15.9132779Z test_queue (tests.test_restored_core.QueueTests.test_queue) ... ok",
+        "2026-12-29T11:03:16.0268256Z test_recovery (tests.test_restored_core.QueueTests.test_recovery) ... ok",
+        "2026-12-29T11:03:16.0275076Z test_capacity (tests.test_restored_core.Tests.test_capacity) ... ok",
+        "2026-12-29T11:03:16.0275726Z test_drift (tests.test_restored_core.Tests.test_drift) ... ok",
+        "2026-12-29T11:03:16.0278137Z test_mask (tests.test_restored_core.Tests.test_mask) ... ok",
+        "2026-12-29T11:03:16.0279803Z test_multimodal (tests.test_restored_core.Tests.test_multimodal) ... ok",
+        "2026-12-29T11:03:16.0293525Z test_pg_scope (tests.test_restored_core.Tests.test_pg_scope) ... ok",
+        "2026-12-29T11:03:16.0455158Z test_ranking (tests.test_restored_core.Tests.test_ranking) ... ok",
+        "2026-12-29T11:03:16.0455888Z test_release_pending (tests.test_restored_core.Tests.test_release_pending) ... ok",
+        "2026-12-29T11:03:16.0456693Z test_reliability (tests.test_restored_core.Tests.test_reliability) ... ok",
+        "2026-12-29T11:03:16.0488833Z test_replay_and_deny (tests.test_agent_integration.AgentIntegration.test_replay_and_deny) ... ok",
+        "2026-12-29T11:03:16.0525326Z test_revoked_or_no_longer_eligible (tests.test_agent_integration.AgentIntegration.test_revoked_or_no_longer_eligible) ... ok",
+        "2026-12-29T11:03:16.0526292Z test_golden (tests.test_evaluation_security.EvaluationSecurity.test_golden) ... ok",
+        "2026-12-29T11:03:16.0526784Z test_scope (tests.test_evaluation_security.EvaluationSecurity.test_scope) ... ok",
+        "2026-12-29T11:03:16.0527330Z test_secure_generation (tests.test_evaluation_security.EvaluationSecurity.test_secure_generation) ... ok",
+        "2026-12-29T11:03:16.0544020Z test_tools (tests.test_evaluation_security.EvaluationSecurity.test_tools) ... ok",
+        "2026-12-29T11:03:16.0564838Z test_citations (tests.test_mock_solutions.MockSolutionTests.test_citations) ... ok",
+        "2026-12-29T11:03:16.0565411Z test_masked_invalid (tests.test_mock_solutions.MockSolutionTests.test_masked_invalid) ... ok",
+        "2026-12-29T11:03:16.0565966Z test_masked_softmax (tests.test_mock_solutions.MockSolutionTests.test_masked_softmax) ... ok",
+        "2026-12-29T11:03:16.0566492Z test_rolling_order (tests.test_mock_solutions.MockSolutionTests.test_rolling_order) ... ok",
+        "2026-12-29T11:03:16.0567037Z test_rolling_threshold (tests.test_mock_solutions.MockSolutionTests.test_rolling_threshold) ... ok",
+        "2026-12-29T11:03:16.0567634Z test_sql_scope_and_order (tests.test_mock_solutions.MockSolutionTests.test_sql_scope_and_order) ... ok",
+        "2026-12-29T11:03:16.0568192Z test_status_scope (tests.test_mock_solutions.MockSolutionTests.test_status_scope) ... ok",
+        "2026-12-29T11:03:16.0568656Z test_bounds (tests.test_rubric.TestRubric.test_bounds) ... ok",
+        "2026-12-29T11:03:16.0569034Z test_example (tests.test_rubric.TestRubric.test_example) ... ok",
+        "2026-12-29T11:03:16.0569404Z test_invalid (tests.test_rubric.TestRubric.test_invalid) ... ok",
+        "2026-12-29T11:03:16.0569831Z test_critical_gate (tests.test_readiness.ReadinessTests.test_critical_gate) ... ok",
+        "2026-12-29T11:03:16.0570322Z test_nonboolean_gate (tests.test_readiness.ReadinessTests.test_nonboolean_gate) ... ok",
+        "2026-12-29T11:03:16.0571089Z test_pass_gate (tests.test_readiness.ReadinessTests.test_pass_gate) ... ok",
+        "2026-12-29T11:03:16.0571503Z test_score (tests.test_readiness.ReadinessTests.test_score) ... ok",
+        "2026-12-29T11:03:16.0572232Z Ran 117 tests in 3.058s",
+        "2026-12-29T11:03:16.0572445Z OK"
+      ]
+    },
+    {
+      "id": 162441764057,
+      "name": "agent-provider",
+      "conclusion": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-graph.txt -r environment/requirements-providers.txt -r environment/requirements-test.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip check",
+          "success"
+        ],
+        [
+          "Run NO_PROXY=\"*\" no_proxy=\"*\" python -m unittest tests.test_resume tests.test_mcp tests.test_tools tests.test_providers -v",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "measured_json": [],
+      "selected_log_lines": [
+        "2026-12-29T11:03:24.5414417Z Successfully installed aiosqlite-0.22.1 annotated-doc-0.0.7 annotated-types-0.9.0 anthropic-2.25.0 anyio-4.16.0 attrs-26.1.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 cryptography-51.0.1 distro-1.9.0 docstring-parser-0.18.0 fastapi-0.141.1 griffelib-2.5.0 h11-0.16.0 httpcore-1.0.9 httpcore2-2.18.2 httpx-0.28.1 httpx2-2.18.2 idna-3.22 jiter-0.21.0 joblib-1.6.0 jsonpatch-1.49 jsonpointer-3.13 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 langchain-core-1.9.8 langchain-protocol-0.0.22 langgraph-1.3.0 langgraph-checkpoint-4.4.2 langgraph-checkpoint-postgres-3.3.0 langgraph-checkpoint-sqlite-3.2.0 langgraph-prebuilt-1.1.3 langgraph-sdk-0.4.17 langsmith-0.18.3 mcp-2.4.1 mcp-types-2.4.1 meteorjson-3.13.0 numpy-2.3.5 openai-3.76.1 openai-agents-0.30.0 opentelemetry-api-1.46.2 ormsgpack-1.13.1 packaging-26.4 pandas-2.2.3 psycopg-3.3.11 psycopg-binary-3.3.11 psycopg-pool-3.3.4 pycparser-3.12 pydantic-2.13.4 pydantic-core-2.46.4 pyjwt-2.15.1 python-dateutil-4.0.0 python-multipart-0.0.37 pytz-2026.6 pyyaml-6.0.5 referencing-0.37.0 requests-2.34.2 requests-toolbelt-1.0.0 rpds-py-2026.12.2 scikit-learn-1.8.0 scipy-1.17.0 sniffio-1.3.1 sqlite-vec-0.1.9 sse-starlette-5.0.0 starlette-1.11.2 tenacity-9.2.1 threadpoolctl-3.8.0 truststore-0.10.5 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.1 uuid-utils-1.3.0 uvicorn-0.58.0 websockets-17.4 xxhash-4.1.0 zstandard-0.26.0",
+        "2026-12-29T11:03:25.3011184Z No broken requirements found.",
+        "2026-12-29T11:03:30.0355756Z test_process_restart_and_revoked_approval (tests.test_resume.ResumeTests.test_process_restart_and_revoked_approval) ... ok",
+        "2026-12-29T11:03:30.0542389Z test_reopen (tests.test_resume.ResumeTests.test_reopen) ... ok",
+        "2026-12-29T11:03:30.0576653Z test_discovery_rejects_incompatible_output_schema (tests.test_mcp.MCPTests.test_discovery_rejects_incompatible_output_schema) ... ok",
+        "2026-12-29T11:03:32.7059417Z test_sdk_actual_mcp_bridge (tests.test_mcp.MCPTests.test_sdk_actual_mcp_bridge) ... ok",
+        "2026-12-29T11:03:33.6339505Z test_closed_ticket_denied (tests.test_tools.AgentTests.test_closed_ticket_denied) ... ok",
+        "2026-12-29T11:03:33.6617703Z test_cross_scope_and_extra_args_denied (tests.test_tools.AgentTests.test_cross_scope_and_extra_args_denied) ... ok",
+        "2026-12-29T11:03:33.6821991Z test_invalid_reason_preapproval_rejected (tests.test_tools.AgentTests.test_invalid_reason_preapproval_rejected) ... ok",
+        "2026-12-29T11:03:33.7074701Z test_max_turns (tests.test_tools.AgentTests.test_max_turns) ... ok",
+        "2026-12-29T11:03:33.7194096Z test_mismatched_approval (tests.test_tools.AgentTests.test_mismatched_approval) ... ok",
+        "2026-12-29T11:03:33.7631647Z test_pause_and_approve (tests.test_tools.AgentTests.test_pause_and_approve) ... ok",
+        "2026-12-29T11:03:33.7935262Z test_pause_and_reject (tests.test_tools.AgentTests.test_pause_and_reject) ... ok",
+        "2026-12-29T11:03:33.8156163Z test_read_success (tests.test_tools.AgentTests.test_read_success) ... ok",
+        "2026-12-29T11:03:33.8172210Z test_schema_excludes_trusted_context (tests.test_tools.AgentTests.test_schema_excludes_trusted_context) ... ok",
+        "2026-12-29T11:03:33.8398704Z test_timeout (tests.test_tools.AgentTests.test_timeout) ... ok",
+        "2026-12-29T11:03:33.8708967Z test_tool_budget (tests.test_tools.AgentTests.test_tool_budget) ... ok",
+        "2026-12-29T11:03:33.8729605Z test_trusted_scope_mismatch (tests.test_tools.AgentTests.test_trusted_scope_mismatch) ... ok",
+        "2026-12-29T11:03:33.8932970Z test_unauthorized_stage_rejected_before_approval (tests.test_tools.AgentTests.test_unauthorized_stage_rejected_before_approval) ... ok",
+        "2026-12-29T11:03:33.9143016Z test_unobserved_status_and_invented_proposal (tests.test_tools.AgentTests.test_unobserved_status_and_invented_proposal) ... ok",
+        "2026-12-29T11:03:33.9364858Z test_anthropic_sdk_generate_and_count (tests.test_providers.TestProviderSDKs.test_anthropic_sdk_generate_and_count) ... ok",
+        "2026-12-29T11:03:33.9647897Z test_anthropic_stream (tests.test_providers.TestProviderSDKs.test_anthropic_stream) ... ok",
+        "2026-12-29T11:03:34.0741318Z test_openai_sdk_generate_and_count (tests.test_providers.TestProviderSDKs.test_openai_sdk_generate_and_count) ... ok",
+        "2026-12-29T11:03:34.1628474Z test_openai_stream (tests.test_providers.TestProviderSDKs.test_openai_stream) ... ok",
+        "2026-12-29T11:03:34.1662243Z test_refusal_and_incomplete (tests.test_providers.TestProviderSDKs.test_refusal_and_incomplete) ... ok",
+        "2026-12-29T11:03:34.2062741Z test_transient_and_permanent_http_errors (tests.test_providers.TestProviderSDKs.test_transient_and_permanent_http_errors) ... ok",
+        "2026-12-29T11:03:34.2066604Z test_bounded_fallback_and_reservation (tests.test_providers.TestRouting.test_bounded_fallback_and_reservation) ... ok",
+        "2026-12-29T11:03:34.2068923Z test_context_cap (tests.test_providers.TestRouting.test_context_cap) ... ok",
+        "2026-12-29T11:03:34.2077588Z test_deadline_and_output_cap (tests.test_providers.TestRouting.test_deadline_and_output_cap) ... ok",
+        "2026-12-29T11:03:34.2080048Z test_nonretryable_and_refusal (tests.test_providers.TestRouting.test_nonretryable_and_refusal) ... ok",
+        "2026-12-29T11:03:34.2081771Z Ran 30 tests in 5.993s",
+        "2026-12-29T11:03:34.2082332Z OK"
+      ]
+    },
+    {
+      "id": 162441764127,
+      "name": "native-queue",
+      "conclusion": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-distributed.txt",
+          "success"
+        ],
+        [
+          "Run python scripts/create_local_env.py",
+          "success"
+        ],
+        [
+          "Run docker compose config --quiet",
+          "success"
+        ],
+        [
+          "Run docker compose up -d --build --wait",
+          "success"
+        ],
+        [
+          "Run docker image inspect --format '{{json .RepoDigests}}' postgres:17.12-trixie redis:8.4.10-trixie",
+          "success"
+        ],
+        [
+          "Run python -m scripts.native_queue_recovery",
+          "success"
+        ],
+        [
+          "Run EAEP_NATIVE_TEST=1 python -m scripts.native_queue_load --workers 1",
+          "success"
+        ],
+        [
+          "Run docker compose up -d --scale worker=2 --wait",
+          "success"
+        ],
+        [
+          "Run EAEP_NATIVE_TEST=1 python -m scripts.native_queue_load --workers 2",
+          "success"
+        ],
+        [
+          "Run docker compose ps -a",
+          "skipped"
+        ],
+        [
+          "Run docker compose down -v",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "measured_json": [
+        {
+          "redis_stopped_fallback": true,
+          "stopped_worker_pending_recovered": true,
+          "database_restart_preserved_result": true,
+          "database_outage_http_503_and_same_key_replay": true,
+          "new_work_after_database_restart": true,
+          "duplicate_admission_conflict_validated": true,
+          "scope_denied": true,
+          "production_approved": false
+        },
+        {
+          "scope": "native Docker HTTP, PostgreSQL queue, Redis cache",
+          "workers_configured": 1,
+          "clients": 8,
+          "submitted": 60,
+          "distinct_jobs": 60,
+          "completed": 60,
+          "errors": 0,
+          "idempotent_replays_and_prediction_equality": true,
+          "admission": {
+            "p50_ms": 48.294997000013495,
+            "p95_ms": 84.44624899999553
+          },
+          "completion": {
+            "p50_ms": 467.71895749999715,
+            "p95_ms": 607.7258230000098
+          },
+          "throughput_per_second": 15.61720896894256,
+          "production_approved": false
+        },
+        {
+          "scope": "native Docker HTTP, PostgreSQL queue, Redis cache",
+          "workers_configured": 2,
+          "clients": 8,
+          "submitted": 60,
+          "distinct_jobs": 60,
+          "completed": 60,
+          "errors": 0,
+          "idempotent_replays_and_prediction_equality": true,
+          "admission": {
+            "p50_ms": 81.8332525000045,
+            "p95_ms": 140.40398400001664
+          },
+          "completion": {
+            "p50_ms": 349.4549704999912,
+            "p95_ms": 485.93786000000705
+          },
+          "throughput_per_second": 19.411747359202387,
+          "production_approved": false
+        }
+      ],
+      "selected_log_lines": [
+        "2026-12-29T11:03:06.8300238Z Successfully installed annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 fastapi-0.141.1 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.22 joblib-1.5.3 numpy-2.3.5 pandas-2.2.3 psycopg-3.3.11 psycopg-binary-3.3.11 pydantic-2.13.4 pydantic-core-2.46.4 python-dateutil-4.0.0 pytz-2026.6 redis-8.2.1 scikit-learn-1.8.0 scipy-1.17.0 starlette-1.11.2 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.52.1",
+        "2026-12-29T11:03:39.8509318Z #10 15.67 Successfully installed annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 fastapi-0.141.1 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.22 joblib-1.5.3 numpy-2.3.5 pandas-2.2.3 psycopg-3.3.11 psycopg-binary-3.3.11 pydantic-2.13.4 pydantic-core-2.46.4 python-dateutil-4.0.0 pytz-2026.6 redis-8.2.1 scikit-learn-1.8.0 scipy-1.17.0 starlette-1.11.2 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.52.1"
+      ]
+    },
+    {
+      "id": 162441764188,
+      "name": "deep-ml",
+      "conclusion": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-ml.txt -r environment/requirements-test.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-dl.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip check",
+          "success"
+        ],
+        [
+          "Run python -m unittest tests.challenges.test_ml_modeling tests.challenges.test_attention tests.challenges.test_neural_basics tests.challenges.test_pretraining tests.test_deep_candidate tests.challenges.test_distillation -v",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "measured_json": [],
+      "selected_log_lines": [
+        "2026-12-29T11:03:14.0640827Z Successfully installed annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 certifi-2026.11.20 fastapi-0.141.1 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.22 joblib-1.5.3 numpy-2.3.5 nvidia-nccl-cu13-2.32.7 pandas-2.2.3 pydantic-2.13.4 pydantic-core-2.46.4 python-dateutil-4.0.0 pytz-2026.6 scikit-learn-1.8.0 scipy-1.17.0 starlette-1.11.2 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 xgboost-3.5.0",
+        "2026-12-29T11:03:42.0886757Z Successfully installed MarkupSafe-3.0.3 filelock-4.6.1 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.14.0 torch-2.16.0+cpu",
+        "2026-12-29T11:03:42.4391576Z No broken requirements found.",
+        "2026-12-29T11:03:45.7474810Z test_calibrated_oof (tests.challenges.test_ml_modeling.TestMLModeling.test_calibrated_oof) ... ok",
+        "2026-12-29T11:03:45.9797978Z test_classification (tests.challenges.test_ml_modeling.TestMLModeling.test_classification) ... ok",
+        "2026-12-29T11:03:46.0215008Z test_clustering (tests.challenges.test_ml_modeling.TestMLModeling.test_clustering) ... ok",
+        "2026-12-29T11:03:46.0284447Z test_error_slices (tests.challenges.test_ml_modeling.TestMLModeling.test_error_slices) ... ok",
+        "2026-12-29T11:03:46.0304318Z test_partition (tests.challenges.test_ml_modeling.TestMLModeling.test_partition) ... ok",
+        "2026-12-29T11:03:46.0314340Z test_regression (tests.challenges.test_ml_modeling.TestMLModeling.test_regression) ... ok",
+        "2026-12-29T11:03:46.4124081Z test_threshold (tests.challenges.test_ml_modeling.TestMLModeling.test_threshold) ... ok",
+        "2026-12-29T11:03:46.4158654Z test_causal_and_reference (tests.challenges.test_attention.TestAttention.test_causal_and_reference) ... ok",
+        "2026-12-29T11:03:46.4160248Z test_fixed_merges (tests.challenges.test_attention.TestAttention.test_fixed_merges) ... ok",
+        "2026-12-29T11:03:46.4163050Z test_padding_and_empty_row (tests.challenges.test_attention.TestAttention.test_padding_and_empty_row) ... ok",
+        "2026-12-29T11:03:46.4169880Z test_positions (tests.challenges.test_attention.TestAttention.test_positions) ... ok",
+        "2026-12-29T11:03:46.4171437Z test_worked_example (tests.challenges.test_attention.TestAttention.test_worked_example) ... ok",
+        "2026-12-29T11:03:46.4195405Z test_cnn_shape (tests.challenges.test_neural_basics.TestNeuralBasics.test_cnn_shape) ... ok",
+        "2026-12-29T11:03:46.4216341Z test_gradient (tests.challenges.test_neural_basics.TestNeuralBasics.test_gradient) ... ok",
+        "2026-12-29T11:03:47.7580470Z test_mlp (tests.challenges.test_neural_basics.TestNeuralBasics.test_mlp) ... ok",
+        "2026-12-29T11:03:47.7620698Z test_padding_invariance (tests.challenges.test_neural_basics.TestNeuralBasics.test_padding_invariance) ... ok",
+        "2026-12-29T11:03:47.7648338Z test_sequence (tests.challenges.test_neural_basics.TestNeuralBasics.test_sequence) ... ok",
+        "2026-12-29T11:03:47.7652291Z test_shifted_targets (tests.challenges.test_pretraining.TestPretraining.test_shifted_targets) ... ok",
+        "2026-12-29T11:03:49.5314266Z test_checksum_rejection (tests.test_deep_candidate.TestDeepCandidate.test_checksum_rejection) ... ok",
+        "2026-12-29T11:03:49.5327680Z test_nonfinite_guard (tests.test_deep_candidate.TestDeepCandidate.test_nonfinite_guard) ... ok",
+        "2026-12-29T11:03:49.5381535Z test_padding (tests.test_deep_candidate.TestDeepCandidate.test_padding) ... ok",
+        "2026-12-29T11:03:49.5450736Z test_report_and_reload (tests.test_deep_candidate.TestDeepCandidate.test_report_and_reload) ... ok",
+        "2026-12-29T11:03:49.5452643Z test_vocabulary (tests.test_deep_candidate.TestDeepCandidate.test_vocabulary) ... ok",
+        "2026-12-29T11:03:49.5460910Z test_hard_and_soft_endpoints (tests.challenges.test_distillation.Distillation.test_hard_and_soft_endpoints) ... ok",
+        "2026-12-29T11:03:49.5467772Z test_student_gradient_and_frozen_teacher (tests.challenges.test_distillation.Distillation.test_student_gradient_and_frozen_teacher) ... ok",
+        "2026-12-29T11:03:49.5470122Z Ran 25 tests in 4.095s",
+        "2026-12-29T11:03:49.5470817Z OK"
+      ]
+    },
+    {
+      "id": 162441764235,
+      "name": "local-judge",
+      "conclusion": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-optimization.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-dl.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip check",
+          "success"
+        ],
+        [
+          "Run python -m eaep.evaluation.local_judge --download --calibrate",
+          "success"
+        ],
+        [
+          "Confirm measured calibration and fail-closed policy",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "measured_json": [
+        {
+          "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+          "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+          "dataset_sha256": "91d9fa49d054f0d9372b7ca9b83db7b13bb926cd295dd93709fc5101ccd5b2f8",
+          "mode": "actual_local_CausalLM_continuation_scores",
+          "cases": {
+            "jc01": {
+              "reference": true,
+              "predicted": true
+            },
+            "jc02": {
+              "reference": false,
+              "predicted": true
+            },
+            "jc03": {
+              "reference": true,
+              "predicted": true
+            },
+            "jc04": {
+              "reference": false,
+              "predicted": true
+            },
+            "jc05": {
+              "reference": true,
+              "predicted": true
+            },
+            "jc06": {
+              "reference": false,
+              "predicted": true
+            },
+            "jc07": {
+              "reference": true,
+              "predicted": true
+            },
+            "jc08": {
+              "reference": false,
+              "predicted": true
+            },
+            "jc09": {
+              "reference": true,
+              "predicted": true
+            },
+            "jc10": {
+              "reference": false,
+              "predicted": true
+            },
+            "jc11": {
+              "reference": true,
+              "predicted": true
+            },
+            "jc12": {
+              "reference": false,
+              "predicted": true
+            }
+          },
+          "tp": 6,
+          "tn": 0,
+          "false_accept": 6,
+          "false_reject": 0,
+          "accuracy": 0.5,
+          "criteria": {
+            "accuracy_floor": 0.8,
+            "max_false_accept": 0
+          },
+          "qualified_for_lab": false,
+          "production_approved": false
+        }
+      ],
+      "selected_log_lines": [
+        "2026-12-29T11:05:07.5661460Z Successfully installed MarkupSafe-3.0.4 accelerate-1.16.0 annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 click-8.5.1 cloudpickle-3.1.3 cuda-bindings-13.5.1 cuda-pathfinder-1.10.2 cuda-toolkit-13.2.2 fastapi-0.141.1 filelock-4.7.0 fsspec-2026.9.0 h11-0.16.0 hf-xet-1.8.2 httpcore2-2.18.4 httpx2-2.18.4 huggingface-hub-2.8.0 idna-3.22 jinja2-3.1.6 joblib-1.6.0 kernels-0.19.3 markdown-it-py-4.4.0 mdurl-0.1.2 mpmath-1.3.0 networkx-3.7 numpy-2.3.5 nvidia-cublas-13.4.3.11 nvidia-cuda-cccl-13.3.5.0.6 nvidia-cuda-cupti-13.2.86 nvidia-cuda-nvrtc-13.2.86 nvidia-cuda-runtime-13.2.86 nvidia-cudnn-cu13-9.28.1.4 nvidia-cufft-12.2.0.57 nvidia-cufile-1.17.1.22 nvidia-cusolver-12.2.0.11 nvidia-cusparse-12.7.10.12 nvidia-cusparselt-cu13-0.8.1.post1 nvidia-nccl-cu13-2.32.3 nvidia-nvjitlink-13.5.79 nvidia-nvshmem-cu13-3.8.0 nvidia-nvtx-13.2.86 packaging-26.4 pandas-2.2.3 peft-0.22.0 psutil-7.2.2 pydantic-2.13.4 pydantic-core-2.46.4 pygments-2.21.1 python-dateutil-4.0.0 pytz-2026.6 pyyaml-6.0.5 regex-2026.12.31 rich-15.0.0 safetensors-0.8.0 scikit-learn-1.8.0 scipy-1.17.0 setuptools-84.2.1 shellingham-1.5.4 starlette-1.11.2 sympy-1.14.0 threadpoolctl-3.8.0 tokenizers-0.23.3 tomlkit-0.15.3 torch-2.16.0 tqdm-4.70.2 transformers-5.27.1 triton-3.9.0 truststore-0.10.5 typer-0.30.3 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6",
+        "2026-12-29T11:05:28.7304655Z Successfully installed torch-2.16.0+cpu",
+        "2026-12-29T11:05:29.2046647Z No broken requirements found."
+      ]
+    },
+    {
+      "id": 162441764276,
+      "name": "multimodal",
+      "conclusion": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-multimodal.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-dl.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip check",
+          "success"
+        ],
+        [
+          "Run python -m eaep.cases.multimodal --download",
+          "success"
+        ],
+        [
+          "Check actual scoped multimodal output",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "measured_json": [
+        {
+          "model": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+          "revision": "1a25a446712ba5ee05982a381eed697ef9b435cf",
+          "mode": "real_local_CLIP_synthetic_shapes",
+          "image_count": 12,
+          "queries": [
+            {
+              "query": "a red rectangle",
+              "target": "a1",
+              "ranked": [
+                "a1",
+                "a3",
+                "a5"
+              ],
+              "hit_at_3": true
+            },
+            {
+              "query": "a blue ellipse",
+              "target": "a2",
+              "ranked": [
+                "a2",
+                "a4",
+                "a6"
+              ],
+              "hit_at_3": true
+            },
+            {
+              "query": "a green rectangle",
+              "target": "a3",
+              "ranked": [
+                "a3",
+                "a1",
+                "a5"
+              ],
+              "hit_at_3": true
+            },
+            {
+              "query": "a yellow ellipse",
+              "target": "a4",
+              "ranked": [
+                "a4",
+                "a6",
+                "a2"
+              ],
+              "hit_at_3": true
+            },
+            {
+              "query": "a purple rectangle",
+              "target": "a5",
+              "ranked": [
+                "a5",
+                "a2",
+                "a3"
+              ],
+              "hit_at_3": true
+            },
+            {
+              "query": "a orange ellipse",
+              "target": "a6",
+              "ranked": [
+                "a6",
+                "a4",
+                "a2"
+              ],
+              "hit_at_3": true
+            }
+          ],
+          "recall_at_3": 1,
+          "criteria": {
+            "recall_at_3_min": 0.8
+          },
+          "qualified_for_lab": true,
+          "all_scope_and_self_retrieval_checks": true,
+          "production_approved": false
+        }
+      ],
+      "selected_log_lines": [
+        "2026-12-29T11:03:14.3230069Z Successfully installed Pillow-13.0.0 annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 click-8.5.1 cloudpickle-3.1.3 fastapi-0.141.1 filelock-4.7.0 fsspec-2026.9.0 h11-0.16.0 hf-xet-1.8.2 httpcore2-2.18.4 httpx2-2.18.4 huggingface-hub-2.8.0 idna-3.22 joblib-1.6.0 kernels-0.19.3 markdown-it-py-4.4.0 mdurl-0.1.2 numpy-2.3.5 packaging-26.4 pandas-2.2.3 pydantic-2.13.4 pydantic-core-2.46.4 pygments-2.21.1 python-dateutil-4.0.0 pytz-2026.6 pyyaml-6.0.5 regex-2026.12.31 rich-15.0.0 safetensors-0.8.0 scikit-learn-1.8.0 scipy-1.17.0 shellingham-1.5.4 starlette-1.11.2 threadpoolctl-3.8.0 tokenizers-0.23.3 tomlkit-0.15.3 tqdm-4.70.2 transformers-5.27.1 truststore-0.10.5 typer-0.30.3 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6",
+        "2026-12-29T11:03:35.2610277Z Successfully installed MarkupSafe-3.0.3 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.14.0 torch-2.16.0+cpu",
+        "2026-12-29T11:03:35.5876098Z No broken requirements found.",
+        "2026-12-29T11:03:49.7388645Z   \"recall_at_3\": 1.0,",
+        "2026-12-29T11:03:49.7389466Z     \"recall_at_3_min\": 0.8"
+      ]
+    },
+    {
+      "id": 162441764324,
+      "name": "pretrained-native",
+      "conclusion": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-dl.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-distributed.txt -r environment/requirements-graph.txt -r environment/requirements-embeddings.txt -r environment/requirements-retrieval.txt -r environment/requirements-providers.txt -r environment/requirements-ops.txt -r environment/requirements-test.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip check",
+          "success"
+        ],
+        [
+          "Run python -m eaep.retrieval.minilm --download",
+          "success"
+        ],
+        [
+          "Run EAEP_TEST_PRETRAINED=1 python -m unittest tests.test_pretrained_embeddings -v",
+          "success"
+        ],
+        [
+          "Run python -m eaep.retrieval.evaluate",
+          "success"
+        ],
+        [
+          "Run python -m eaep.rag.evaluate",
+          "success"
+        ],
+        [
+          "Resolve versioned pgvector image to immutable digest",
+          "success"
+        ],
+        [
+          "Run python scripts/create_local_env.py",
+          "success"
+        ],
+        [
+          "Run docker compose -f compose.yaml -f compose.enterprise.yaml config --quiet",
+          "success"
+        ],
+        [
+          "Run docker compose -f compose.yaml -f compose.enterprise.yaml up -d --build --wait",
+          "success"
+        ],
+        [
+          "Exercise native scoped retrieval and checkpoint/release workflow",
+          "success"
+        ],
+        [
+          "Run if [ -n \"${EAEP_PGVECTOR_IMAGE:-}\" ]; then",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "measured_json": [],
+      "selected_log_lines": [
+        "2026-12-29T11:03:18.3895248Z Successfully installed MarkupSafe-3.0.3 filelock-4.6.1 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.14.0 torch-2.16.0+cpu typing-extensions-4.16.0",
+        "2026-12-29T11:04:32.7892000Z Successfully installed Flask-3.1.3 Flask-CORS-6.1.0 Mako-1.4.3 aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 aiosqlite-0.22.1 alembic-1.20.1 annotated-doc-0.0.7 annotated-types-0.9.0 anthropic-2.25.0 anyio-4.16.0 attrs-26.1.0 blinker-1.9.0 cachetools-8.0.5 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 contourpy-1.4.0 cryptography-51.0.1 cycler-0.12.1 databricks-sdk-0.180.0 distro-1.9.0 docker-7.2.0 docstring-parser-0.18.0 faiss-cpu-1.16.1 fastapi-0.141.1 fonttools-4.69.1 frozenlist-1.8.0 gitdb-4.0.12 gitpython-3.2.1 google-auth-2.63.7 graphene-3.4.3 graphql-core-3.2.14 graphql-relay-3.2.0 griffelib-2.5.0 gunicorn-27.0.1 h11-0.16.0 hf-xet-1.8.2 httpcore-1.0.9 httpcore2-2.18.2 httpx-0.28.1 httpx2-2.18.2 huey-3.6.0 huggingface-hub-2.8.0 idna-3.22 itsdangerous-2.2.0 jiter-0.21.0 joblib-1.5.3 jsonpatch-1.49 jsonpointer-3.13 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 kernels-0.19.3 kiwisolver-1.5.1 langchain-core-1.9.8 langchain-protocol-0.0.22 langgraph-1.3.0 langgraph-checkpoint-4.4.2 langgraph-checkpoint-postgres-3.3.0 langgraph-checkpoint-sqlite-3.2.0 langgraph-prebuilt-1.1.3 langgraph-sdk-0.4.17 langsmith-0.18.3 markdown-it-py-4.4.0 matplotlib-3.11.2 mcp-2.4.1 mcp-types-2.4.1 mdurl-0.1.2 meteorjson-3.13.0 mlflow-3.19.0 mlflow-skinny-3.19.0 mlflow-tracing-3.19.0 multidict-7.3.0 numpy-2.3.5 openai-3.76.1 openai-agents-0.30.0 opentelemetry-api-1.46.2 opentelemetry-proto-1.46.2 opentelemetry-sdk-1.46.2 opentelemetry-semantic-conventions-0.67b2 ormsgpack-1.13.1 packaging-26.4 pandas-2.2.3 pillow-13.0.0 prettytable-3.19.0 prometheus-client-0.27.0 propcache-0.5.4 protobuf-7.37.1 psycopg-3.3.11 psycopg-binary-3.3.11 psycopg-pool-3.3.4 pyarrow-26.0.1 pyasn1-0.6.5 pyasn1-modules-0.4.2 pycparser-3.12 pydantic-2.13.4 pydantic-core-2.46.4 pygments-2.21.1 pyjwt-2.15.1 pyparsing-3.3.4 python-dateutil-2.9.0.post0 python-dotenv-1.2.5 python-multipart-0.0.37 pytz-2026.6 pyyaml-6.0.5 redis-8.2.1 referencing-0.37.0 regex-2026.12.31 requests-2.34.2 requests-toolbelt-1.0.0 rich-15.0.0 rpds-py-2026.12.2 safetensors-0.8.0 scikit-learn-1.8.0 scipy-1.17.0 shellingham-1.5.4 six-1.17.0 skops-0.16.0 smmap-5.0.3 sniffio-1.3.1 sqlalchemy-2.1.10 sqlite-vec-0.1.9 sqlparse-0.6.1 sse-starlette-5.0.0 starlette-1.11.2 tenacity-9.2.1 threadpoolctl-3.8.0 tokenizers-0.23.3 tomlkit-0.15.3 tqdm-4.70.2 transformers-5.27.1 truststore-0.10.5 typer-0.30.3 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.1 uuid-utils-1.3.0 uvicorn-0.52.1 wcwidth-0.9.6 websockets-17.4 werkzeug-3.1.9 xxhash-4.1.0 yarl-1.25.1 zstandard-0.26.0",
+        "2026-12-29T11:04:33.8571971Z No broken requirements found.",
+        "2026-12-29T11:04:48.4024946Z test_embeddings (tests.test_pretrained_embeddings.TestPretrainedEmbeddings.test_embeddings) ... ok",
+        "2026-12-29T11:04:48.4108841Z test_semantic_fixture_and_exact_reference (tests.test_pretrained_embeddings.TestPretrainedEmbeddings.test_semantic_fixture_and_exact_reference) ... ok",
+        "2026-12-29T11:04:48.4112141Z Ran 2 tests in 4.851s",
+        "2026-12-29T11:04:48.4112878Z OK",
+        "2026-12-29T11:05:01.9304692Z   \"recall_at_5\": 1.0,",
+        "2026-12-29T11:05:01.9308987Z       \"generation\": \"validated_draft\",",
+        "2026-12-29T11:05:02.8881694Z ##[group]Run image=pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061",
+        "2026-12-29T11:05:03.6159284Z docker.io/pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061: Pulling from pgvector/pgvector",
+        "2026-12-29T11:05:09.7370103Z Digest: sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061",
+        "2026-12-29T11:05:09.7371543Z Status: Downloaded newer image for pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061",
+        "2026-12-29T11:05:09.7410056Z docker.io/pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061",
+        "2026-12-29T11:05:09.7970594Z [\"pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061\"]",
+        "2026-12-29T11:05:09.7988573Z Resolved pgvector image: pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061",
+        "2026-12-29T11:05:09.8068100Z   EAEP_PGVECTOR_IMAGE: pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061",
+        "2026-12-29T11:05:09.8491163Z   EAEP_PGVECTOR_IMAGE: pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061",
+        "2026-12-29T11:05:10.0917484Z   EAEP_PGVECTOR_IMAGE: pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061",
+        "2026-12-29T11:05:41.3492522Z #10 18.38 Successfully installed annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 fastapi-0.141.1 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.22 joblib-1.5.3 numpy-2.3.5 pandas-2.2.3 psycopg-3.3.11 psycopg-binary-3.3.11 pydantic-2.13.4 pydantic-core-2.46.4 python-dateutil-4.0.0 pytz-2026.6 redis-8.2.1 scikit-learn-1.8.0 scipy-1.17.0 starlette-1.11.2 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.52.1",
+        "2026-12-29T11:06:31.2508743Z   EAEP_PGVECTOR_IMAGE: pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061",
+        "2026-12-29T11:06:37.6398926Z {\"hnsw_recall_at_3\": 1.0, \"index\": \"knowledge_vector_idx\", \"scope\": \"synthetic tenant t1\", \"forced_plan\": true, \"production_approved\": false}",
+        "2026-12-29T11:06:38.1112938Z test_service (tests.e2e.test_native.NativeTests.test_service) ... ok",
+        "2026-12-29T11:06:38.1116569Z Ran 3 tests in 6.052s",
+        "2026-12-29T11:06:38.1117948Z OK",
+        "2026-12-29T11:07:05.4044469Z   \"rag\": \"validated_draft\",",
+        "2026-12-29T11:07:05.4045264Z   \"tool_recovery\": \"staged_once\",",
+        "2026-12-29T11:07:07.5145671Z   EAEP_PGVECTOR_IMAGE: pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+# GitHub Actions run 52497261727 — selected observed test outputs
+Commit 820d23907d83f67b1b4d2c970eeeb89f30087b63; all four jobs successful. Full logs on private GitHub. Selected lines only; no additional test count.
+
+## CPU
+2026-12-29T10:05:41.1076984Z Successfully installed annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 faiss-cpu-1.16.1 fastapi-0.141.1 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.22 joblib-1.5.3 numpy-2.3.5 packaging-26.4 pandas-2.2.3 pydantic-2.13.4 pydantic-core-2.46.4 python-dateutil-4.0.0 pytz-2026.6 scikit-learn-1.8.0 scipy-1.17.0 starlette-1.11.2 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.52.1
+2026-12-29T10:05:42.8627485Z No broken requirements found.
+2026-12-29T10:05:42.9425670Z   "production_approved": false
+2026-12-29T10:05:44.3410683Z test_duplicate_key_even_with_updated_checksum (tests.test_generate_data.TestGenerateData.test_duplicate_key_even_with_updated_checksum) ... ok
+2026-12-29T10:05:44.3412042Z test_invalid_count (tests.test_generate_data.TestGenerateData.test_invalid_count) ... ok
+2026-12-29T10:05:44.3420950Z test_invalid_schema_even_with_updated_checksum (tests.test_generate_data.TestGenerateData.test_invalid_schema_even_with_updated_checksum) ... ok
+2026-12-29T10:05:44.3519628Z test_reproducibility_and_schema (tests.test_generate_data.TestGenerateData.test_reproducibility_and_schema) ... ok
+2026-12-29T10:05:44.3527280Z test_tampered_data (tests.test_generate_data.TestGenerateData.test_tampered_data) ... ok
+2026-12-29T10:05:44.3561280Z test_age_threshold (tests.test_ticket_api.TestTicketAPI.test_age_threshold) ... ok
+2026-12-29T10:05:44.3580370Z test_closed (tests.test_ticket_api.TestTicketAPI.test_closed) ... ok
+2026-12-29T10:05:44.3597030Z test_extra_field (tests.test_ticket_api.TestTicketAPI.test_extra_field) ... ok
+2026-12-29T10:05:44.3613101Z test_negative_retries (tests.test_ticket_api.TestTicketAPI.test_negative_retries) ... ok
+2026-12-29T10:05:44.3629088Z test_review_required (tests.test_ticket_api.TestTicketAPI.test_review_required) ... ok
+2026-12-29T10:05:44.3634272Z test_empty (tests.challenges.test_event_algorithms.TestDeduplicateEvents.test_empty) ... ok
+2026-12-29T10:05:44.3635578Z test_tenant_scoped_first_seen (tests.challenges.test_event_algorithms.TestDeduplicateEvents.test_tenant_scoped_first_seen) ... ok
+2026-12-29T10:05:44.3636672Z test_bounds (tests.challenges.test_event_algorithms.TestTopKCategories.test_bounds) ... ok
+2026-12-29T10:05:44.3637655Z test_counts_ties (tests.challenges.test_event_algorithms.TestTopKCategories.test_counts_ties) ... ok
+2026-12-29T10:05:44.3638797Z test_negative (tests.challenges.test_event_algorithms.TestTopKCategories.test_negative) ... ok
+2026-12-29T10:05:44.5338090Z test_counts_including_zero (tests.challenges.test_ticket_processing.TestActiveTicketSQL.test_counts_including_zero) ... ok
+2026-12-29T10:05:44.5339466Z test_empty (tests.challenges.test_ticket_processing.TestLatestTicketEvents.test_empty) ... ok
+2026-12-29T10:05:44.5340672Z test_out_of_order_and_tenants (tests.challenges.test_ticket_processing.TestLatestTicketEvents.test_out_of_order_and_tenants) ... ok
+2026-12-29T10:05:44.5342259Z test_descent (tests.challenges.test_ml_foundations.TestMLFoundations.test_descent) ... ok
+2026-12-29T10:05:44.5343235Z test_linear_scores (tests.challenges.test_ml_foundations.TestMLFoundations.test_linear_scores) ... ok
+2026-12-29T10:05:44.5344619Z test_prevalence_example (tests.challenges.test_ml_foundations.TestMLFoundations.test_prevalence_example) ... ok
+2026-12-29T10:05:44.5345773Z test_variance (tests.challenges.test_ml_foundations.TestMLFoundations.test_variance) ... ok
+2026-12-29T10:05:44.5418452Z test_partition (tests.challenges.test_ml_modeling.TestMLModeling.test_partition) ... ok
+2026-12-29T10:05:44.5445725Z test_regression (tests.challenges.test_ml_modeling.TestMLModeling.test_regression) ... ok
+2026-12-29T10:05:44.5755131Z test_clustering (tests.challenges.test_ml_modeling.TestMLModeling.test_clustering) ... ok
+2026-12-29T10:05:44.8615411Z test_calibrated_oof (tests.challenges.test_ml_modeling.TestMLModeling.test_calibrated_oof) ... ok
+2026-12-29T10:05:44.8654871Z test_error_slices (tests.challenges.test_ml_modeling.TestMLModeling.test_error_slices) ... ok
+2026-12-29T10:05:45.1061173Z test_threshold (tests.challenges.test_ml_modeling.TestMLModeling.test_threshold) ... ok
+2026-12-29T10:05:45.5115832Z test_closed_ticket (tests.test_ml_candidate.TestMLCandidate.test_closed_ticket) ... ok
+2026-12-29T10:05:45.5995332Z test_development_diagnostics (tests.test_ml_candidate.TestMLCandidate.test_development_diagnostics) ... ok
+2026-12-29T10:05:45.6014897Z test_frozen_report (tests.test_ml_candidate.TestMLCandidate.test_frozen_report) ... ok
+2026-12-29T10:05:45.6125038Z test_prediction_round_trip (tests.test_ml_candidate.TestMLCandidate.test_prediction_round_trip) ... ok
+2026-12-29T10:05:45.6134928Z test_target_not_accepted (tests.test_ml_candidate.TestMLCandidate.test_target_not_accepted) ... ok
+2026-12-29T10:05:45.6154913Z test_bad_json_and_extra_field (tests.test_generation.TestGeneration.test_bad_json_and_extra_field) ... ok
+2026-12-29T10:05:45.6175042Z test_context_budget_and_authorization (tests.test_generation.TestGeneration.test_context_budget_and_authorization) ... ok
+2026-12-29T10:05:45.6194908Z test_duplicate_evidence (tests.test_generation.TestGeneration.test_duplicate_evidence) ... ok
+2026-12-29T10:05:45.6196138Z test_invented_citation_and_missing_evidence (tests.test_generation.TestGeneration.test_invented_citation_and_missing_evidence) ... ok
+2026-12-29T10:05:45.6214991Z test_prompt_version_and_separation (tests.test_generation.TestGeneration.test_prompt_version_and_separation) ... ok
+2026-12-29T10:05:45.6235006Z test_refusal_incomplete_and_size (tests.test_generation.TestGeneration.test_refusal_incomplete_and_size) ... ok
+2026-12-29T10:05:45.6254878Z test_review_response (tests.test_generation.TestGeneration.test_review_response) ... ok
+2026-12-29T10:05:45.6255842Z test_valid_fixture (tests.test_generation.TestGeneration.test_valid_fixture) ... ok
+2026-12-29T10:05:45.6275009Z test_audit_and_review (tests.test_governed_generation.TestGovernedGeneration.test_audit_and_review) ... ok
+2026-12-29T10:05:45.6295127Z test_authorization_precedes_provider (tests.test_governed_generation.TestGovernedGeneration.test_authorization_precedes_provider) ... ok
+2026-12-29T10:05:45.6314965Z test_budget_and_missing_evidence (tests.test_governed_generation.TestGovernedGeneration.test_budget_and_missing_evidence) ... ok
+2026-12-29T10:05:45.6334670Z test_closed_ticket (tests.test_governed_generation.TestGovernedGeneration.test_closed_ticket) ... ok
+2026-12-29T10:05:45.6336050Z test_fallback_audit (tests.test_governed_generation.TestGovernedGeneration.test_fallback_audit) ... ok
+2026-12-29T10:05:45.6354794Z test_full_fixture_suite (tests.test_governed_generation.TestGovernedGeneration.test_full_fixture_suite) ... ok
+2026-12-29T10:05:45.6375087Z test_permanent_error_no_fallback (tests.test_governed_generation.TestGovernedGeneration.test_permanent_error_no_fallback) ... ok
+2026-12-29T10:05:45.6395408Z test_unsupported_claim_not_returned (tests.test_governed_generation.TestGovernedGeneration.test_unsupported_claim_not_returned) ... ok
+2026-12-29T10:05:45.6435016Z test_verifier_failure (tests.test_governed_generation.TestGovernedGeneration.test_verifier_failure) ... ok
+2026-12-29T10:05:45.6436130Z test_chunk_boundaries (tests.test_retrieval.TestDocumentEmbedding.test_chunk_boundaries) ... ok
+2026-12-29T10:05:45.6454868Z test_dataset (tests.test_retrieval.TestDocumentEmbedding.test_dataset) ... ok
+2026-12-29T10:05:45.6464873Z test_embedding_identity (tests.test_retrieval.TestDocumentEmbedding.test_embedding_identity) ... ok
+2026-12-29T10:05:45.6475233Z test_vector_normalization (tests.test_retrieval.TestDocumentEmbedding.test_vector_normalization) ... ok
+2026-12-29T10:05:45.6494843Z test_ann_reference (tests.test_retrieval.TestFaissRetrieval.test_ann_reference) ... ok
+2026-12-29T10:05:45.6514821Z test_exact_result (tests.test_retrieval.TestFaissRetrieval.test_exact_result) ... ok
+2026-12-29T10:05:45.6524802Z test_tenant_and_model_guards (tests.test_retrieval.TestFaissRetrieval.test_tenant_and_model_guards) ... ok
+2026-12-29T10:05:45.6534848Z test_empty_scope (tests.test_hybrid_retrieval.HybridTests.test_empty_scope) ... ok
+2026-12-29T10:05:45.6554820Z test_membership (tests.test_hybrid_retrieval.HybridTests.test_membership) ... ok
+2026-12-29T10:05:45.6574918Z test_metrics (tests.test_hybrid_retrieval.HybridTests.test_metrics) ... ok
+2026-12-29T10:05:45.6584749Z test_parameterization (tests.test_hybrid_retrieval.HybridTests.test_parameterization) ... ok
+2026-12-29T10:05:45.6594766Z test_rrf (tests.test_hybrid_retrieval.HybridTests.test_rrf) ... ok
+2026-12-29T10:05:45.6614627Z test_scope (tests.test_hybrid_retrieval.HybridTests.test_scope) ... ok
+2026-12-29T10:05:45.6634782Z test_vector_validation (tests.test_hybrid_retrieval.HybridTests.test_vector_validation) ... ok
+2026-12-29T10:05:45.6644590Z test_closed_ticket (tests.test_rag_pipeline.RagTests.test_closed_ticket) ... ok
+2026-12-29T10:05:45.6654662Z test_context_budget (tests.test_rag_pipeline.RagTests.test_context_budget) ... ok
+2026-12-29T10:05:45.6674966Z test_cross_tenant_or_unknown_citation (tests.test_rag_pipeline.RagTests.test_cross_tenant_or_unknown_citation) ... ok
+2026-12-29T10:05:45.6694747Z test_diagnostic (tests.test_rag_pipeline.RagTests.test_diagnostic) ... ok
+2026-12-29T10:05:45.6704749Z test_draft_and_provenance (tests.test_rag_pipeline.RagTests.test_draft_and_provenance) ... ok
+2026-12-29T10:05:45.6715017Z test_missing_active_revision (tests.test_rag_pipeline.RagTests.test_missing_active_revision) ... ok
+2026-12-29T10:05:45.6716077Z test_model_mismatch (tests.test_rag_pipeline.RagTests.test_model_mismatch) ... ok
+2026-12-29T10:05:45.6716952Z test_no_access (tests.test_rag_pipeline.RagTests.test_no_access) ... ok
+2026-12-29T10:05:45.6717951Z test_retrieval_exception (tests.test_rag_pipeline.RagTests.test_retrieval_exception) ... ok
+2026-12-29T10:05:45.6718933Z test_revision_release (tests.test_rag_pipeline.RagTests.test_revision_release) ... ok
+2026-12-29T10:05:45.6719844Z test_unsupported_with_valid_citation (tests.test_rag_pipeline.RagTests.test_unsupported_with_valid_citation) ... ok
+2026-12-29T10:05:45.6720822Z test_wrong_ticket_or_tenant (tests.test_rag_pipeline.RagTests.test_wrong_ticket_or_tenant) ... ok
+2026-12-29T10:05:45.6976135Z test_acceptance (tests.test_capstone.CapstoneTests.test_acceptance) ... ok
+2026-12-29T10:05:45.7187484Z test_forged_citation (tests.test_capstone.CapstoneTests.test_forged_citation) ... ok
+2026-12-29T10:05:45.7198146Z test_missing_token_fails_startup (tests.test_capstone.CapstoneTests.test_missing_token_fails_startup) ... ok
+2026-12-29T10:05:45.7340784Z test_unauthorized_and_other_ticket_never_invoke_provider (tests.test_capstone.CapstoneTests.test_unauthorized_and_other_ticket_never_invoke_provider) ... ok
+2026-12-29T10:05:45.7552274Z test_wrong_embedding_release_fails_closed (tests.test_capstone.CapstoneTests.test_wrong_embedding_release_fails_closed) ... ok
+2026-12-29T10:05:47.1881067Z test_http_capstone (tests.test_live_local.LiveCapstone.test_http_capstone) ... ok
+2026-12-29T10:05:47.6629936Z test_killed_claimant_and_replay (tests.test_reader_recovery.ReaderRecovery.test_killed_claimant_and_replay) ... ok
+2026-12-29T10:05:47.8095240Z test_admission_and_result_isolation (tests.test_restored_core.APITests.test_admission_and_result_isolation) ... ok
+2026-12-29T10:05:47.8321500Z test_queue (tests.test_restored_core.QueueTests.test_queue) ... ok
+2026-12-29T10:05:47.9231414Z test_recovery (tests.test_restored_core.QueueTests.test_recovery) ... ok
+2026-12-29T10:05:47.9242287Z test_capacity (tests.test_restored_core.Tests.test_capacity) ... ok
+2026-12-29T10:05:47.9243412Z test_drift (tests.test_restored_core.Tests.test_drift) ... ok
+2026-12-29T10:05:47.9247517Z test_mask (tests.test_restored_core.Tests.test_mask) ... ok
+2026-12-29T10:05:47.9249204Z test_multimodal (tests.test_restored_core.Tests.test_multimodal) ... ok
+2026-12-29T10:05:47.9289595Z test_pg_scope (tests.test_restored_core.Tests.test_pg_scope) ... ok
+2026-12-29T10:05:47.9477053Z test_ranking (tests.test_restored_core.Tests.test_ranking) ... ok
+2026-12-29T10:05:47.9477917Z test_release_pending (tests.test_restored_core.Tests.test_release_pending) ... ok
+2026-12-29T10:05:47.9478741Z test_reliability (tests.test_restored_core.Tests.test_reliability) ... ok
+2026-12-29T10:05:47.9513463Z test_replay_and_deny (tests.test_agent_integration.AgentIntegration.test_replay_and_deny) ... ok
+2026-12-29T10:05:47.9545178Z test_revoked_or_no_longer_eligible (tests.test_agent_integration.AgentIntegration.test_revoked_or_no_longer_eligible) ... ok
+2026-12-29T10:05:47.9546150Z test_golden (tests.test_evaluation_security.EvaluationSecurity.test_golden) ... ok
+2026-12-29T10:05:47.9546866Z test_scope (tests.test_evaluation_security.EvaluationSecurity.test_scope) ... ok
+2026-12-29T10:05:47.9547665Z test_secure_generation (tests.test_evaluation_security.EvaluationSecurity.test_secure_generation) ... ok
+2026-12-29T10:05:47.9565006Z test_tools (tests.test_evaluation_security.EvaluationSecurity.test_tools) ... ok
+2026-12-29T10:05:47.9565749Z test_citations (tests.test_mock_solutions.MockSolutionTests.test_citations) ... ok
+2026-12-29T10:05:47.9566506Z test_masked_invalid (tests.test_mock_solutions.MockSolutionTests.test_masked_invalid) ... ok
+2026-12-29T10:05:47.9567300Z test_masked_softmax (tests.test_mock_solutions.MockSolutionTests.test_masked_softmax) ... ok
+2026-12-29T10:05:47.9568057Z test_rolling_order (tests.test_mock_solutions.MockSolutionTests.test_rolling_order) ... ok
+2026-12-29T10:05:47.9568613Z test_rolling_threshold (tests.test_mock_solutions.MockSolutionTests.test_rolling_threshold) ... ok
+2026-12-29T10:05:47.9569155Z test_sql_scope_and_order (tests.test_mock_solutions.MockSolutionTests.test_sql_scope_and_order) ... ok
+2026-12-29T10:05:47.9569641Z test_status_scope (tests.test_mock_solutions.MockSolutionTests.test_status_scope) ... ok
+2026-12-29T10:05:47.9570032Z test_bounds (tests.test_rubric.TestRubric.test_bounds) ... ok
+2026-12-29T10:05:47.9570359Z test_example (tests.test_rubric.TestRubric.test_example) ... ok
+2026-12-29T10:05:47.9570761Z test_invalid (tests.test_rubric.TestRubric.test_invalid) ... ok
+2026-12-29T10:05:47.9571139Z test_critical_gate (tests.test_readiness.ReadinessTests.test_critical_gate) ... ok
+2026-12-29T10:05:47.9571575Z test_nonboolean_gate (tests.test_readiness.ReadinessTests.test_nonboolean_gate) ... ok
+2026-12-29T10:05:47.9572005Z test_pass_gate (tests.test_readiness.ReadinessTests.test_pass_gate) ... ok
+2026-12-29T10:05:47.9572385Z test_score (tests.test_readiness.ReadinessTests.test_score) ... ok
+2026-12-29T10:05:47.9594617Z Ran 114 tests in 3.617s
+2026-12-29T10:05:47.9617686Z OK
+
+## Agent provider
+2026-12-29T10:05:50.9130952Z Successfully installed aiosqlite-0.22.1 annotated-doc-0.0.7 annotated-types-0.9.0 anthropic-2.25.0 anyio-4.16.0 attrs-26.1.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 cryptography-51.0.1 distro-1.9.0 docstring-parser-0.18.0 fastapi-0.141.1 griffelib-2.5.0 h11-0.16.0 httpcore-1.0.9 httpcore2-2.18.2 httpx-0.28.1 httpx2-2.18.2 idna-3.22 jiter-0.21.0 joblib-1.6.0 jsonpatch-1.49 jsonpointer-3.13 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 langchain-core-1.9.8 langchain-protocol-0.0.22 langgraph-1.3.0 langgraph-checkpoint-4.4.2 langgraph-checkpoint-postgres-3.3.0 langgraph-checkpoint-sqlite-3.2.0 langgraph-prebuilt-1.1.3 langgraph-sdk-0.4.17 langsmith-0.18.3 mcp-2.4.1 mcp-types-2.4.1 meteorjson-3.13.0 numpy-2.3.5 openai-3.76.1 openai-agents-0.30.0 opentelemetry-api-1.46.2 ormsgpack-1.13.1 packaging-26.4 pandas-2.2.3 psycopg-3.3.11 psycopg-binary-3.3.11 psycopg-pool-3.3.4 pycparser-3.12 pydantic-2.13.4 pydantic-core-2.46.4 pyjwt-2.15.1 python-dateutil-4.0.0 python-multipart-0.0.37 pytz-2026.6 pyyaml-6.0.5 referencing-0.37.0 requests-2.34.2 requests-toolbelt-1.0.0 rpds-py-2026.12.2 scikit-learn-1.8.0 scipy-1.17.0 sniffio-1.3.1 sqlite-vec-0.1.9 sse-starlette-5.0.0 starlette-1.11.2 tenacity-9.2.1 threadpoolctl-3.8.0 truststore-0.10.5 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.1 uuid-utils-1.3.0 uvicorn-0.58.0 websockets-17.4 xxhash-4.1.0 zstandard-0.26.0
+2026-12-29T10:05:51.4930481Z No broken requirements found.
+2026-12-29T10:05:57.2571925Z test_process_restart_and_revoked_approval (tests.test_resume.ResumeTests.test_process_restart_and_revoked_approval) ... ok
+2026-12-29T10:05:57.2762663Z test_reopen (tests.test_resume.ResumeTests.test_reopen) ... ok
+2026-12-29T10:05:57.2802562Z test_discovery_rejects_incompatible_output_schema (tests.test_mcp.MCPTests.test_discovery_rejects_incompatible_output_schema) ... ok
+2026-12-29T10:06:00.2660353Z test_sdk_actual_mcp_bridge (tests.test_mcp.MCPTests.test_sdk_actual_mcp_bridge) ... ok
+2026-12-29T10:06:01.2607158Z test_closed_ticket_denied (tests.test_tools.AgentTests.test_closed_ticket_denied) ... ok
+2026-12-29T10:06:01.2958445Z test_cross_scope_and_extra_args_denied (tests.test_tools.AgentTests.test_cross_scope_and_extra_args_denied) ... ok
+2026-12-29T10:06:01.3206881Z test_invalid_reason_preapproval_rejected (tests.test_tools.AgentTests.test_invalid_reason_preapproval_rejected) ... ok
+2026-12-29T10:06:01.3512463Z test_max_turns (tests.test_tools.AgentTests.test_max_turns) ... ok
+2026-12-29T10:06:01.3664630Z test_mismatched_approval (tests.test_tools.AgentTests.test_mismatched_approval) ... ok
+2026-12-29T10:06:01.4200655Z test_pause_and_approve (tests.test_tools.AgentTests.test_pause_and_approve) ... ok
+2026-12-29T10:06:01.4580308Z test_pause_and_reject (tests.test_tools.AgentTests.test_pause_and_reject) ... ok
+2026-12-29T10:06:01.4847497Z test_read_success (tests.test_tools.AgentTests.test_read_success) ... ok
+2026-12-29T10:06:01.4867322Z test_schema_excludes_trusted_context (tests.test_tools.AgentTests.test_schema_excludes_trusted_context) ... ok
+2026-12-29T10:06:01.5106630Z test_timeout (tests.test_tools.AgentTests.test_timeout) ... ok
+2026-12-29T10:06:01.5479708Z test_tool_budget (tests.test_tools.AgentTests.test_tool_budget) ... ok
+2026-12-29T10:06:01.5504057Z test_trusted_scope_mismatch (tests.test_tools.AgentTests.test_trusted_scope_mismatch) ... ok
+2026-12-29T10:06:01.5749395Z test_unauthorized_stage_rejected_before_approval (tests.test_tools.AgentTests.test_unauthorized_stage_rejected_before_approval) ... ok
+2026-12-29T10:06:01.6003260Z test_unobserved_status_and_invented_proposal (tests.test_tools.AgentTests.test_unobserved_status_and_invented_proposal) ... ok
+2026-12-29T10:06:01.6448842Z test_anthropic_sdk_generate_and_count (tests.test_providers.TestProviderSDKs.test_anthropic_sdk_generate_and_count) ... ok
+2026-12-29T10:06:01.6791448Z test_anthropic_stream (tests.test_providers.TestProviderSDKs.test_anthropic_stream) ... ok
+2026-12-29T10:06:01.8126351Z test_openai_sdk_generate_and_count (tests.test_providers.TestProviderSDKs.test_openai_sdk_generate_and_count) ... ok
+2026-12-29T10:06:01.9214493Z test_openai_stream (tests.test_providers.TestProviderSDKs.test_openai_stream) ... ok
+2026-12-29T10:06:01.9258338Z test_refusal_and_incomplete (tests.test_providers.TestProviderSDKs.test_refusal_and_incomplete) ... ok
+2026-12-29T10:06:01.9744910Z test_transient_and_permanent_http_errors (tests.test_providers.TestProviderSDKs.test_transient_and_permanent_http_errors) ... ok
+2026-12-29T10:06:01.9749711Z test_bounded_fallback_and_reservation (tests.test_providers.TestRouting.test_bounded_fallback_and_reservation) ... ok
+2026-12-29T10:06:01.9752820Z test_context_cap (tests.test_providers.TestRouting.test_context_cap) ... ok
+2026-12-29T10:06:01.9763376Z test_deadline_and_output_cap (tests.test_providers.TestRouting.test_deadline_and_output_cap) ... ok
+2026-12-29T10:06:01.9766542Z test_nonretryable_and_refusal (tests.test_providers.TestRouting.test_nonretryable_and_refusal) ... ok
+2026-12-29T10:06:01.9768723Z Ran 30 tests in 6.796s
+2026-12-29T10:06:01.9769601Z OK
+
+## Operations
+2026-12-29T10:06:11.1665240Z Successfully installed Flask-3.1.3 Flask-CORS-6.1.0 Mako-1.4.3 aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 alembic-1.20.1 annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 attrs-26.1.0 blinker-1.9.0 cachetools-8.0.5 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 contourpy-1.4.0 cryptography-51.0.1 cycler-0.12.1 databricks-sdk-0.180.0 docker-7.2.0 faiss-cpu-1.16.1 fastapi-0.141.1 fonttools-4.69.1 frozenlist-1.8.0 gitdb-4.0.12 gitpython-3.2.1 google-auth-2.63.7 graphene-3.4.3 graphql-core-3.2.14 graphql-relay-3.2.0 gunicorn-27.0.1 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 huey-3.6.0 idna-3.22 itsdangerous-2.2.0 jinja2-3.1.6 joblib-1.5.3 kiwisolver-1.5.1 markupsafe-3.0.4 matplotlib-3.11.2 mlflow-3.19.0 mlflow-skinny-3.19.0 mlflow-tracing-3.19.0 multidict-7.3.0 numpy-2.3.5 opentelemetry-api-1.46.2 opentelemetry-proto-1.46.2 opentelemetry-sdk-1.46.2 opentelemetry-semantic-conventions-0.67b2 packaging-26.4 pandas-2.2.3 pillow-13.0.0 prettytable-3.19.0 prometheus-client-0.27.0 propcache-0.5.4 protobuf-7.37.1 pyarrow-26.0.1 pyasn1-0.6.5 pyasn1-modules-0.4.2 pycparser-3.12 pydantic-2.13.4 pydantic-core-2.46.4 pyparsing-3.3.4 python-dateutil-2.9.0.post0 python-dotenv-1.2.5 python-multipart-0.0.37 pytz-2026.6 pyyaml-6.0.5 requests-2.34.2 scikit-learn-1.8.0 scipy-1.17.0 six-1.17.0 skops-0.16.0 smmap-5.0.3 sqlalchemy-2.1.10 sqlparse-0.6.1 starlette-1.11.2 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.1 uvicorn-0.52.1 wcwidth-0.9.6 werkzeug-3.1.9 yarl-1.25.1
+2026-12-29T10:06:12.2532362Z No broken requirements found.
+2026-12-29T10:06:22.0879679Z test_real_loopback_scrape (tests.test_ops.OpsTests.test_real_loopback_scrape) ... ok
+2026-12-29T10:06:22.0897488Z test_telemetry (tests.test_ops.OpsTests.test_telemetry) ... ok
+2026-12-29T10:06:22.0909425Z Ran 3 tests in 9.670s
+2026-12-29T10:06:22.0910093Z OK
+
+## Native queue
+2026-12-29T10:05:35.0470328Z Successfully installed annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 fastapi-0.141.1 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.22 joblib-1.5.3 numpy-2.3.5 pandas-2.2.3 psycopg-3.3.11 psycopg-binary-3.3.11 pydantic-2.13.4 pydantic-core-2.46.4 python-dateutil-4.0.0 pytz-2026.6 redis-8.2.1 scikit-learn-1.8.0 scipy-1.17.0 starlette-1.11.2 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.52.1
+2026-12-29T10:06:04.5500661Z #10 17.38 Successfully installed annotated-doc-0.0.7 annotated-types-0.9.0 anyio-4.16.0 certifi-2026.11.20 click-8.5.1 fastapi-0.141.1 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 idna-3.22 joblib-1.5.3 numpy-2.3.5 pandas-2.2.3 psycopg-3.3.11 psycopg-binary-3.3.11 pydantic-2.13.4 pydantic-core-2.46.4 python-dateutil-4.0.0 pytz-2026.6 redis-8.2.1 scikit-learn-1.8.0 scipy-1.17.0 starlette-1.11.2 threadpoolctl-3.8.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.52.1
+2026-12-29T10:06:39.5811524Z ##[group]Run python -m scripts.native_queue_recovery
+2026-12-29T10:06:56.9938127Z   "redis_stopped_fallback": true,
+2026-12-29T10:06:56.9938856Z   "stopped_worker_pending_recovered": true,
+2026-12-29T10:06:56.9939688Z   "database_restart_preserved_result": true,
+2026-12-29T10:06:56.9940348Z   "duplicate_admission_conflict_validated": true,
+2026-12-29T10:06:56.9940924Z   "scope_denied": true,
+2026-12-29T10:06:56.9941415Z   "production_approved": false

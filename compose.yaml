@@ -1,0 +1,60 @@
+services:
+  postgres:
+    image: postgres:17.12-trixie
+    environment:
+      POSTGRES_USER: eaep_admin
+      POSTGRES_DB: eaep
+      POSTGRES_PASSWORD: ${EAEP_ADMIN_PASSWORD:?generate local env}
+    volumes:
+      - eaep_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U eaep_admin -d eaep"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  redis:
+    image: redis:8.4.10-trixie
+    healthcheck:
+      test: ["CMD","redis-cli","ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  migrate:
+    build: .
+    command: ["python","-m","eaep.distributed.migrate"]
+    environment:
+      EAEP_ADMIN_DATABASE_URL: postgresql://eaep_admin:${EAEP_ADMIN_PASSWORD}@postgres:5432/eaep
+      EAEP_RUNTIME_PASSWORD: ${EAEP_RUNTIME_PASSWORD}
+    depends_on:
+      postgres:
+        condition: service_healthy
+  api:
+    build: .
+    environment:
+      EAEP_DATABASE_URL: postgresql://eaep_runtime:${EAEP_RUNTIME_PASSWORD}@postgres:5432/eaep
+      EAEP_REDIS_URL: redis://redis:6379/0
+      EAEP_LAB_TOKEN: ${EAEP_LAB_TOKEN}
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/health/ready',timeout=2).close()"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  worker:
+    build: .
+    command: ["python","-m","eaep.distributed.worker"]
+    environment:
+      EAEP_DATABASE_URL: postgresql://eaep_runtime:${EAEP_RUNTIME_PASSWORD}@postgres:5432/eaep
+      EAEP_REDIS_URL: redis://redis:6379/0
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+volumes:
+  eaep_db:

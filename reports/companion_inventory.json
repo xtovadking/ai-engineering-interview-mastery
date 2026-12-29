@@ -1,0 +1,20 @@
+{
+  "integrity": "passed_for_checked_local_artifacts",
+  "available_unique_interview_questions": 260,
+  "local_question_difficulty": {
+    "F": 65,
+    "I": 117,
+    "A": 78
+  },
+  "available_unique_coding_challenges": 35,
+  "available_design_cases": 12,
+  "available_mock_interviews": 5,
+  "editorial_targets": {
+    "questions": 260,
+    "challenges": 35,
+    "designs": 12,
+    "mocks": 5
+  },
+  "inventory_reconciliation": "complete_if_counts_match; runtime gates are separate",
+  "production_approved": false
+}

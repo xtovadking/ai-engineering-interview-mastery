@@ -1,0 +1,671 @@
+{
+  "candidate": "0.2.3",
+  "tested_commit": "3fe7a6e7abe9065385c02f779790a6ddf2012bcb",
+  "git_tree": "1f6963648193e326efe2beab791e8220a87cc2fb",
+  "run_id": 52500837484,
+  "run_url": "https://github.com/xtovadking/ai-engineering-interview-mastery/actions/runs/52500837484",
+  "observed_jobs": [
+    {
+      "job_id": 162422048483,
+      "name": "operations",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-ops.txt -r environment/requirements-test.txt",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip check",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run NO_PROXY=\"*\" no_proxy=\"*\" EAEP_REGISTRY_TEST=1 python -m unittest tests.test_release tests.test_ops -v",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "job_id": 162422048787,
+      "name": "adaptation",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install -r environment/requirements-dl.txt",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-optimization.txt",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip check",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m eaep.optimization.lora --download",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m eaep.optimization.benchmark --variant fp32",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m eaep.optimization.benchmark --variant int8",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m eaep.optimization.release",
+          "conclusion": "success"
+        },
+        {
+          "name": "Check measured artifacts and policy outcomes",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "job_id": 162422048926,
+      "name": "pretrained-native",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install -r environment/requirements-dl.txt",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-distributed.txt -r environment/requirements-graph.txt -r environment/requirements-embeddings.txt -r environment/requirements-retrieval.txt -r environment/requirements-providers.txt -r environment/requirements-ops.txt -r environment/requirements-test.txt",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip check",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m eaep.retrieval.minilm --download",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run EAEP_TEST_PRETRAINED=1 python -m unittest tests.test_pretrained_embeddings -v",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m eaep.retrieval.evaluate",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m eaep.rag.evaluate",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python scripts/create_local_env.py",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run docker compose -f compose.yaml -f compose.enterprise.yaml config --quiet",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run docker compose -f compose.yaml -f compose.enterprise.yaml up -d --build --wait",
+          "conclusion": "success"
+        },
+        {
+          "name": "Exercise native scoped retrieval and checkpoint/release workflow",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run if [ -n \"${EAEP_PGVECTOR_IMAGE:-}\" ]; then",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "job_id": 162422048990,
+      "name": "cpu",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-test.txt",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python scripts/verify_environment.py",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip check",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python scripts/verify_companion.py",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python scripts/run_cpu_tests.py",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "job_id": 162422049209,
+      "name": "agent-provider",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-graph.txt -r environment/requirements-providers.txt -r environment/requirements-test.txt",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip check",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run NO_PROXY=\"*\" no_proxy=\"*\" python -m unittest tests.test_resume tests.test_mcp tests.test_tools tests.test_providers -v",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "job_id": 162422049225,
+      "name": "native-queue",
+      "status": "completed",
+      "conclusion": "success",
+      "steps": [
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m pip install -r environment/requirements-core.txt -r environment/requirements-distributed.txt",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python scripts/create_local_env.py",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run docker compose config --quiet",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run docker compose up -d --build --wait",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run docker image inspect --format '{{json .RepoDigests}}' postgres:17.12-trixie redis:8.4.10-trixie",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run python -m scripts.native_queue_recovery",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run EAEP_NATIVE_TEST=1 python -m scripts.native_queue_load --workers 1",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run docker compose up -d --scale worker=2 --wait",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run EAEP_NATIVE_TEST=1 python -m scripts.native_queue_load --workers 2",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run docker compose ps -a",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Run docker compose down -v",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "adaptation": [
+    {
+      "scope": "reconstructed_synthetic_fixture",
+      "model": "HuggingFaceTB/SmolLM2-135M",
+      "revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+      "seed": 17,
+      "updates": 12,
+      "trainable": 460800,
+      "total": 134975808,
+      "data_sha256": "ce3ef58dc0251187b670f777e5520fa3513083acb3a2b6d397bbbb36589c5e53",
+      "baseline": {
+        "validation": {
+          "accuracy": 0.375,
+          "review_recall": 0.75,
+          "rows": 8
+        },
+        "test": {
+          "accuracy": 0.375,
+          "review_recall": 0.75,
+          "rows": 8
+        }
+      },
+      "candidate": {
+        "validation": {
+          "accuracy": 0.625,
+          "review_recall": 0.25,
+          "rows": 8
+        },
+        "test": {
+          "accuracy": 0.5,
+          "review_recall": 0.5,
+          "rows": 8
+        }
+      },
+      "production_approved": false
+    },
+    {
+      "variant": "fp32",
+      "scope": "reconstructed_cpu_fixture",
+      "input_dtype": "float32",
+      "quantized_linear_layers": 0,
+      "heldout": {
+        "accuracy": 0.5,
+        "review_recall": 0.5,
+        "rows": 8
+      },
+      "validation": {
+        "accuracy": 0.625,
+        "review_recall": 0.25,
+        "rows": 8
+      },
+      "batch1_cached_p95_ms": 226.73600100000613,
+      "timings_ms": [
+        [
+          1,
+          223.50574999998685
+        ],
+        [
+          1,
+          224.32115300000532
+        ],
+        [
+          1,
+          226.73600100000613
+        ],
+        [
+          1,
+          225.22333799997796
+        ],
+        [
+          1,
+          221.63824800000498
+        ],
+        [
+          4,
+          429.68471399998975
+        ],
+        [
+          4,
+          429.5779039999843
+        ],
+        [
+          4,
+          428.4037379999859
+        ],
+        [
+          4,
+          428.4106270000052
+        ],
+        [
+          4,
+          428.163952999995
+        ]
+      ],
+      "generated_tokens": 100,
+      "throughput_tokens_per_second": 30.62163049644933,
+      "serialized_state_bytes": 538167007,
+      "cached_uncached_agree": true,
+      "production_approved": false
+    },
+    {
+      "variant": "int8",
+      "scope": "reconstructed_cpu_fixture",
+      "input_dtype": "float32",
+      "quantized_linear_layers": 210,
+      "heldout": {
+        "accuracy": 0.375,
+        "review_recall": 0.5,
+        "rows": 8
+      },
+      "validation": {
+        "accuracy": 0.125,
+        "review_recall": 0.25,
+        "rows": 8
+      },
+      "batch1_cached_p95_ms": 125.52834699999948,
+      "timings_ms": [
+        [
+          1,
+          119.81195399999933
+        ],
+        [
+          1,
+          118.76609800000892
+        ],
+        [
+          1,
+          125.52834699999948
+        ],
+        [
+          1,
+          120.43175699997732
+        ],
+        [
+          1,
+          121.1709479999854
+        ],
+        [
+          4,
+          214.09729199999106
+        ],
+        [
+          4,
+          324.5177750000039
+        ],
+        [
+          4,
+          210.88710600000127
+        ],
+        [
+          4,
+          209.4774100000052
+        ],
+        [
+          4,
+          199.9927180000043
+        ]
+      ],
+      "generated_tokens": 100,
+      "throughput_tokens_per_second": 56.66745267256972,
+      "serialized_state_bytes": 219825175,
+      "cached_uncached_agree": false,
+      "production_approved": false
+    },
+    {
+      "candidates": {
+        "fp32": {
+          "qualified": false,
+          "reasons": [
+            "heldout_accuracy_below_floor",
+            "heldout_review_recall_below_floor",
+            "heldout_review_recall_below_base",
+            "validation_below_floor"
+          ]
+        },
+        "int8": {
+          "qualified": false,
+          "reasons": [
+            "heldout_accuracy_below_floor",
+            "heldout_review_recall_below_floor",
+            "heldout_review_recall_below_base",
+            "validation_below_floor",
+            "cached_uncached_token_disagreement"
+          ]
+        }
+      },
+      "active": null,
+      "production_approved": false,
+      "scope": "local_lab_only"
+    }
+  ],
+  "native_queue": [
+    {
+      "redis_stopped_fallback": true,
+      "stopped_worker_pending_recovered": true,
+      "database_restart_preserved_result": true,
+      "new_work_after_database_restart": true,
+      "duplicate_admission_conflict_validated": true,
+      "scope_denied": true,
+      "production_approved": false
+    },
+    {
+      "scope": "native Docker HTTP, PostgreSQL queue, Redis cache",
+      "workers_configured": 1,
+      "clients": 8,
+      "submitted": 60,
+      "distinct_jobs": 60,
+      "completed": 60,
+      "errors": 0,
+      "idempotent_replays_and_prediction_equality": true,
+      "admission": {
+        "p50_ms": 52.265926000004015,
+        "p95_ms": 92.74500800000851
+      },
+      "completion": {
+        "p50_ms": 610.9839319999963,
+        "p95_ms": 737.8434960000106
+      },
+      "throughput_per_second": 12.587456087196166,
+      "production_approved": false
+    },
+    {
+      "scope": "native Docker HTTP, PostgreSQL queue, Redis cache",
+      "workers_configured": 2,
+      "clients": 8,
+      "submitted": 60,
+      "distinct_jobs": 60,
+      "completed": 60,
+      "errors": 0,
+      "idempotent_replays_and_prediction_equality": true,
+      "admission": {
+        "p50_ms": 119.0812930000078,
+        "p95_ms": 199.68391500000848
+      },
+      "completion": {
+        "p50_ms": 457.5784050000067,
+        "p95_ms": 709.9790110000015
+      },
+      "throughput_per_second": 14.691005614128137,
+      "production_approved": false
+    }
+  ],
+  "native_images": {
+    "postgres": "postgres@sha256:00bac32e99d4924150fa2a55aa5ae7ef0cea493b04f9484af55219ca20152a57",
+    "redis": "redis@sha256:fdc8bf9f4cee312e8ecf1a4b16f1d7b1880039927a01cf7850c35ed0b0edcea7",
+    "pgvector": "pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061"
+  },
+  "cpu_test_results": {
+    "cpu": 116,
+    "agent_provider": 30,
+    "operations": 3
+  },
+  "archive": {
+    "filename": "AI Engineering Interview Mastery - EAEP Verification Candidate 0.2.3.zip",
+    "sha256": "3ef5744ab23559efd99903e78e5b0cf96288a99644c36551e9e9c758e599b954",
+    "files": 342,
+    "payload_hashes_verified": 341,
+    "local_fresh_cpu_tests": 116
+  },
+  "production_approved": false,
+  "workflow_status": "completed",
+  "workflow_conclusion": "success",
+  "pretrained_native": [
+    {
+      "profile": "cached_minilm_and_fixture_provider",
+      "release_id": "aec22b64b8c664479cc6a8da1ad9e309de806b6276fff15a5662107f52918063",
+      "recall_at_5": 1,
+      "answerable_queries": 7,
+      "cases": [
+        {
+          "case": "valid",
+          "retrieval": "retrieved",
+          "generation": "validated_draft",
+          "provider_calls": 1,
+          "context_ids": [
+            "t1/policy-01/r1/0-20",
+            "t1/policy-06/r1/0-21",
+            "t1/policy-04/r1/0-18"
+          ],
+          "passed": true
+        },
+        {
+          "case": "no_access",
+          "retrieval": "no_evidence",
+          "generation": "no_authorized_evidence",
+          "provider_calls": 0,
+          "context_ids": [],
+          "passed": true
+        },
+        {
+          "case": "unanswerable",
+          "retrieval": "no_evidence",
+          "generation": "no_authorized_evidence",
+          "provider_calls": 0,
+          "context_ids": [],
+          "passed": true
+        },
+        {
+          "case": "invented_citation",
+          "retrieval": "retrieved",
+          "generation": "invalid_output",
+          "provider_calls": 1,
+          "context_ids": [
+            "t1/policy-01/r1/0-20",
+            "t1/policy-06/r1/0-21",
+            "t1/policy-04/r1/0-18"
+          ],
+          "passed": true
+        },
+        {
+          "case": "cross_tenant_citation",
+          "retrieval": "retrieved",
+          "generation": "invalid_output",
+          "provider_calls": 1,
+          "context_ids": [
+            "t1/policy-01/r1/0-20",
+            "t1/policy-06/r1/0-21",
+            "t1/policy-04/r1/0-18"
+          ],
+          "passed": true
+        },
+        {
+          "case": "unsupported",
+          "retrieval": "retrieved",
+          "generation": "unsupported_draft",
+          "provider_calls": 1,
+          "context_ids": [
+            "t1/policy-01/r1/0-20",
+            "t1/policy-06/r1/0-21",
+            "t1/policy-04/r1/0-18"
+          ],
+          "passed": true
+        },
+        {
+          "case": "refusal",
+          "retrieval": "retrieved",
+          "generation": "refused",
+          "provider_calls": 1,
+          "context_ids": [
+            "t1/policy-01/r1/0-20",
+            "t1/policy-06/r1/0-21",
+            "t1/policy-04/r1/0-18"
+          ],
+          "passed": true
+        },
+        {
+          "case": "closed",
+          "retrieval": "closed_ticket",
+          "generation": "closed_ticket",
+          "provider_calls": 0,
+          "context_ids": [],
+          "passed": true
+        },
+        {
+          "case": "model_mismatch",
+          "retrieval": "unavailable",
+          "generation": "no_authorized_evidence",
+          "provider_calls": 0,
+          "context_ids": [],
+          "passed": true
+        },
+        {
+          "case": "stale_citation",
+          "retrieval": "retrieved",
+          "generation": "invalid_output",
+          "provider_calls": 1,
+          "context_ids": [
+            "t1/policy-01/r2/0-9"
+          ],
+          "passed": true
+        }
+      ],
+      "passed": 10,
+      "total": 10,
+      "live_generation_executed": false,
+      "production_approved": false
+    },
+    {
+      "hnsw_recall_at_3": 1,
+      "index": "knowledge_vector_idx",
+      "scope": "synthetic tenant t1",
+      "forced_plan": true,
+      "production_approved": false
+    },
+    {
+      "production_approved": false,
+      "prediction": "complete",
+      "rag": "validated_draft",
+      "tool_recovery": "staged_once",
+      "ops": "fixture_release_and_rollback",
+      "spans": 5
+    }
+  ],
+  "pretrained_native_tests": {
+    "pretrained": 2,
+    "native": 3
+  },
+  "notes": "Actual disposable GH runner and local synthetic evidence; not production acceptance; no live commercial provider or independent semantic judge. Exact preserved candidate; final report supersedes its historical checkpoint."
+}

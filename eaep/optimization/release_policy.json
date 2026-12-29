@@ -1,0 +1,11 @@
+{
+  "policy_version": "eaep-routing-fixture-v1",
+  "validation_accuracy_floor": 0.75,
+  "heldout_accuracy_floor": 0.75,
+  "heldout_review_recall_floor": 0.75,
+  "batch1_cached_p95_ms_ceiling": 1250,
+  "max_input_chars": 1000,
+  "max_concurrent": 1,
+  "soft_deadline_ms": 1500,
+  "production_approved": false
+}

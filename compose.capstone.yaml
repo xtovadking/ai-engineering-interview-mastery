@@ -1,0 +1,24 @@
+services:
+  capstone:
+    image: eaep-capstone:local
+    build:
+      context: .
+      dockerfile: deployment/capstone.Dockerfile
+    environment:
+      EAEP_LAB_TOKEN: "${EAEP_LAB_TOKEN:?Set a lab token first}"
+    ports:
+      - "127.0.0.1:8000:8000"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - "no-new-privileges:true"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/ready', timeout=2).close()"
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 30s

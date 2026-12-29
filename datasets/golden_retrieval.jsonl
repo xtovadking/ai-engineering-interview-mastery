@@ -1,0 +1,9 @@
+{"case_id":"access","tenant_id":"t1","query":"account access password reset","allowed_ids":["policy-01","policy-02","policy-03","policy-04","policy-05","policy-06"],"relevant_ids":["t1/policy-01/r1/0-20"]}
+{"case_id":"billing","tenant_id":"t1","query":"disputed invoice charges","allowed_ids":["policy-01","policy-02","policy-03","policy-04","policy-05","policy-06"],"relevant_ids":["t1/policy-02/r1/0-19"]}
+{"case_id":"outage","tenant_id":"t1","query":"widespread service outage dashboard","allowed_ids":["policy-01","policy-02","policy-03","policy-04","policy-05","policy-06"],"relevant_ids":["t1/policy-03/r1/0-19"]}
+{"case_id":"refund","tenant_id":"t1","query":"who can approve a refund","allowed_ids":["policy-01","policy-02","policy-03","policy-04","policy-05","policy-06"],"relevant_ids":["t1/policy-04/r1/0-18"]}
+{"case_id":"incident","tenant_id":"t1","query":"how to escalate and close an unresolved urgent incident","allowed_ids":["policy-01","policy-02","policy-03","policy-04","policy-05","policy-06"],"relevant_ids":["t1/policy-05/r1/0-30","t1/policy-05/r1/25-34"]}
+{"case_id":"security","tenant_id":"t1","query":"what to do when credentials may have been stolen","allowed_ids":["policy-01","policy-02","policy-03","policy-04","policy-05","policy-06"],"relevant_ids":["t1/policy-06/r1/0-21"]}
+{"case_id":"tenant-two","tenant_id":"t2","query":"account access password reset","allowed_ids":["policy-01","policy-02"],"relevant_ids":["t2/policy-01/r1/0-19"]}
+{"case_id":"unanswerable","tenant_id":"t1","query":"tomorrow's weather forecast in Tokyo","allowed_ids":["policy-01","policy-02","policy-03","policy-04","policy-05","policy-06"],"relevant_ids":[]}
+{"case_id":"no-access","tenant_id":"t1","query":"account access password reset","allowed_ids":[],"relevant_ids":[]}

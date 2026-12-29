@@ -1,0 +1,6 @@
+{
+  "old_lease_rejected": true,
+  "new_lease_accepted": true,
+  "attempts": 2,
+  "scope": "local SQLite fixture"
+}

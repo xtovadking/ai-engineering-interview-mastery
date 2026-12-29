@@ -1,0 +1,39 @@
+# First Edition verification candidate 0.2.5
+Author: Xto Vadking. Private, unpublished.
+- Seven scenario-specific design-case worked follow-ups and rubrics; capacity assumptions aligned with manuscript.
+- 0.2.4 run 52506635629 passed all nine workflow jobs and confirmed fail-closed model/judge policies; evidence preserved. 0.2.5 hosted verification pending at packaging.
+- No stable tag, public asset, production approval or hosted API credentials.
+
+# First Edition verification candidate 0.2.4
+Private staging only.
+- All 78 advanced questions include explicit follow-up questions with worked answers; locked 260 original questions unchanged.
+- Updated manuscript benchmarks from successful exact 0.2.3 run; both optimization candidates rejected, and native queue verification passed.
+- HTTP 503 for native connection failure, same-key retry after database recovery, distillation tests, actual local judge calibration and scoped CLIP evaluation added. Runtime checks pending until the new revision completes.
+- No public stability or production claim.
+
+# First Edition verification candidate 0.2.3
+Author: Xto Vadking. Private staging only.
+- Actual HNSW index test passed in run 52499511416. The native load test timed out after DB restart. Added bounded transient database retry, connection timeout, a post-outage new-work assertion and two regression tests.
+- Retain the earlier failed run. Pending final hosted verification.
+
+# First Edition verification candidate 0.2.2
+Author: Xto Vadking. Private staging only.
+- Run 52499511416 completed real LoRA training but INT8 inference failed on BF16 input. Explicit FP32 normalization before training/merge and dynamic quantization, plus positive quantized-layer and state-size assertions, now require a fresh rerun.
+- Preserve the earlier failed result; do not lower the model quality gate.
+
+# First Edition verification candidate 0.2.1
+Author: Xto Vadking. Private staging only; no stable or public release.
+- Fixed GitHub workflow validation and obtained successful run 52497261727 (four jobs).
+- Actual MiniLM, retrieval, RAG and joined native integration completed in run 52497953012; adapter training was still running at this checkpoint. See VERIFICATION.md and selected logs.
+- Added native HTTP load and ANN query-plan comparison checks; pending runner evidence.
+- The previous local candidate record follows for historical comparison.
+
+# First Edition verification candidate 0.2.0
+Author: Xto Vadking. Proposed prerelease tag: v0.2.0-rc.1 (not created or publicly released).
+- Reproduced fresh local CPU installation and the principal local walkthrough. Reconciled actual dependencies in the observed CPU closure.
+- Tested real local MCP 2.4.1 stdio and loopback HTTP; LangGraph checkpoint reopening and real process restart; scope-denial, revoked approval and SDK tool exercises.
+- Corrected bearer-token rejection and revalidated review eligibility at effect time. Added disposable process-kill/recovery, HTTP capstone and metrics tests.
+- Explicit deterministic lab trace sampler; actual local MLflow registry reload, governance fixture and rollback.
+- Model download blocked in clean environment; do not infer pretrained/LoRA or optional GPU success. Native Docker/pgvector/Redis, CI runs and public download not verified. See VERIFICATION.md.
+- Usage terms approved for individual educational study; no general open-source distribution grant. Independent third-party license review remains pending.
+- The final edition-specific ZIP, checksum and public tag will be recorded only after technical and public resource approval. Issue reporting: use the repository's Issues after public availability, with redacted reproducible details.

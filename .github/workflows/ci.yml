@@ -1,0 +1,233 @@
+name: EAEP Release Verification
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-test.txt
+      - run: python scripts/verify_environment.py
+      - run: python -m pip check
+      - run: python scripts/verify_companion.py
+      - run: python scripts/run_cpu_tests.py
+  agent-provider:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r environment/requirements-core.txt -r environment/requirements-graph.txt -r environment/requirements-providers.txt -r environment/requirements-test.txt
+      - run: python -m pip check
+      - run: NO_PROXY="*" no_proxy="*" python -m unittest tests.test_resume tests.test_mcp tests.test_tools tests.test_providers -v
+  operations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-ops.txt -r environment/requirements-test.txt
+      - run: python -m pip check
+      - run: NO_PROXY="*" no_proxy="*" EAEP_REGISTRY_TEST=1 python -m unittest tests.test_release tests.test_ops -v
+  native-queue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r environment/requirements-core.txt -r environment/requirements-distributed.txt
+      - run: python scripts/create_local_env.py
+      # Quiet config validation avoids printing lab credentials.
+      - run: docker compose config --quiet
+      - run: docker compose up -d --build --wait
+      - run: docker image inspect --format '{{json .RepoDigests}}' postgres:17.12-trixie redis:8.4.10-trixie
+      - run: python -m scripts.native_queue_recovery
+        env:
+          EAEP_NATIVE_TEST: "1"
+      - run: EAEP_NATIVE_TEST=1 python -m scripts.native_queue_load --workers 1
+      - run: docker compose up -d --scale worker=2 --wait
+      - run: EAEP_NATIVE_TEST=1 python -m scripts.native_queue_load --workers 2
+      - if: failure()
+        run: docker compose ps -a
+      - if: always()
+        run: docker compose down -v
+  pretrained-native:
+    timeout-minutes: 25
+    runs-on: ubuntu-latest
+    env:
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_DISABLE_IMPLICIT_TOKEN: "1"
+      EAEP_NATIVE_TEST: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r environment/requirements-dl.txt
+      - run: python -m pip install -r environment/requirements-capstone.txt -r environment/requirements-distributed.txt -r environment/requirements-graph.txt -r environment/requirements-embeddings.txt -r environment/requirements-retrieval.txt -r environment/requirements-providers.txt -r environment/requirements-ops.txt -r environment/requirements-test.txt
+      - run: python -m pip check
+      - run: python -m eaep.retrieval.minilm --download
+      - run: EAEP_TEST_PRETRAINED=1 python -m unittest tests.test_pretrained_embeddings -v
+      - run: python -m eaep.retrieval.evaluate
+      - run: python -m eaep.rag.evaluate
+      - name: Resolve versioned pgvector image to immutable digest
+        run: |
+          image=pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061
+          docker pull "$image"
+          docker image inspect --format '{{json .RepoDigests}}' "$image"
+          echo "EAEP_PGVECTOR_IMAGE=$image" >> "$GITHUB_ENV"
+          echo "Resolved pgvector image: $image"
+      - run: python scripts/create_local_env.py
+      - run: docker compose -f compose.yaml -f compose.enterprise.yaml config --quiet
+      - run: docker compose -f compose.yaml -f compose.enterprise.yaml up -d --build --wait
+      - name: Exercise native scoped retrieval and checkpoint/release workflow
+        run: |
+          set -a
+          source .env
+          set +a
+          echo "::add-mask::$EAEP_ADMIN_PASSWORD"
+          echo "::add-mask::$EAEP_RUNTIME_PASSWORD"
+          echo "::add-mask::$EAEP_LAB_TOKEN"
+          export EAEP_DATABASE_URL="postgresql://eaep_runtime:$EAEP_RUNTIME_PASSWORD@127.0.0.1:5432/eaep"
+          export EAEP_REDIS_URL="redis://127.0.0.1:6379/0"
+          checkpoint_pwd=$(python -c 'import secrets; print(secrets.token_hex(32))')
+          echo "::add-mask::$checkpoint_pwd"
+          docker compose -f compose.yaml -f compose.enterprise.yaml exec -T postgres psql -X -v ON_ERROR_STOP=1 -U eaep_admin -d postgres -v checkpoint_pwd="$checkpoint_pwd" <<'SQL'
+          CREATE ROLE eaep_checkpoint LOGIN PASSWORD :'checkpoint_pwd';
+          CREATE DATABASE eaep_checkpoint OWNER eaep_checkpoint;
+          SQL
+          export EAEP_CHECKPOINT_DSN="postgresql://eaep_checkpoint:$checkpoint_pwd@127.0.0.1:5432/eaep_checkpoint"
+          export NO_PROXY="*" no_proxy="*"
+          python -c 'import os; from eaep.agents.postgres_graph import setup; setup(os.environ["EAEP_CHECKPOINT_DSN"])'
+          python -m unittest tests.e2e.test_native -v
+          python -m eaep.ops.mlflow_train artifacts/mlflow
+          python -m eaep.enterprise "sqlite:///$(pwd)/artifacts/mlflow/tracking.db"
+      - if: always()
+        run: |
+          if [ -n "${EAEP_PGVECTOR_IMAGE:-}" ]; then
+            docker compose -f compose.yaml -f compose.enterprise.yaml down -v
+          fi
+  adaptation:
+    timeout-minutes: 25
+    runs-on: ubuntu-latest
+    env:
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_DISABLE_IMPLICIT_TOKEN: "1"
+      OMP_NUM_THREADS: "4"
+      MKL_NUM_THREADS: "4"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r environment/requirements-dl.txt
+      - run: python -m pip install -r environment/requirements-core.txt -r environment/requirements-optimization.txt
+      - run: python -m pip check
+      - run: python -m eaep.optimization.lora --download
+      - run: python -m eaep.optimization.benchmark --variant fp32
+      - run: python -m eaep.optimization.benchmark --variant int8
+      - run: python -m eaep.optimization.release
+      - name: Check measured artifacts and policy outcomes
+        run: |
+          python - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          r = json.loads(Path("reports/adaptation.json").read_text())
+          assert r["updates"] > 0 and 0 < r["trainable"] < r["total"]
+          m = json.loads(Path("reports/benchmark_manifest.json").read_text())
+          for p, digest in m["files"].items():
+              assert hashlib.sha256(Path(p).read_bytes()).hexdigest() == digest
+          fp32 = json.loads(Path("reports/benchmark_fp32.json").read_text())
+          int8 = json.loads(Path("reports/benchmark_int8.json").read_text())
+          assert fp32["input_dtype"] == int8["input_dtype"] == "float32"
+          assert fp32["quantized_linear_layers"] == 0 < int8["quantized_linear_layers"]
+          assert int8["serialized_state_bytes"] < fp32["serialized_state_bytes"]
+          assert all(r["peak_process_rss_bytes"]>0 and r["batch1_cached_p50_ms"]>0 for r in (fp32,int8))
+          result = json.loads(Path("reports/model_release.json").read_text())
+          assert result["production_approved"] is False
+          assert set(result["candidates"]) == {"fp32", "int8"}
+          assert all(v["qualified"] or v["reasons"] for v in result["candidates"].values())
+          print(json.dumps(result, indent=2))
+          PY
+  deep-ml:
+    timeout-minutes: 20
+    runs-on: ubuntu-latest
+    env:
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r environment/requirements-ml.txt -r environment/requirements-test.txt
+      - run: python -m pip install -r environment/requirements-dl.txt
+      - run: python -m pip check
+      - run: python -m unittest tests.challenges.test_ml_modeling tests.challenges.test_attention tests.challenges.test_neural_basics tests.challenges.test_pretraining tests.test_deep_candidate tests.challenges.test_distillation -v
+  local-judge:
+    timeout-minutes: 20
+    runs-on: ubuntu-latest
+    env:
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_DISABLE_IMPLICIT_TOKEN: "1"
+      OMP_NUM_THREADS: "4"
+      MKL_NUM_THREADS: "4"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r environment/requirements-core.txt -r environment/requirements-optimization.txt
+      - run: python -m pip install -r environment/requirements-dl.txt
+      - run: python -m pip check
+      - run: python -m eaep.evaluation.local_judge --download --calibrate
+      - name: Confirm measured calibration and fail-closed policy
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("reports/judge_calibration.json").read_text())
+          assert len(r["cases"])==12
+          assert r["tp"]+r["tn"]+r["false_accept"]+r["false_reject"]==12
+          assert r["qualified_for_lab"]==(r["accuracy"]>=.8 and r["false_accept"]==0)
+          assert r["production_approved"] is False
+          PY
+  multimodal:
+    timeout-minutes: 20
+    runs-on: ubuntu-latest
+    env:
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      HF_HUB_DISABLE_IMPLICIT_TOKEN: "1"
+      OMP_NUM_THREADS: "4"
+      MKL_NUM_THREADS: "4"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r environment/requirements-core.txt -r environment/requirements-multimodal.txt
+      - run: python -m pip install -r environment/requirements-dl.txt
+      - run: python -m pip check
+      - run: python -m eaep.cases.multimodal --download
+      - name: Check actual scoped multimodal output
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path("reports/multimodal_eval.json").read_text())
+          assert r["image_count"]==12 and len(r["queries"])==6
+          assert r["all_scope_and_self_retrieval_checks"]
+          assert r["qualified_for_lab"]==(r["recall_at_3"]>=.8)
+          assert r["production_approved"] is False
+          PY

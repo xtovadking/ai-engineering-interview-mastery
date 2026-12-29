@@ -1,0 +1,12 @@
+task,criterion,max_points,awarded_points
+1,Diagnosis,10,
+1,Corrective actions,10,
+1,Validation and checkpoint reasoning,10,
+2,Stable normalization,10,
+2,Mask and all-masked behavior,15,
+2,Numerical/boundary tests,5,
+3,Appropriate choices,12,
+3,Trade-offs and alternatives,8,
+4,Recommendation grounded in requirements,8,
+4,Quality/resource trade-offs,7,
+4,Additional validation,5,

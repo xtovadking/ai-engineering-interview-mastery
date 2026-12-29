@@ -1,0 +1,241 @@
+{
+  "model_id": "sentence-transformers/all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41:mean:l2:tokens256",
+  "k": 3,
+  "candidate_k": 10,
+  "dense_floor": 0.2,
+  "answerable_cases": 7,
+  "unanswerable_cases": 2,
+  "scores": {
+    "lexical": {
+      "precision": 0.3333333333333333,
+      "recall": 0.8571428571428571,
+      "mrr": 0.8571428571428571,
+      "ndcg": 0.8571428571428571,
+      "empty_candidate_rate_unanswerable": 1
+    },
+    "dense": {
+      "precision": 0.38095238095238093,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "empty_candidate_rate_unanswerable": 1
+    },
+    "hybrid": {
+      "precision": 0.38095238095238093,
+      "recall": 1.0,
+      "mrr": 1.0,
+      "ndcg": 1.0,
+      "empty_candidate_rate_unanswerable": 1
+    },
+    "reranked": {
+      "precision": 0.38095238095238093,
+      "recall": 1.0,
+      "mrr": 0.9285714285714286,
+      "ndcg": 0.9472756790816368,
+      "empty_candidate_rate_unanswerable": 1
+    }
+  },
+  "rankings": [
+    {
+      "case_id": "access",
+      "rankings": {
+        "lexical": [
+          "t1/policy-01/r1/0-20",
+          "t1/policy-06/r1/0-21"
+        ],
+        "dense": [
+          "t1/policy-01/r1/0-20",
+          "t1/policy-06/r1/0-21",
+          "t1/policy-04/r1/0-18"
+        ],
+        "hybrid": [
+          "t1/policy-01/r1/0-20",
+          "t1/policy-06/r1/0-21",
+          "t1/policy-04/r1/0-18"
+        ],
+        "reranked": [
+          "t1/policy-01/r1/0-20",
+          "t1/policy-06/r1/0-21",
+          "t1/policy-04/r1/0-18"
+        ]
+      }
+    },
+    {
+      "case_id": "billing",
+      "rankings": {
+        "lexical": [
+          "t1/policy-02/r1/0-19"
+        ],
+        "dense": [
+          "t1/policy-02/r1/0-19",
+          "t1/policy-05/r1/25-34",
+          "t1/policy-04/r1/0-18"
+        ],
+        "hybrid": [
+          "t1/policy-02/r1/0-19",
+          "t1/policy-05/r1/25-34",
+          "t1/policy-04/r1/0-18"
+        ],
+        "reranked": [
+          "t1/policy-02/r1/0-19",
+          "t1/policy-05/r1/25-34",
+          "t1/policy-04/r1/0-18"
+        ]
+      }
+    },
+    {
+      "case_id": "outage",
+      "rankings": {
+        "lexical": [
+          "t1/policy-03/r1/0-19"
+        ],
+        "dense": [
+          "t1/policy-03/r1/0-19",
+          "t1/policy-05/r1/0-30",
+          "t1/policy-05/r1/25-34"
+        ],
+        "hybrid": [
+          "t1/policy-03/r1/0-19",
+          "t1/policy-05/r1/0-30",
+          "t1/policy-05/r1/25-34"
+        ],
+        "reranked": [
+          "t1/policy-03/r1/0-19",
+          "t1/policy-05/r1/0-30",
+          "t1/policy-05/r1/25-34"
+        ]
+      }
+    },
+    {
+      "case_id": "refund",
+      "rankings": {
+        "lexical": [
+          "t1/policy-04/r1/0-18"
+        ],
+        "dense": [
+          "t1/policy-04/r1/0-18",
+          "t1/policy-01/r1/0-20",
+          "t1/policy-02/r1/0-19"
+        ],
+        "hybrid": [
+          "t1/policy-04/r1/0-18",
+          "t1/policy-01/r1/0-20",
+          "t1/policy-02/r1/0-19"
+        ],
+        "reranked": [
+          "t1/policy-04/r1/0-18",
+          "t1/policy-01/r1/0-20",
+          "t1/policy-02/r1/0-19"
+        ]
+      }
+    },
+    {
+      "case_id": "incident",
+      "rankings": {
+        "lexical": [
+          "t1/policy-05/r1/0-30",
+          "t1/policy-05/r1/25-34",
+          "t1/policy-03/r1/0-19"
+        ],
+        "dense": [
+          "t1/policy-05/r1/0-30",
+          "t1/policy-05/r1/25-34",
+          "t1/policy-03/r1/0-19"
+        ],
+        "hybrid": [
+          "t1/policy-05/r1/0-30",
+          "t1/policy-05/r1/25-34",
+          "t1/policy-03/r1/0-19"
+        ],
+        "reranked": [
+          "t1/policy-05/r1/0-30",
+          "t1/policy-05/r1/25-34",
+          "t1/policy-03/r1/0-19"
+        ]
+      }
+    },
+    {
+      "case_id": "security",
+      "rankings": {
+        "lexical": [
+          "t1/policy-05/r1/0-30",
+          "t1/policy-03/r1/0-19",
+          "t1/policy-02/r1/0-19"
+        ],
+        "dense": [
+          "t1/policy-06/r1/0-21",
+          "t1/policy-01/r1/0-20",
+          "t1/policy-02/r1/0-19"
+        ],
+        "hybrid": [
+          "t1/policy-06/r1/0-21",
+          "t1/policy-02/r1/0-19",
+          "t1/policy-01/r1/0-20"
+        ],
+        "reranked": [
+          "t1/policy-05/r1/0-30",
+          "t1/policy-06/r1/0-21",
+          "t1/policy-02/r1/0-19"
+        ]
+      }
+    },
+    {
+      "case_id": "tenant-two",
+      "rankings": {
+        "lexical": [
+          "t2/policy-01/r1/0-19",
+          "t2/policy-02/r1/0-18"
+        ],
+        "dense": [
+          "t2/policy-01/r1/0-19",
+          "t2/policy-02/r1/0-18"
+        ],
+        "hybrid": [
+          "t2/policy-01/r1/0-19",
+          "t2/policy-02/r1/0-18"
+        ],
+        "reranked": [
+          "t2/policy-01/r1/0-19",
+          "t2/policy-02/r1/0-18"
+        ]
+      }
+    },
+    {
+      "case_id": "unanswerable",
+      "rankings": {
+        "lexical": [],
+        "dense": [],
+        "hybrid": [],
+        "reranked": []
+      }
+    },
+    {
+      "case_id": "no-access",
+      "rankings": {
+        "lexical": [],
+        "dense": [],
+        "hybrid": [],
+        "reranked": []
+      }
+    }
+  ],
+  "grounding": [
+    {
+      "case_id": "supported",
+      "citation_membership": 1.0,
+      "judged_supported": true
+    },
+    {
+      "case_id": "unsupported",
+      "citation_membership": 1.0,
+      "judged_supported": false
+    },
+    {
+      "case_id": "invented-citation",
+      "citation_membership": 0.0,
+      "judged_supported": false
+    }
+  ],
+  "fixture_only": true,
+  "live_generation_executed": false
+}

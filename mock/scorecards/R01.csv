@@ -1,0 +1,13 @@
+task,criterion,max_points,awarded_points
+1,Correct eviction and threshold crossing,15,
+1,Tenant isolation and order validation,10,
+1,Complexity and boundary reasoning,10,
+2,Scope/threshold before ranking,8,
+2,Correct partition and top two,8,
+2,Tie and binding explanation,4,
+3,Identify leakage,10,
+3,Point-in-time and splits,10,
+3,Preprocessing and held-out test,5,
+4,Correct choice,8,
+4,Trade-off and costs,7,
+4,Independent threshold validation,5,

@@ -1,0 +1,6 @@
+competency,points,expectation
+Requirements,20,Clarify prediction timing recall review capacity tenancy and target latency
+Model and evaluation,25,Justify baseline feature pipeline and leakage-safe frozen threshold and caveat synthetic results
+Architecture and capacity,20,Calculate throughput and compare in-process versus independent inference
+Reliability and security,20,Tenant authorization controlled fallback timeout no autonomous closure
+Operations and communication,15,Monitoring delayed labels review volume shadow release and rollback

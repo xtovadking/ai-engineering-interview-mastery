@@ -1,0 +1,6 @@
+role,priorities,primary_mock_rounds,portfolio_evidence
+Transitioning software engineer,"Python SQL ML foundations model evaluation LLM integration",1;2;3,"Tested API and prediction pipeline; explain data leakage and threshold choices"
+Transitioning data engineer,"Data contracts SQL features ML evaluation embedding retrieval",1;2;3,"Reproducible dataset split and authorized RAG evaluation; trace source revisions"
+Experienced AI/ML engineer,"Transformers model adaptation evaluation deployment reliability",2;3;5,"Baseline comparison; quality and latency trade-off; release and rollback plan"
+Generative AI and agentic AI engineer,"LLM integration RAG tool calling MCP agent orchestration governance",3;4;5,"Authorized retrieval with citations; typed MCP tools; approved recoverable execution"
+Senior AI/platform engineer,"Agent orchestration MCP production design governance MLOps LLMOps",3;4;5,"Scope/approval recovery case; capacity estimate; incident and deployment strategy"

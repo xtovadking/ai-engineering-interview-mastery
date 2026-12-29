@@ -1,0 +1,13 @@
+task,criterion,max_points,awarded_points
+1,Scoped retrieval and revision control,12,
+1,Evidence/structured generation and abstain,12,
+1,Versioning and justification,6,
+2,Recall,7,
+2,Precision,7,
+2,Separate generation evaluation,6,
+3,Nonempty and membership,10,
+3,Trusted evidence scope,6,
+3,Limitation,4,
+4,Untrusted evidence and scope,12,
+4,Independent controls and bounded fallback,12,
+4,Audit and failure isolation,6,

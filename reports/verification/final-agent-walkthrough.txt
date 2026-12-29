@@ -1,0 +1,21 @@
+COMMAND python -m eaep.agents.demo
+Awaiting approval: 1 proposals: 0
+{"ticket_id":"T-10003","disposition":"review_required","observed_status":"open","proposal_id":"t1/T-10003/unresolved_incident"}
+executed tools: 2 staged proposals: 1
+exit=0
+COMMAND python -m eaep.agents.graph_demo
+Initial phase: awaiting_review
+Resumed phase: staged_for_review
+Proposal ID: t1/T-10003/unresolved_incident
+Original ticket status: open
+exit=0
+COMMAND python -m eaep.mcp.client
+2026-07-28
+get_ticket_status
+{"ticket_id":"T-10003","status":"open","retries":1}
+exit=0
+COMMAND python -m eaep.agents.orchestration_demo
+ticket_id='T-10003' status='open' retries=1
+('3ac343febebba56ffad71a7b1c2d6d9a381422653b300b0f6794d4d3a70130d5', 'created')
+('3ac343febebba56ffad71a7b1c2d6d9a381422653b300b0f6794d4d3a70130d5', 'existing') effects 1
+exit=0

@@ -1,0 +1,6 @@
+criterion,points,evidence
+Requirements and scope,20,"10,000 requests/hour across predictive, RAG and agent workloads; guarded staged rollout and rollback with security hard gates."
+Architecture and decision rationale,25,"Separate registry/evaluation/control plane from serving. Bind immutable release ID to model, prompt, knowledge, policy, runtime and evidence. Approve only after regression and security gates. Rollout to eligible cohorts; preserve last approved release, verify compatibility and live authorization before rollback. Never deploy from a mutable alias alone."
+Capacity and trade-offs,20,"10,000/hour ≈ 2.78 requests/s. A 2% canary covers up to 200 requests/hour, 10% up to 1,000/hour if all traffic is eligible; use actual counts and confidence, not elapsed time alone. Zero observed violations does not prove zero risk."
+Failure recovery and isolation,20,"Stop expansion and block the candidate: security is a hard gate, not a metric to average. Preserve redacted evidence, scope impact and roll back to an approved compatible version. Validate tenant and citation invariants and replay before re-admission."
+Validation and technical communication,15,"Exercise registry release identity and rejection, scoped evaluation, rollback and telemetry; distinguish local rehearsal from production canary statistics."

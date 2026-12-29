@@ -1,0 +1,71 @@
+{
+  "model_version": "ticket-urgency-v1",
+  "model": "sigmoid-calibrated logistic regression",
+  "dataset_sha256": "fde1bb1ba12d238c3ae2ee575b48f89939f83904f9f2f110cef5d9bc132df1e6",
+  "seed": 17,
+  "development_rows": 480,
+  "test_rows": 120,
+  "features": [
+    "text",
+    "age_hours",
+    "retries"
+  ],
+  "threshold": 0.4,
+  "minimum_recall": 0.85,
+  "held_out_metrics": {
+    "precision": 0.5851063829787234,
+    "recall": 0.873015873015873,
+    "macro_f1": 0.5671859412170976,
+    "confusion_matrix": [
+      [
+        18,
+        39
+      ],
+      [
+        8,
+        55
+      ]
+    ]
+  },
+  "held_out_default_metrics": {
+    "precision": 0.609375,
+    "recall": 0.6190476190476191,
+    "macro_f1": 0.590272454881193,
+    "confusion_matrix": [
+      [
+        32,
+        25
+      ],
+      [
+        24,
+        39
+      ]
+    ]
+  },
+  "held_out_dummy_metrics": {
+    "precision": 0.525,
+    "recall": 1.0,
+    "macro_f1": 0.3442622950819672,
+    "confusion_matrix": [
+      [
+        0,
+        57
+      ],
+      [
+        0,
+        63
+      ]
+    ]
+  },
+  "held_out_brier": 0.23279264588750834,
+  "fixture_gate_passed": true,
+  "production_approved": false,
+  "artifact": "ticket-urgency-v1.candidate.joblib",
+  "artifact_sha256": "99886dff9be54fbe05afeb1742a3d2e395987930aea022316602975fecbae02c",
+  "dependencies": {
+    "scikit-learn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3"
+  }
+}

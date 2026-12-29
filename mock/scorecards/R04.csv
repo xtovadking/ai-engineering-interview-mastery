@@ -1,0 +1,13 @@
+task,criterion,max_points,awarded_points
+1,States and checkpoint,12,
+1,Approval and reauthorization,12,
+1,Budgets and termination,6,
+2,Schema,6,
+2,Trusted identity and authorization,10,
+2,Minimal response and protocol limits,4,
+3,Durable intent and same key,10,
+3,Reconciliation decisions,14,
+3,Uncertain outcome and audit,6,
+4,Diagnostic evidence,6,
+4,Bounded termination,10,
+4,Follow-up nuance,4,

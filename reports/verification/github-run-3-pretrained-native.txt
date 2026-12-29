@@ -1,0 +1,51 @@
+# Run 52497953012 — pretrained-native job, success
+Commit c6400a8f0b1b0f6d981e733ba6e3fe803f04a7bf. Selected sanitized lines only.
+2026-12-29T10:10:41.9719625Z No broken requirements found.
+2026-12-29T10:10:53.7351320Z test_embeddings (tests.test_pretrained_embeddings.TestPretrainedEmbeddings.test_embeddings) ... ok
+2026-12-29T10:10:53.7419179Z test_semantic_fixture_and_exact_reference (tests.test_pretrained_embeddings.TestPretrainedEmbeddings.test_semantic_fixture_and_exact_reference) ... ok
+2026-12-29T10:10:53.7421403Z Ran 2 tests in 3.796s
+2026-12-29T10:10:53.7422457Z OK
+2026-12-29T10:10:58.9974009Z       "precision": 0.3333333333333333,
+2026-12-29T10:10:58.9974403Z       "recall": 0.8571428571428571,
+2026-12-29T10:10:58.9974762Z       "mrr": 0.8571428571428571,
+2026-12-29T10:10:58.9975121Z       "ndcg": 0.8571428571428571,
+2026-12-29T10:10:58.9975492Z       "empty_candidate_rate_unanswerable": 1
+2026-12-29T10:10:58.9976482Z       "precision": 0.38095238095238093,
+2026-12-29T10:10:58.9976840Z       "recall": 1.0,
+2026-12-29T10:10:58.9977157Z       "mrr": 1.0,
+2026-12-29T10:10:58.9977480Z       "ndcg": 1.0,
+2026-12-29T10:10:58.9977852Z       "empty_candidate_rate_unanswerable": 1
+2026-12-29T10:10:58.9978846Z       "precision": 0.38095238095238093,
+2026-12-29T10:10:58.9979193Z       "recall": 1.0,
+2026-12-29T10:10:58.9979501Z       "mrr": 1.0,
+2026-12-29T10:10:58.9979933Z       "ndcg": 1.0,
+2026-12-29T10:10:58.9980268Z       "empty_candidate_rate_unanswerable": 1
+2026-12-29T10:10:58.9981228Z       "precision": 0.38095238095238093,
+2026-12-29T10:10:58.9981567Z       "recall": 1.0,
+2026-12-29T10:10:58.9981882Z       "mrr": 0.9285714285714286,
+2026-12-29T10:10:58.9982221Z       "ndcg": 0.9472756790816368,
+2026-12-29T10:10:58.9982582Z       "empty_candidate_rate_unanswerable": 1
+2026-12-29T10:11:05.2476002Z   "recall_at_5": 1.0,
+2026-12-29T10:11:05.2480416Z       "passed": true
+2026-12-29T10:11:05.2483026Z       "passed": true
+2026-12-29T10:11:05.2485629Z       "passed": true
+2026-12-29T10:11:05.2490263Z       "passed": true
+2026-12-29T10:11:05.2494573Z       "passed": true
+2026-12-29T10:11:05.2498989Z       "passed": true
+2026-12-29T10:11:05.2503195Z       "passed": true
+2026-12-29T10:11:05.2510563Z       "passed": true
+2026-12-29T10:11:05.2513194Z       "passed": true
+2026-12-29T10:11:05.2516363Z       "passed": true
+2026-12-29T10:11:05.2517232Z   "passed": 10,
+2026-12-29T10:11:05.2517529Z   "total": 10,
+2026-12-29T10:11:05.2518224Z   "production_approved": false
+2026-12-29T10:11:13.3285783Z Resolved pgvector image: pgvector/pgvector@sha256:5b07d56d9dff59b4dcfa6bb385f1870c9c4a2f30389bab4444e8d361e0739061
+2026-12-29T10:12:24.6993731Z test_service (tests.e2e.test_native.NativeTests.test_service) ... ok
+2026-12-29T10:12:24.6996412Z Ran 2 tests in 4.453s
+2026-12-29T10:12:24.6996628Z OK
+2026-12-29T10:12:46.4050011Z   "production_approved": false,
+2026-12-29T10:12:46.4050450Z   "prediction": "complete",
+2026-12-29T10:12:46.4050802Z   "rag": "validated_draft",
+2026-12-29T10:12:46.4051149Z   "tool_recovery": "staged_once",
+2026-12-29T10:12:46.4051558Z   "ops": "fixture_release_and_rollback",
+2026-12-29T10:12:46.4051923Z   "spans": 5

@@ -1,0 +1,38 @@
+test_process_restart_and_revoked_approval (tests.test_resume.ResumeTests.test_process_restart_and_revoked_approval) ... ok
+test_reopen (tests.test_resume.ResumeTests.test_reopen) ... ok
+test_discovery_rejects_incompatible_output_schema (tests.test_mcp.MCPTests.test_discovery_rejects_incompatible_output_schema) ... ok
+test_loopback_http (tests.test_mcp.MCPTests.test_loopback_http) ... Executing <Task pending name='Task-7' coro=<MCPTests.test_loopback_http() running at <disposable-workspace>/final/tests/test_mcp.py:15> wait_for=<Future pending cb=[Task.task_wakeup()] created at <python-runtime>/lib/python3.12/asyncio/base_events.py:448> cb=[_run_until_complete_cb() at <python-runtime>/lib/python3.12/asyncio/base_events.py:181] created at <python-runtime>/lib/python3.12/asyncio/runners.py:100> took 1.118 seconds
+ok
+test_sdk_actual_mcp_bridge (tests.test_mcp.MCPTests.test_sdk_actual_mcp_bridge) ... ok
+test_stdio (tests.test_mcp.MCPTests.test_stdio) ... Tool 'get_ticket_status' failed: 'Error executing tool get_ticket_status: Ticket unavailable'
+ok
+test_closed_ticket_denied (tests.test_tools.AgentTests.test_closed_ticket_denied) ... ok
+test_cross_scope_and_extra_args_denied (tests.test_tools.AgentTests.test_cross_scope_and_extra_args_denied) ... ok
+test_invalid_reason_preapproval_rejected (tests.test_tools.AgentTests.test_invalid_reason_preapproval_rejected) ... ok
+test_max_turns (tests.test_tools.AgentTests.test_max_turns) ... ok
+test_mismatched_approval (tests.test_tools.AgentTests.test_mismatched_approval) ... ok
+test_pause_and_approve (tests.test_tools.AgentTests.test_pause_and_approve) ... ok
+test_pause_and_reject (tests.test_tools.AgentTests.test_pause_and_reject) ... ok
+test_read_success (tests.test_tools.AgentTests.test_read_success) ... ok
+test_schema_excludes_trusted_context (tests.test_tools.AgentTests.test_schema_excludes_trusted_context) ... ok
+test_timeout (tests.test_tools.AgentTests.test_timeout) ... ok
+test_tool_budget (tests.test_tools.AgentTests.test_tool_budget) ... ok
+test_trusted_scope_mismatch (tests.test_tools.AgentTests.test_trusted_scope_mismatch) ... ok
+test_unauthorized_stage_rejected_before_approval (tests.test_tools.AgentTests.test_unauthorized_stage_rejected_before_approval) ... ok
+test_unobserved_status_and_invented_proposal (tests.test_tools.AgentTests.test_unobserved_status_and_invented_proposal) ... ok
+test_anthropic_sdk_generate_and_count (tests.test_providers.TestProviderSDKs.test_anthropic_sdk_generate_and_count) ... ok
+test_anthropic_stream (tests.test_providers.TestProviderSDKs.test_anthropic_stream) ... ok
+test_openai_sdk_generate_and_count (tests.test_providers.TestProviderSDKs.test_openai_sdk_generate_and_count) ... ok
+test_openai_stream (tests.test_providers.TestProviderSDKs.test_openai_stream) ... ok
+test_refusal_and_incomplete (tests.test_providers.TestProviderSDKs.test_refusal_and_incomplete) ... ok
+test_transient_and_permanent_http_errors (tests.test_providers.TestProviderSDKs.test_transient_and_permanent_http_errors) ... ok
+test_bounded_fallback_and_reservation (tests.test_providers.TestRouting.test_bounded_fallback_and_reservation) ... ok
+test_context_cap (tests.test_providers.TestRouting.test_context_cap) ... ok
+test_deadline_and_output_cap (tests.test_providers.TestRouting.test_deadline_and_output_cap) ... ok
+test_nonretryable_and_refusal (tests.test_providers.TestRouting.test_nonretryable_and_refusal) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 11.834s
+
+OK
+test exit=0

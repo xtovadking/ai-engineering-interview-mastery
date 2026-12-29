@@ -1,0 +1,6 @@
+competency,points,expectation
+Requirements and capacity,20,Clarify workflow and compute estimated request volume and token reservations
+Governance and context,25,Authorization evidence scope versioning privacy and deterministic policy
+Generation and validation,25,Separate structural grounding operational approval and bounded provider behavior
+Reliability and operations,20,Queue deadlines fallback audit usage/review capacity idempotent publication
+Evaluation and communication,10,Fixture vs real evidence release gates and explain tradeoffs

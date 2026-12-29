@@ -1,0 +1,22 @@
+{
+  "local_tests": {
+    "run": 53,
+    "passed": 53,
+    "new": 5
+  },
+  "yaml_structure": "passed",
+  "syntax": "passed",
+  "dependency_pip_check": "passed",
+  "docker_native": "pending",
+  "kubernetes_native": "pending",
+  "full_repository_regression": "pending_missing_latest_code",
+  "production_approved": false,
+  "new_question_count": 8,
+  "difficulty": {
+    "I": 4,
+    "A": 2,
+    "F": 2
+  },
+  "design_case": "D10-02",
+  "rubric_points": 100
+}

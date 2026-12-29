@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "dataset_sha256": "aa291e1b3cd9f2ca38af195f37a666c4c8a976436a3c29cbe23ec61581cff1f8",
+  "active_revisions": [
+    {
+      "tenant_id": "t1",
+      "document_id": "policy-01",
+      "revision": "r1"
+    },
+    {
+      "tenant_id": "t1",
+      "document_id": "policy-02",
+      "revision": "r1"
+    },
+    {
+      "tenant_id": "t1",
+      "document_id": "policy-03",
+      "revision": "r1"
+    },
+    {
+      "tenant_id": "t1",
+      "document_id": "policy-04",
+      "revision": "r1"
+    },
+    {
+      "tenant_id": "t1",
+      "document_id": "policy-05",
+      "revision": "r1"
+    },
+    {
+      "tenant_id": "t1",
+      "document_id": "policy-06",
+      "revision": "r1"
+    },
+    {
+      "tenant_id": "t2",
+      "document_id": "policy-01",
+      "revision": "r1"
+    },
+    {
+      "tenant_id": "t2",
+      "document_id": "policy-02",
+      "revision": "r1"
+    },
+    {
+      "tenant_id": "t2",
+      "document_id": "private-02",
+      "revision": "r1"
+    }
+  ],
+  "origin": "trusted simulated publisher, original synthetic corpus"
+}

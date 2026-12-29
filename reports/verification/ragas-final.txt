@@ -1,0 +1,17 @@
+test_id_metrics_missing_and_extra (tests.test_evaluator_profiles.RagasProfile.test_id_metrics_missing_and_extra) ... <disposable-workspace>/venv-ragas/lib/python3.12/site-packages/ragas/llms/base.py:32: DeprecationWarning: `langchain-community` is being sunset and is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and migration guidance toward standalone integration packages.
+  from langchain_community.chat_models.vertexai import ChatVertexAI
+<disposable-workspace>/final/eaep/evaluation/ragas_checks.py:4: DeprecationWarning: Importing IDBasedContextRecall from 'ragas.metrics' is deprecated and will be removed in v1.0 and has no direct equivalent in 'ragas.metrics.collections'.
+  from ragas.metrics import IDBasedContextRecall,IDBasedContextPrecision
+<disposable-workspace>/final/eaep/evaluation/ragas_checks.py:4: DeprecationWarning: Importing IDBasedContextPrecision from 'ragas.metrics' is deprecated and will be removed in v1.0 and has no direct equivalent in 'ragas.metrics.collections'.
+  from ragas.metrics import IDBasedContextRecall,IDBasedContextPrecision
+<disposable-workspace>/venv-ragas/lib/python3.12/site-packages/ragas/_analytics.py:86: ResourceWarning: unclosed file <_io.TextIOWrapper name='<local-home>' mode='r' encoding='UTF-8'>
+  user_id = json.load(open(uuid_filepath))["userid"]
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+Executing <Task finished name='Task-2' coro=<RagasProfile.test_id_metrics_missing_and_extra() done, defined at <disposable-workspace>/final/tests/test_evaluator_profiles.py:4> result=None created at <python-runtime>/lib/python3.12/asyncio/runners.py:100> took 4.297 seconds
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.301s
+
+OK
+test exit=0

@@ -1,0 +1,9 @@
+test_scripted_contradiction (tests.test_evaluator_profiles.DeepEvalProfile.test_scripted_contradiction) ... 
+
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 1.931s
+
+OK
+test exit=0

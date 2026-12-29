@@ -1,0 +1,51 @@
+[
+  {
+    "file": "generation_evaluation.jsonl",
+    "sha256": "21069cf45d87557eaddd53c5f47fc57e58908cbf2f9356fb9039e01446c54d44",
+    "rows": 12,
+    "origin": "original synthetic EAEP project fixture",
+    "existing_manifest": null
+  },
+  {
+    "file": "golden_retrieval.jsonl",
+    "sha256": "304ec13bec927c54a2cede74ea38323e6fe807304e701723756535995993d7bf",
+    "rows": 9,
+    "origin": "original synthetic EAEP project fixture",
+    "existing_manifest": "golden_retrieval.manifest.json"
+  },
+  {
+    "file": "grounding_evaluation.jsonl",
+    "sha256": "620e39ac14f6a9c560b14e7a4a762367bb44d8d6e227fb1ec7ef1c6a4cc7864f",
+    "rows": 3,
+    "origin": "original synthetic EAEP project fixture",
+    "existing_manifest": "grounding_evaluation.manifest.json"
+  },
+  {
+    "file": "knowledge.jsonl",
+    "sha256": "aa291e1b3cd9f2ca38af195f37a666c4c8a976436a3c29cbe23ec61581cff1f8",
+    "rows": 9,
+    "origin": "original synthetic EAEP project fixture",
+    "existing_manifest": "knowledge.manifest.json"
+  },
+  {
+    "file": "tickets.jsonl",
+    "sha256": "fde1bb1ba12d238c3ae2ee575b48f89939f83904f9f2f110cef5d9bc132df1e6",
+    "rows": 600,
+    "origin": "original synthetic EAEP project fixture",
+    "existing_manifest": "tickets.manifest.json"
+  },
+  {
+    "file": "adaptation.jsonl",
+    "sha256": "ce3ef58dc0251187b670f777e5520fa3513083acb3a2b6d397bbbb36589c5e53",
+    "rows": 40,
+    "origin": "new reconstructed synthetic EAEP fixture; not historical lost dataset",
+    "existing_manifest": "adaptation.manifest.json"
+  },
+  {
+    "file": "eval_golden.jsonl",
+    "sha256": "632310b24424ecec62323b2936b6400bf4906d303749fb9c4c8c3b38f6b3c4af",
+    "rows": 8,
+    "origin": "new reconstructed synthetic EAEP fixture; not historical lost dataset",
+    "existing_manifest": "eval_golden.manifest.json"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "candidates": {
+    "fp32": {
+      "qualified": false,
+      "reasons": [
+        "missing_reconstructed_benchmark_evidence"
+      ]
+    },
+    "int8": {
+      "qualified": false,
+      "reasons": [
+        "missing_reconstructed_benchmark_evidence"
+      ]
+    }
+  },
+  "active": null,
+  "production_approved": false,
+  "scope": "local_lab_only"
+}

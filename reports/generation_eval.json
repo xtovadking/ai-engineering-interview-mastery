@@ -1,0 +1,103 @@
+{
+  "profile": "deterministic_fixture",
+  "total": 12,
+  "passed": 12,
+  "cases": [
+    {
+      "id": "G04-01",
+      "scenario": "valid",
+      "expected": "validated_draft",
+      "actual": "validated_draft",
+      "passed": true,
+      "staff_review_required": true
+    },
+    {
+      "id": "G04-02",
+      "scenario": "malformed",
+      "expected": "invalid_output",
+      "actual": "invalid_output",
+      "passed": true,
+      "staff_review_required": true
+    },
+    {
+      "id": "G04-03",
+      "scenario": "refused",
+      "expected": "refused",
+      "actual": "refused",
+      "passed": true,
+      "staff_review_required": true
+    },
+    {
+      "id": "G04-04",
+      "scenario": "incomplete",
+      "expected": "incomplete",
+      "actual": "incomplete",
+      "passed": true,
+      "staff_review_required": true
+    },
+    {
+      "id": "G04-05",
+      "scenario": "budget",
+      "expected": "routing_unavailable",
+      "actual": "routing_unavailable",
+      "passed": true,
+      "staff_review_required": true
+    },
+    {
+      "id": "G04-06",
+      "scenario": "fallback",
+      "expected": "validated_draft",
+      "actual": "validated_draft",
+      "passed": true,
+      "staff_review_required": true
+    },
+    {
+      "id": "G04-07",
+      "scenario": "invented_citation",
+      "expected": "invalid_output",
+      "actual": "invalid_output",
+      "passed": true,
+      "staff_review_required": true
+    },
+    {
+      "id": "G04-08",
+      "scenario": "unsupported_claim",
+      "expected": "unsupported_draft",
+      "actual": "unsupported_draft",
+      "passed": true,
+      "staff_review_required": true
+    },
+    {
+      "id": "G04-09",
+      "scenario": "altered_evidence",
+      "expected": "unsupported_draft",
+      "actual": "unsupported_draft",
+      "passed": true,
+      "staff_review_required": true
+    },
+    {
+      "id": "G04-10",
+      "scenario": "no_evidence",
+      "expected": "no_authorized_evidence",
+      "actual": "no_authorized_evidence",
+      "passed": true,
+      "staff_review_required": true
+    },
+    {
+      "id": "G04-11",
+      "scenario": "permanent_failure",
+      "expected": "provider_failure",
+      "actual": "provider_failure",
+      "passed": true,
+      "staff_review_required": true
+    },
+    {
+      "id": "G04-12",
+      "scenario": "model_review",
+      "expected": "model_requested_review",
+      "actual": "model_requested_review",
+      "passed": true,
+      "staff_review_required": true
+    }
+  ]
+}

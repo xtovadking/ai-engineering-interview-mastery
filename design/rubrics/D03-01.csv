@@ -1,0 +1,6 @@
+competency,points,expectation
+Requirements and data,20,Clarify text and label properties tenant policy and throughput
+Model design and contracts,25,Compare models maintain training-only tokenization masks and numerical features
+Evaluation and constraints,25,Interpret frozen threshold benchmark and limitations with fresh validation
+Serving and scalability,15,Discuss sequence length latency measurement batching and resources
+Reliability and communication,15,Versioning safeguards fallback shadow rollback and explain trade-offs

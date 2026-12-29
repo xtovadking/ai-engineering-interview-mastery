@@ -1,0 +1,5 @@
+{
+  "rows": 12,
+  "sha256": "91d9fa49d054f0d9372b7ca9b83db7b13bb926cd295dd93709fc5101ccd5b2f8",
+  "source": "original synthetic independently labeled calibration cases; labels set before model execution"
+}

@@ -1,0 +1,8 @@
+{
+  "prompts": {
+    "support-response-v1": {
+      "file": "support-response-v1.txt",
+      "sha256": "92ae068fa2e76fd8f7a82b48f8d4ba74431c29bffadd76267afe47dc95f33b1f"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# Requires external PostgreSQL 17 and installed pgvector extension.
+psycopg[binary]==3.3.11

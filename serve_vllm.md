@@ -1,0 +1,2 @@
+# Optional accelerator profile
+Train and export the pinned adapter using Chapter 7 commands, resolve a separate vLLM 0.36.0 environment against the supported driver/hardware; install separately from CPU PyTorch. Verify model-card license, export checksum and compatible GPU. Use the book’s localhost serving and completion commands. This candidate has no measured vLLM or QLoRA results. Do not bind to a public network without authentication.

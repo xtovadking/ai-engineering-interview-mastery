@@ -1,0 +1,713 @@
+No broken requirements found.
+test_reopen (tests.test_resume.ResumeTests.test_reopen) ... ok
+test_loopback_http (tests.test_mcp.MCPTests.test_loopback_http) ... Executing <Task pending name='Task-2' coro=<MCPTests.test_loopback_http() running at <disposable-workspace>/reader/tests/test_mcp.py:15> wait_for=<Future pending cb=[Task.task_wakeup()] created at <python-runtime>/lib/python3.12/asyncio/base_events.py:448> cb=[_run_until_complete_cb() at <python-runtime>/lib/python3.12/asyncio/base_events.py:181] created at <python-runtime>/lib/python3.12/asyncio/runners.py:100> took 0.929 seconds
+ERROR
+test_stdio (tests.test_mcp.MCPTests.test_stdio) ... Executing <Task pending name='Task-9' coro=<MCPTests.test_stdio() running at <disposable-workspace>/reader/tests/test_mcp.py:8> cb=[_run_until_complete_cb() at <python-runtime>/lib/python3.12/asyncio/base_events.py:181] created at <python-runtime>/lib/python3.12/asyncio/runners.py:100> took 0.178 seconds
+Tool 'get_ticket_status' failed: 'Error executing tool get_ticket_status: Ticket unavailable'
+ok
+test_closed_ticket_denied (tests.test_tools.AgentTests.test_closed_ticket_denied) ... ERROR
+test_cross_scope_and_extra_args_denied (tests.test_tools.AgentTests.test_cross_scope_and_extra_args_denied) ... ERROR
+test_invalid_reason_preapproval_rejected (tests.test_tools.AgentTests.test_invalid_reason_preapproval_rejected) ... ERROR
+test_max_turns (tests.test_tools.AgentTests.test_max_turns) ... ERROR
+test_mismatched_approval (tests.test_tools.AgentTests.test_mismatched_approval) ... ERROR
+test_pause_and_approve (tests.test_tools.AgentTests.test_pause_and_approve) ... ERROR
+test_pause_and_reject (tests.test_tools.AgentTests.test_pause_and_reject) ... ERROR
+test_read_success (tests.test_tools.AgentTests.test_read_success) ... ERROR
+test_schema_excludes_trusted_context (tests.test_tools.AgentTests.test_schema_excludes_trusted_context) ... ok
+test_timeout (tests.test_tools.AgentTests.test_timeout) ... ERROR
+test_tool_budget (tests.test_tools.AgentTests.test_tool_budget) ... ERROR
+test_trusted_scope_mismatch (tests.test_tools.AgentTests.test_trusted_scope_mismatch) ... ok
+test_unauthorized_stage_rejected_before_approval (tests.test_tools.AgentTests.test_unauthorized_stage_rejected_before_approval) ... ERROR
+test_unobserved_status_and_invented_proposal (tests.test_tools.AgentTests.test_unobserved_status_and_invented_proposal) ... ERROR
+
+======================================================================
+ERROR: test_loopback_http (tests.test_mcp.MCPTests.test_loopback_http)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_mcp.py", line 21, in test_loopback_http
+    async with Client(f"http://127.0.0.1:{port}/mcp",read_timeout_seconds=5) as client:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/mcp/client/client.py", line 577, in __aenter__
+    session = await self._build_session(exit_stack)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/mcp/client/client.py", line 532, in _build_session
+    dispatcher = await self._connect(exit_stack, self.mode, self.raise_exceptions)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/mcp/client/client.py", line 129, in connect
+    read_stream, write_stream = await exit_stack.enter_async_context(transport)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 659, in enter_async_context
+    result = await _enter(cm)
+             ^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 210, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/mcp/client/streamable_http.py", line 883, in streamable_http_client
+    client = create_mcp_http_client()
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/mcp/shared/_httpx_utils.py", line 70, in create_mcp_http_client
+    return httpx2.AsyncClient(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 1512, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 1559, in _init_proxy_transport
+    return AsyncHTTPTransport(
+           ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 334, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_closed_ticket_denied (tests.test_tools.AgentTests.test_closed_ticket_denied)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 103, in test_closed_ticket_denied
+    result = await self.run_script([[self.stage()],[decision(self.id)]])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 39, in run_script
+    return await run_agent(build_agent(model), "Inspect support ticket.", self.context, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_cross_scope_and_extra_args_denied (tests.test_tools.AgentTests.test_cross_scope_and_extra_args_denied)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 53, in test_cross_scope_and_extra_args_denied
+    result = await self.run_script([[self.read("wrong")],
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 39, in run_script
+    return await run_agent(build_agent(model), "Inspect support ticket.", self.context, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_invalid_reason_preapproval_rejected (tests.test_tools.AgentTests.test_invalid_reason_preapproval_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 60, in test_invalid_reason_preapproval_rejected
+    result = await self.run_script([[self.stage(reason="arbitrary_action")],[decision(self.id)]])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 39, in run_script
+    return await run_agent(build_agent(model), "Inspect support ticket.", self.context, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_max_turns (tests.test_tools.AgentTests.test_max_turns)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 118, in test_max_turns
+    await run_agent(build_agent(model),"Loop",self.context,max_turns=2)
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_mismatched_approval (tests.test_tools.AgentTests.test_mismatched_approval)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 95, in test_mismatched_approval
+    pending = await run_agent(agent,"Review.",self.context)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_pause_and_approve (tests.test_tools.AgentTests.test_pause_and_approve)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 74, in test_pause_and_approve
+    pending = await run_agent(agent, "Review.", self.context)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_pause_and_reject (tests.test_tools.AgentTests.test_pause_and_reject)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 86, in test_pause_and_reject
+    pending = await run_agent(agent,"Review.",self.context)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_read_success (tests.test_tools.AgentTests.test_read_success)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 48, in test_read_success
+    result = await self.run_script([[self.read()], [decision(self.id, "open")]])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 39, in run_script
+    return await run_agent(build_agent(model), "Inspect support ticket.", self.context, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_timeout (tests.test_tools.AgentTests.test_timeout)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 139, in test_timeout
+    await run_agent(build_agent(SlowModel([[decision(self.id)]])),
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_tool_budget (tests.test_tools.AgentTests.test_tool_budget)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 109, in test_tool_budget
+    result=await self.run_script([[self.read()],[self.read(call_id="read2")],
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 39, in run_script
+    return await run_agent(build_agent(model), "Inspect support ticket.", self.context, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_unauthorized_stage_rejected_before_approval (tests.test_tools.AgentTests.test_unauthorized_stage_rejected_before_approval)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 66, in test_unauthorized_stage_rejected_before_approval
+    result = await self.run_script([[self.stage("wrong")],[decision(self.id)]])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 39, in run_script
+    return await run_agent(build_agent(model), "Inspect support ticket.", self.context, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+======================================================================
+ERROR: test_unobserved_status_and_invented_proposal (tests.test_tools.AgentTests.test_unobserved_status_and_invented_proposal)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<python-runtime>/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-runtime>/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 124, in test_unobserved_status_and_invented_proposal
+    await self.run_script([[output]])
+  File "<disposable-workspace>/reader/tests/test_tools.py", line 39, in run_script
+    return await run_agent(build_agent(model), "Inspect support ticket.", self.context, **options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/reader/eaep/agents/sdk_agent.py", line 139, in run_agent
+    result = await Runner.run(agent, message, context=context,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 425, in run
+    return await _run_scoped(
+           ^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run_internal/run_cancellation.py", line 678, in _run_scoped
+    return await run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/run.py", line 689, in run
+    trace_stack.enter_context(
+  File "<python-runtime>/lib/python3.12/contextlib.py", line 526, in enter_context
+    result = _enter(cm)
+             ^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 127, in __enter__
+    self.trace = create_trace_for_run(
+                 ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/context.py", line 62, in create_trace_for_run
+    return get_trace_provider().create_trace(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/setup.py", line 59, in get_trace_provider
+    provider.register_processor(default_processor())
+                                ^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 930, in default_processor
+    exporter = BackendSpanExporter()
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/agents/tracing/processors.py", line 94, in __init__
+    self._client = httpx2.Client(timeout=httpx2.Timeout(timeout=60, connect=5.0))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 671, in __init__
+    else self._init_proxy_transport(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_client.py", line 719, in _init_proxy_transport
+    return HTTPTransport(
+           ^^^^^^^^^^^^^^
+  File "<disposable-workspace>/venv-graph/lib/python3.12/site-packages/httpx2/_transports/default.py", line 187, in __init__
+    raise ImportError(
+ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`.
+
+----------------------------------------------------------------------
+Ran 17 tests in 6.645s
+
+FAILED (errors=13)
+test exit=1

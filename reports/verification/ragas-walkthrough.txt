@@ -1,0 +1,15 @@
+No broken requirements found.
+<disposable-workspace>/final/eaep/evaluation/ragas_checks.py:4: DeprecationWarning: Importing IDBasedContextRecall from 'ragas.metrics' is deprecated and will be removed in v1.0 and has no direct equivalent in 'ragas.metrics.collections'.
+  from ragas.metrics import IDBasedContextRecall,IDBasedContextPrecision
+<disposable-workspace>/final/eaep/evaluation/ragas_checks.py:4: DeprecationWarning: Importing IDBasedContextPrecision from 'ragas.metrics' is deprecated and will be removed in v1.0 and has no direct equivalent in 'ragas.metrics.collections'.
+  from ragas.metrics import IDBasedContextRecall,IDBasedContextPrecision
+{'recall': 1.0, 'precision': 1.0}
+ragas example exit=0
+g01 {'recall': 1.0, 'precision': 1.0}
+g02 {'recall': 1.0, 'precision': 1.0}
+g03 {'recall': 1.0, 'precision': 1.0}
+g04 {'recall': 1.0, 'precision': 1.0}
+g05 {'recall': 1.0, 'precision': 1.0}
+g06 {'recall': 1.0, 'precision': 1.0}
+g07 {'recall': 1.0, 'precision': 1.0}
+ragas cross-check exit=0

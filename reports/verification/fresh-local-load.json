@@ -1,0 +1,41 @@
+{
+  "one_worker": {
+    "scope": "SQLite and in-memory cache; local async tasks not HTTP or native services",
+    "workers": 1,
+    "clients": 8,
+    "submitted": 60,
+    "distinct_jobs": 60,
+    "completed": 60,
+    "errors": 0,
+    "elapsed_seconds": 2.2979068630002075,
+    "admission": {
+      "p50_ms": 8.137909499964735,
+      "p95_ms": 45.32891799999561
+    },
+    "completion": {
+      "p50_ms": 287.80583899970225,
+      "p95_ms": 438.6329260000821
+    },
+    "throughput_per_second": 26.110718831163776
+  },
+  "two_workers": {
+    "scope": "SQLite and in-memory cache; local async tasks not HTTP or native services",
+    "workers": 2,
+    "clients": 8,
+    "submitted": 60,
+    "distinct_jobs": 60,
+    "completed": 60,
+    "errors": 0,
+    "elapsed_seconds": 1.3530949199998759,
+    "admission": {
+      "p50_ms": 17.82954049986074,
+      "p95_ms": 99.64902499996242
+    },
+    "completion": {
+      "p50_ms": 156.74361250012225,
+      "p95_ms": 266.14936999976635
+    },
+    "throughput_per_second": 44.34278712686727
+  },
+  "production_approved": false
+}

@@ -1,0 +1,3 @@
+# Optional environment-specific SOCKS transport prerequisite.
+-r requirements-agents.txt
+socksio==1.0.0

@@ -1,0 +1,12 @@
+{"id":"G04-01","scenario":"valid","expected":"validated_draft"}
+{"id":"G04-02","scenario":"malformed","expected":"invalid_output"}
+{"id":"G04-03","scenario":"refused","expected":"refused"}
+{"id":"G04-04","scenario":"incomplete","expected":"incomplete"}
+{"id":"G04-05","scenario":"budget","expected":"routing_unavailable"}
+{"id":"G04-06","scenario":"fallback","expected":"validated_draft"}
+{"id":"G04-07","scenario":"invented_citation","expected":"invalid_output"}
+{"id":"G04-08","scenario":"unsupported_claim","expected":"unsupported_draft"}
+{"id":"G04-09","scenario":"altered_evidence","expected":"unsupported_draft"}
+{"id":"G04-10","scenario":"no_evidence","expected":"no_authorized_evidence"}
+{"id":"G04-11","scenario":"permanent_failure","expected":"provider_failure"}
+{"id":"G04-12","scenario":"model_review","expected":"model_requested_review"}

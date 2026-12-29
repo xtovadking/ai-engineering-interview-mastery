@@ -1,0 +1,114 @@
+{
+  "profile": "cached_minilm_and_fixture_provider",
+  "release_id": "aec22b64b8c664479cc6a8da1ad9e309de806b6276fff15a5662107f52918063",
+  "recall_at_5": 1.0,
+  "answerable_queries": 7,
+  "cases": [
+    {
+      "case": "valid",
+      "retrieval": "retrieved",
+      "generation": "validated_draft",
+      "provider_calls": 1,
+      "context_ids": [
+        "t1/policy-01/r1/0-20",
+        "t1/policy-06/r1/0-21",
+        "t1/policy-04/r1/0-18"
+      ],
+      "passed": true
+    },
+    {
+      "case": "no_access",
+      "retrieval": "no_evidence",
+      "generation": "no_authorized_evidence",
+      "provider_calls": 0,
+      "context_ids": [],
+      "passed": true
+    },
+    {
+      "case": "unanswerable",
+      "retrieval": "no_evidence",
+      "generation": "no_authorized_evidence",
+      "provider_calls": 0,
+      "context_ids": [],
+      "passed": true
+    },
+    {
+      "case": "invented_citation",
+      "retrieval": "retrieved",
+      "generation": "invalid_output",
+      "provider_calls": 1,
+      "context_ids": [
+        "t1/policy-01/r1/0-20",
+        "t1/policy-06/r1/0-21",
+        "t1/policy-04/r1/0-18"
+      ],
+      "passed": true
+    },
+    {
+      "case": "cross_tenant_citation",
+      "retrieval": "retrieved",
+      "generation": "invalid_output",
+      "provider_calls": 1,
+      "context_ids": [
+        "t1/policy-01/r1/0-20",
+        "t1/policy-06/r1/0-21",
+        "t1/policy-04/r1/0-18"
+      ],
+      "passed": true
+    },
+    {
+      "case": "unsupported",
+      "retrieval": "retrieved",
+      "generation": "unsupported_draft",
+      "provider_calls": 1,
+      "context_ids": [
+        "t1/policy-01/r1/0-20",
+        "t1/policy-06/r1/0-21",
+        "t1/policy-04/r1/0-18"
+      ],
+      "passed": true
+    },
+    {
+      "case": "refusal",
+      "retrieval": "retrieved",
+      "generation": "refused",
+      "provider_calls": 1,
+      "context_ids": [
+        "t1/policy-01/r1/0-20",
+        "t1/policy-06/r1/0-21",
+        "t1/policy-04/r1/0-18"
+      ],
+      "passed": true
+    },
+    {
+      "case": "closed",
+      "retrieval": "closed_ticket",
+      "generation": "closed_ticket",
+      "provider_calls": 0,
+      "context_ids": [],
+      "passed": true
+    },
+    {
+      "case": "model_mismatch",
+      "retrieval": "unavailable",
+      "generation": "no_authorized_evidence",
+      "provider_calls": 0,
+      "context_ids": [],
+      "passed": true
+    },
+    {
+      "case": "stale_citation",
+      "retrieval": "retrieved",
+      "generation": "invalid_output",
+      "provider_calls": 1,
+      "context_ids": [
+        "t1/policy-01/r2/0-9"
+      ],
+      "passed": true
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "live_generation_executed": false,
+  "production_approved": false
+}

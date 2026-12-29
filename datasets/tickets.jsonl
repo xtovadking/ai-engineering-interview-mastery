@@ -1,0 +1,600 @@
+{"tenant_id":"t1","ticket_id":"T-00001","text":"Service unavailable","status":"pending","age_hours":29.82,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00001","text":"Service unavailable","status":"open","age_hours":47.62,"retries":0,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00001","text":"Password reset request","status":"pending","age_hours":18.17,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00002","text":"Password reset request","status":"open","age_hours":9.9,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00002","text":"Billing statement question","status":"open","age_hours":10.87,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00002","text":"Cannot access account","status":"open","age_hours":63.54,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00003","text":"Cannot access account","status":"open","age_hours":36.52,"retries":3,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00003","text":"Password reset request","status":"open","age_hours":58.56,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00003","text":"Service unavailable","status":"pending","age_hours":3.72,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00004","text":"Password reset request","status":"pending","age_hours":26.99,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00004","text":"Service unavailable","status":"pending","age_hours":15.4,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00004","text":"Cannot access account","status":"open","age_hours":56.63,"retries":1,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00005","text":"Application request failed","status":"open","age_hours":65.99,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00005","text":"Service unavailable","status":"pending","age_hours":41.64,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00005","text":"Application request failed","status":"pending","age_hours":1.38,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00006","text":"Cannot access account","status":"pending","age_hours":52.49,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00006","text":"Password reset request","status":"open","age_hours":1.49,"retries":4,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00006","text":"Service unavailable","status":"open","age_hours":58.78,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00007","text":"Billing statement question","status":"open","age_hours":48.69,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00007","text":"Service unavailable","status":"pending","age_hours":21.97,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00007","text":"Password reset request","status":"pending","age_hours":6.68,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00008","text":"Password reset request","status":"open","age_hours":34.58,"retries":4,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00008","text":"Billing statement question","status":"open","age_hours":16.2,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00008","text":"Cannot access account","status":"pending","age_hours":52.19,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00009","text":"Billing statement question","status":"pending","age_hours":39.89,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00009","text":"Password reset request","status":"pending","age_hours":54.12,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00009","text":"Billing statement question","status":"open","age_hours":69.82,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00010","text":"Service unavailable","status":"open","age_hours":40.89,"retries":3,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00010","text":"Application request failed","status":"open","age_hours":69.43,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00010","text":"Application request failed","status":"pending","age_hours":12.4,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00011","text":"Password reset request","status":"open","age_hours":42.59,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00011","text":"Billing statement question","status":"open","age_hours":67.84,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00011","text":"Password reset request","status":"pending","age_hours":61.61,"retries":1,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00012","text":"Application request failed","status":"pending","age_hours":18.97,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00012","text":"Application request failed","status":"open","age_hours":15.21,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00012","text":"Cannot access account","status":"pending","age_hours":1.98,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00013","text":"Cannot access account","status":"pending","age_hours":56.02,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00013","text":"Billing statement question","status":"pending","age_hours":62.45,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00013","text":"Password reset request","status":"open","age_hours":68.83,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00014","text":"Service unavailable","status":"pending","age_hours":18.89,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00014","text":"Service unavailable","status":"pending","age_hours":59.01,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00014","text":"Service unavailable","status":"open","age_hours":54.01,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00015","text":"Cannot access account","status":"pending","age_hours":45.1,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00015","text":"Application request failed","status":"pending","age_hours":9.16,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00015","text":"Password reset request","status":"open","age_hours":8.97,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00016","text":"Application request failed","status":"pending","age_hours":49.31,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00016","text":"Service unavailable","status":"open","age_hours":70.88,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00016","text":"Cannot access account","status":"pending","age_hours":31.38,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00017","text":"Service unavailable","status":"open","age_hours":54.73,"retries":1,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00017","text":"Service unavailable","status":"pending","age_hours":67.38,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00017","text":"Password reset request","status":"open","age_hours":4.74,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00018","text":"Billing statement question","status":"pending","age_hours":56.02,"retries":3,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00018","text":"Password reset request","status":"pending","age_hours":54.03,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00018","text":"Password reset request","status":"pending","age_hours":18.05,"retries":1,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00019","text":"Cannot access account","status":"pending","age_hours":24.12,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00019","text":"Service unavailable","status":"open","age_hours":27.23,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00019","text":"Cannot access account","status":"pending","age_hours":20.77,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00020","text":"Billing statement question","status":"pending","age_hours":53.53,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00020","text":"Service unavailable","status":"pending","age_hours":37.01,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00020","text":"Application request failed","status":"pending","age_hours":17.07,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00021","text":"Password reset request","status":"pending","age_hours":27.03,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00021","text":"Billing statement question","status":"open","age_hours":63.45,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00021","text":"Service unavailable","status":"pending","age_hours":4.33,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00022","text":"Service unavailable","status":"pending","age_hours":18.67,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00022","text":"Billing statement question","status":"open","age_hours":54.14,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00022","text":"Application request failed","status":"open","age_hours":53.07,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00023","text":"Password reset request","status":"open","age_hours":5.14,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00023","text":"Service unavailable","status":"pending","age_hours":56.31,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00023","text":"Cannot access account","status":"pending","age_hours":9.45,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00024","text":"Password reset request","status":"open","age_hours":27.25,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00024","text":"Password reset request","status":"pending","age_hours":66.95,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00024","text":"Cannot access account","status":"pending","age_hours":29.27,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00025","text":"Billing statement question","status":"pending","age_hours":35.76,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00025","text":"Billing statement question","status":"open","age_hours":18.47,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00025","text":"Cannot access account","status":"pending","age_hours":6.3,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00026","text":"Password reset request","status":"open","age_hours":37.25,"retries":4,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00026","text":"Cannot access account","status":"open","age_hours":51.06,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00026","text":"Application request failed","status":"pending","age_hours":21.21,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00027","text":"Service unavailable","status":"pending","age_hours":7.75,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00027","text":"Application request failed","status":"pending","age_hours":57.81,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00027","text":"Cannot access account","status":"pending","age_hours":43.27,"retries":0,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00028","text":"Billing statement question","status":"open","age_hours":61.31,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00028","text":"Password reset request","status":"pending","age_hours":67.58,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00028","text":"Billing statement question","status":"open","age_hours":39.43,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00029","text":"Application request failed","status":"open","age_hours":1.31,"retries":4,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00029","text":"Billing statement question","status":"pending","age_hours":34.28,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00029","text":"Application request failed","status":"open","age_hours":39.79,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00030","text":"Password reset request","status":"pending","age_hours":7.48,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00030","text":"Cannot access account","status":"pending","age_hours":62.68,"retries":0,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00030","text":"Cannot access account","status":"open","age_hours":52.19,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00031","text":"Cannot access account","status":"open","age_hours":48.76,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00031","text":"Service unavailable","status":"pending","age_hours":48.85,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00031","text":"Cannot access account","status":"open","age_hours":58.67,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00032","text":"Password reset request","status":"pending","age_hours":29.79,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00032","text":"Service unavailable","status":"open","age_hours":36.12,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00032","text":"Billing statement question","status":"pending","age_hours":62.36,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00033","text":"Billing statement question","status":"pending","age_hours":44.66,"retries":1,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00033","text":"Password reset request","status":"open","age_hours":26.3,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00033","text":"Cannot access account","status":"open","age_hours":17.95,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00034","text":"Application request failed","status":"open","age_hours":59.72,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00034","text":"Service unavailable","status":"open","age_hours":68.28,"retries":0,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00034","text":"Application request failed","status":"open","age_hours":50.44,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00035","text":"Application request failed","status":"pending","age_hours":42.18,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00035","text":"Application request failed","status":"open","age_hours":41.15,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00035","text":"Billing statement question","status":"pending","age_hours":32.69,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00036","text":"Cannot access account","status":"pending","age_hours":64.04,"retries":1,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00036","text":"Password reset request","status":"open","age_hours":7.16,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00036","text":"Cannot access account","status":"pending","age_hours":43.67,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00037","text":"Billing statement question","status":"pending","age_hours":69.27,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00037","text":"Password reset request","status":"open","age_hours":33.8,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00037","text":"Billing statement question","status":"pending","age_hours":22.42,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00038","text":"Application request failed","status":"pending","age_hours":36.61,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00038","text":"Application request failed","status":"open","age_hours":53.93,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00038","text":"Cannot access account","status":"open","age_hours":25.75,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00039","text":"Application request failed","status":"open","age_hours":16.37,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00039","text":"Service unavailable","status":"open","age_hours":70.47,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00039","text":"Cannot access account","status":"pending","age_hours":51.28,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00040","text":"Application request failed","status":"open","age_hours":37.42,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00040","text":"Cannot access account","status":"pending","age_hours":44.97,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00040","text":"Billing statement question","status":"pending","age_hours":59.31,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00041","text":"Billing statement question","status":"pending","age_hours":65.81,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00041","text":"Service unavailable","status":"pending","age_hours":33.03,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00041","text":"Service unavailable","status":"pending","age_hours":43.14,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00042","text":"Cannot access account","status":"pending","age_hours":50.81,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00042","text":"Application request failed","status":"pending","age_hours":2.69,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00042","text":"Cannot access account","status":"open","age_hours":26.1,"retries":0,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00043","text":"Cannot access account","status":"open","age_hours":58.47,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00043","text":"Service unavailable","status":"pending","age_hours":34.21,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00043","text":"Password reset request","status":"open","age_hours":69.15,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00044","text":"Password reset request","status":"open","age_hours":2.14,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00044","text":"Cannot access account","status":"pending","age_hours":29.73,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00044","text":"Application request failed","status":"pending","age_hours":38.31,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00045","text":"Application request failed","status":"pending","age_hours":69.42,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00045","text":"Password reset request","status":"pending","age_hours":18.99,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00045","text":"Cannot access account","status":"pending","age_hours":37.58,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00046","text":"Application request failed","status":"open","age_hours":0.64,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00046","text":"Cannot access account","status":"pending","age_hours":44.19,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00046","text":"Service unavailable","status":"open","age_hours":26.27,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00047","text":"Cannot access account","status":"open","age_hours":35.76,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00047","text":"Application request failed","status":"open","age_hours":62.08,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00047","text":"Service unavailable","status":"pending","age_hours":46.38,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00048","text":"Application request failed","status":"open","age_hours":40.98,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00048","text":"Application request failed","status":"open","age_hours":0.87,"retries":4,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00048","text":"Billing statement question","status":"pending","age_hours":48.54,"retries":0,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00049","text":"Service unavailable","status":"open","age_hours":55.35,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00049","text":"Service unavailable","status":"open","age_hours":57.44,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00049","text":"Application request failed","status":"pending","age_hours":30.38,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00050","text":"Service unavailable","status":"open","age_hours":36.31,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00050","text":"Application request failed","status":"open","age_hours":3.96,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00050","text":"Service unavailable","status":"open","age_hours":46.7,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00051","text":"Cannot access account","status":"open","age_hours":3.75,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00051","text":"Application request failed","status":"open","age_hours":35.45,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00051","text":"Service unavailable","status":"open","age_hours":32.55,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00052","text":"Application request failed","status":"open","age_hours":35.42,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00052","text":"Password reset request","status":"open","age_hours":14.2,"retries":0,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00052","text":"Application request failed","status":"open","age_hours":44.14,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00053","text":"Service unavailable","status":"open","age_hours":42.88,"retries":3,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00053","text":"Billing statement question","status":"pending","age_hours":14.57,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00053","text":"Billing statement question","status":"open","age_hours":66.13,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00054","text":"Password reset request","status":"pending","age_hours":64.85,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00054","text":"Application request failed","status":"open","age_hours":42.23,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00054","text":"Application request failed","status":"open","age_hours":68.68,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00055","text":"Password reset request","status":"open","age_hours":45.87,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00055","text":"Cannot access account","status":"pending","age_hours":14.05,"retries":4,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00055","text":"Application request failed","status":"pending","age_hours":33.48,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00056","text":"Billing statement question","status":"pending","age_hours":15.72,"retries":4,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00056","text":"Password reset request","status":"pending","age_hours":24.78,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00056","text":"Password reset request","status":"open","age_hours":67.91,"retries":1,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00057","text":"Billing statement question","status":"pending","age_hours":61.89,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00057","text":"Cannot access account","status":"open","age_hours":17.65,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00057","text":"Cannot access account","status":"pending","age_hours":67.56,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00058","text":"Cannot access account","status":"pending","age_hours":66.21,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00058","text":"Password reset request","status":"open","age_hours":60.27,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00058","text":"Billing statement question","status":"open","age_hours":50.65,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00059","text":"Password reset request","status":"open","age_hours":47.86,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00059","text":"Password reset request","status":"pending","age_hours":50.41,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00059","text":"Cannot access account","status":"open","age_hours":1.85,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00060","text":"Application request failed","status":"open","age_hours":16.22,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00060","text":"Service unavailable","status":"pending","age_hours":54.77,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00060","text":"Billing statement question","status":"open","age_hours":3.77,"retries":0,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00061","text":"Cannot access account","status":"open","age_hours":65.42,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00061","text":"Application request failed","status":"open","age_hours":46.67,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00061","text":"Password reset request","status":"open","age_hours":43.27,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00062","text":"Password reset request","status":"open","age_hours":54.27,"retries":4,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00062","text":"Application request failed","status":"open","age_hours":58.07,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00062","text":"Service unavailable","status":"open","age_hours":35.2,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00063","text":"Billing statement question","status":"open","age_hours":17.78,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00063","text":"Password reset request","status":"open","age_hours":29.2,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00063","text":"Billing statement question","status":"pending","age_hours":51.59,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00064","text":"Cannot access account","status":"open","age_hours":14.32,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00064","text":"Billing statement question","status":"open","age_hours":57.07,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00064","text":"Cannot access account","status":"pending","age_hours":22.09,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00065","text":"Application request failed","status":"open","age_hours":41.4,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00065","text":"Billing statement question","status":"pending","age_hours":36.6,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00065","text":"Application request failed","status":"pending","age_hours":47.02,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00066","text":"Billing statement question","status":"pending","age_hours":57.85,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00066","text":"Cannot access account","status":"pending","age_hours":20.69,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00066","text":"Application request failed","status":"pending","age_hours":4.31,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00067","text":"Cannot access account","status":"pending","age_hours":37.78,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00067","text":"Application request failed","status":"open","age_hours":25.38,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00067","text":"Application request failed","status":"pending","age_hours":71.19,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00068","text":"Application request failed","status":"open","age_hours":53.71,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00068","text":"Service unavailable","status":"pending","age_hours":22.88,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00068","text":"Cannot access account","status":"pending","age_hours":67.7,"retries":0,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00069","text":"Billing statement question","status":"pending","age_hours":24.47,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00069","text":"Billing statement question","status":"pending","age_hours":45.67,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00069","text":"Cannot access account","status":"open","age_hours":70.75,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00070","text":"Password reset request","status":"pending","age_hours":64.53,"retries":4,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00070","text":"Password reset request","status":"pending","age_hours":66.24,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00070","text":"Application request failed","status":"open","age_hours":66.29,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00071","text":"Service unavailable","status":"open","age_hours":41.06,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00071","text":"Password reset request","status":"pending","age_hours":19.57,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00071","text":"Billing statement question","status":"open","age_hours":31.14,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00072","text":"Service unavailable","status":"pending","age_hours":30.24,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00072","text":"Password reset request","status":"pending","age_hours":63.13,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00072","text":"Billing statement question","status":"pending","age_hours":61.3,"retries":5,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00073","text":"Application request failed","status":"open","age_hours":15.74,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00073","text":"Password reset request","status":"open","age_hours":32.35,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00073","text":"Application request failed","status":"open","age_hours":35.7,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00074","text":"Password reset request","status":"open","age_hours":62.88,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00074","text":"Billing statement question","status":"pending","age_hours":20.58,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00074","text":"Billing statement question","status":"pending","age_hours":6.09,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00075","text":"Password reset request","status":"open","age_hours":20.85,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00075","text":"Password reset request","status":"pending","age_hours":64.34,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00075","text":"Cannot access account","status":"open","age_hours":1.14,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00076","text":"Billing statement question","status":"pending","age_hours":32.62,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00076","text":"Cannot access account","status":"open","age_hours":47.5,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00076","text":"Cannot access account","status":"pending","age_hours":6.56,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00077","text":"Cannot access account","status":"pending","age_hours":41.85,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00077","text":"Service unavailable","status":"pending","age_hours":43.01,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00077","text":"Cannot access account","status":"pending","age_hours":47.84,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00078","text":"Application request failed","status":"open","age_hours":22.76,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00078","text":"Application request failed","status":"open","age_hours":66.9,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00078","text":"Password reset request","status":"pending","age_hours":38.67,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00079","text":"Billing statement question","status":"pending","age_hours":37.33,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00079","text":"Service unavailable","status":"open","age_hours":68.3,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00079","text":"Application request failed","status":"pending","age_hours":23.59,"retries":1,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00080","text":"Service unavailable","status":"pending","age_hours":3.47,"retries":3,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00080","text":"Application request failed","status":"pending","age_hours":32.27,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00080","text":"Application request failed","status":"open","age_hours":4.94,"retries":0,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00081","text":"Service unavailable","status":"pending","age_hours":16.88,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00081","text":"Application request failed","status":"open","age_hours":69.81,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00081","text":"Cannot access account","status":"open","age_hours":35.35,"retries":0,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00082","text":"Cannot access account","status":"pending","age_hours":26.63,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00082","text":"Billing statement question","status":"pending","age_hours":1.9,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00082","text":"Password reset request","status":"open","age_hours":30.53,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00083","text":"Password reset request","status":"open","age_hours":49.17,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00083","text":"Billing statement question","status":"pending","age_hours":0.16,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00083","text":"Password reset request","status":"pending","age_hours":64.81,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00084","text":"Cannot access account","status":"open","age_hours":48.49,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00084","text":"Billing statement question","status":"open","age_hours":8.1,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00084","text":"Service unavailable","status":"open","age_hours":68.91,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00085","text":"Password reset request","status":"open","age_hours":57.87,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00085","text":"Cannot access account","status":"open","age_hours":6.27,"retries":4,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00085","text":"Cannot access account","status":"pending","age_hours":7.67,"retries":0,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00086","text":"Password reset request","status":"open","age_hours":27.49,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00086","text":"Cannot access account","status":"open","age_hours":29.82,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00086","text":"Application request failed","status":"open","age_hours":56.67,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00087","text":"Billing statement question","status":"open","age_hours":51.15,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00087","text":"Service unavailable","status":"open","age_hours":51.02,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00087","text":"Password reset request","status":"open","age_hours":59.66,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00088","text":"Billing statement question","status":"pending","age_hours":7.26,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00088","text":"Service unavailable","status":"pending","age_hours":2.5,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00088","text":"Cannot access account","status":"pending","age_hours":11.39,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00089","text":"Billing statement question","status":"open","age_hours":53.67,"retries":4,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00089","text":"Password reset request","status":"open","age_hours":17.45,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00089","text":"Billing statement question","status":"open","age_hours":33.25,"retries":5,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00090","text":"Service unavailable","status":"open","age_hours":34.39,"retries":1,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00090","text":"Billing statement question","status":"pending","age_hours":33.33,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00090","text":"Password reset request","status":"pending","age_hours":55.32,"retries":5,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00091","text":"Billing statement question","status":"pending","age_hours":53.0,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00091","text":"Billing statement question","status":"pending","age_hours":60.02,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00091","text":"Cannot access account","status":"open","age_hours":16.14,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00092","text":"Service unavailable","status":"pending","age_hours":39.65,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00092","text":"Billing statement question","status":"pending","age_hours":56.34,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00092","text":"Password reset request","status":"pending","age_hours":54.64,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00093","text":"Service unavailable","status":"open","age_hours":28.66,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00093","text":"Service unavailable","status":"pending","age_hours":17.95,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00093","text":"Password reset request","status":"open","age_hours":22.21,"retries":5,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00094","text":"Cannot access account","status":"open","age_hours":55.64,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00094","text":"Password reset request","status":"open","age_hours":57.93,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00094","text":"Cannot access account","status":"pending","age_hours":35.24,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00095","text":"Application request failed","status":"pending","age_hours":52.81,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00095","text":"Service unavailable","status":"pending","age_hours":10.99,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00095","text":"Password reset request","status":"pending","age_hours":29.95,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00096","text":"Billing statement question","status":"pending","age_hours":42.23,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00096","text":"Cannot access account","status":"open","age_hours":13.23,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00096","text":"Service unavailable","status":"pending","age_hours":12.49,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00097","text":"Application request failed","status":"open","age_hours":51.93,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00097","text":"Billing statement question","status":"pending","age_hours":26.7,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00097","text":"Billing statement question","status":"pending","age_hours":60.31,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00098","text":"Billing statement question","status":"open","age_hours":49.12,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00098","text":"Application request failed","status":"pending","age_hours":4.73,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00098","text":"Application request failed","status":"pending","age_hours":15.78,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00099","text":"Service unavailable","status":"pending","age_hours":25.07,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00099","text":"Cannot access account","status":"open","age_hours":44.11,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00099","text":"Cannot access account","status":"open","age_hours":5.52,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00100","text":"Password reset request","status":"open","age_hours":14.76,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00100","text":"Cannot access account","status":"open","age_hours":20.04,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00100","text":"Billing statement question","status":"open","age_hours":69.89,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00101","text":"Application request failed","status":"pending","age_hours":50.92,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00101","text":"Cannot access account","status":"open","age_hours":53.5,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00101","text":"Service unavailable","status":"open","age_hours":46.66,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00102","text":"Password reset request","status":"open","age_hours":68.59,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00102","text":"Service unavailable","status":"pending","age_hours":1.04,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00102","text":"Password reset request","status":"pending","age_hours":66.61,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00103","text":"Cannot access account","status":"open","age_hours":47.82,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00103","text":"Password reset request","status":"open","age_hours":35.41,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00103","text":"Cannot access account","status":"pending","age_hours":48.62,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00104","text":"Cannot access account","status":"open","age_hours":17.57,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00104","text":"Billing statement question","status":"open","age_hours":70.23,"retries":0,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00104","text":"Cannot access account","status":"open","age_hours":11.78,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00105","text":"Billing statement question","status":"open","age_hours":70.94,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00105","text":"Application request failed","status":"open","age_hours":46.0,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00105","text":"Cannot access account","status":"open","age_hours":21.54,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00106","text":"Cannot access account","status":"open","age_hours":30.93,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00106","text":"Cannot access account","status":"pending","age_hours":40.68,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00106","text":"Cannot access account","status":"open","age_hours":40.41,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00107","text":"Billing statement question","status":"open","age_hours":31.26,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00107","text":"Billing statement question","status":"pending","age_hours":62.77,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00107","text":"Password reset request","status":"pending","age_hours":0.86,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00108","text":"Service unavailable","status":"open","age_hours":18.86,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00108","text":"Billing statement question","status":"open","age_hours":8.88,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00108","text":"Billing statement question","status":"open","age_hours":58.86,"retries":5,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00109","text":"Cannot access account","status":"open","age_hours":3.21,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00109","text":"Cannot access account","status":"open","age_hours":56.0,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00109","text":"Billing statement question","status":"pending","age_hours":53.06,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00110","text":"Application request failed","status":"pending","age_hours":57.32,"retries":1,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00110","text":"Cannot access account","status":"open","age_hours":22.26,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00110","text":"Billing statement question","status":"pending","age_hours":50.37,"retries":0,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00111","text":"Service unavailable","status":"open","age_hours":53.34,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00111","text":"Billing statement question","status":"pending","age_hours":35.19,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00111","text":"Service unavailable","status":"pending","age_hours":35.75,"retries":0,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00112","text":"Password reset request","status":"open","age_hours":31.23,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00112","text":"Application request failed","status":"open","age_hours":3.06,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00112","text":"Service unavailable","status":"pending","age_hours":64.66,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00113","text":"Password reset request","status":"open","age_hours":38.89,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00113","text":"Cannot access account","status":"open","age_hours":12.75,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00113","text":"Application request failed","status":"open","age_hours":28.29,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00114","text":"Application request failed","status":"pending","age_hours":12.85,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00114","text":"Application request failed","status":"pending","age_hours":65.23,"retries":4,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00114","text":"Password reset request","status":"open","age_hours":12.54,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00115","text":"Billing statement question","status":"pending","age_hours":2.43,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00115","text":"Application request failed","status":"open","age_hours":53.34,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00115","text":"Application request failed","status":"open","age_hours":18.2,"retries":1,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00116","text":"Password reset request","status":"pending","age_hours":20.49,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00116","text":"Application request failed","status":"pending","age_hours":47.69,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00116","text":"Billing statement question","status":"open","age_hours":13.3,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00117","text":"Password reset request","status":"pending","age_hours":51.66,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00117","text":"Cannot access account","status":"open","age_hours":62.37,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00117","text":"Service unavailable","status":"open","age_hours":4.41,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00118","text":"Cannot access account","status":"open","age_hours":13.81,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00118","text":"Service unavailable","status":"open","age_hours":0.5,"retries":4,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00118","text":"Service unavailable","status":"open","age_hours":48.38,"retries":1,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00119","text":"Service unavailable","status":"open","age_hours":4.71,"retries":1,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00119","text":"Cannot access account","status":"open","age_hours":6.84,"retries":0,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00119","text":"Password reset request","status":"open","age_hours":38.11,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00120","text":"Cannot access account","status":"open","age_hours":13.37,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00120","text":"Cannot access account","status":"pending","age_hours":38.55,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00120","text":"Cannot access account","status":"pending","age_hours":47.18,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00121","text":"Password reset request","status":"pending","age_hours":3.65,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00121","text":"Application request failed","status":"open","age_hours":4.12,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00121","text":"Service unavailable","status":"open","age_hours":56.9,"retries":1,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00122","text":"Cannot access account","status":"open","age_hours":2.95,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00122","text":"Cannot access account","status":"open","age_hours":3.84,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00122","text":"Password reset request","status":"open","age_hours":55.99,"retries":0,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00123","text":"Billing statement question","status":"open","age_hours":22.15,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00123","text":"Application request failed","status":"pending","age_hours":14.94,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00123","text":"Billing statement question","status":"open","age_hours":13.44,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00124","text":"Application request failed","status":"open","age_hours":37.59,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00124","text":"Application request failed","status":"pending","age_hours":36.03,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00124","text":"Cannot access account","status":"pending","age_hours":59.13,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00125","text":"Cannot access account","status":"open","age_hours":62.88,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00125","text":"Service unavailable","status":"open","age_hours":42.56,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00125","text":"Password reset request","status":"pending","age_hours":14.38,"retries":5,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00126","text":"Application request failed","status":"pending","age_hours":57.35,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00126","text":"Billing statement question","status":"open","age_hours":13.63,"retries":0,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00126","text":"Application request failed","status":"open","age_hours":46.97,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00127","text":"Billing statement question","status":"open","age_hours":8.6,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00127","text":"Password reset request","status":"open","age_hours":13.09,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00127","text":"Application request failed","status":"open","age_hours":67.61,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00128","text":"Cannot access account","status":"open","age_hours":3.8,"retries":4,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00128","text":"Password reset request","status":"pending","age_hours":20.08,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00128","text":"Service unavailable","status":"pending","age_hours":45.07,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00129","text":"Billing statement question","status":"pending","age_hours":8.93,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00129","text":"Password reset request","status":"pending","age_hours":35.79,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00129","text":"Application request failed","status":"pending","age_hours":39.71,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00130","text":"Password reset request","status":"open","age_hours":36.81,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00130","text":"Service unavailable","status":"open","age_hours":66.42,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00130","text":"Application request failed","status":"open","age_hours":68.23,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00131","text":"Service unavailable","status":"open","age_hours":22.12,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00131","text":"Application request failed","status":"pending","age_hours":0.25,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00131","text":"Application request failed","status":"pending","age_hours":13.62,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00132","text":"Cannot access account","status":"pending","age_hours":13.54,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00132","text":"Cannot access account","status":"open","age_hours":17.46,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00132","text":"Service unavailable","status":"open","age_hours":70.14,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00133","text":"Application request failed","status":"pending","age_hours":31.03,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00133","text":"Cannot access account","status":"pending","age_hours":49.48,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00133","text":"Billing statement question","status":"open","age_hours":33.88,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00134","text":"Billing statement question","status":"pending","age_hours":26.43,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00134","text":"Password reset request","status":"open","age_hours":42.37,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00134","text":"Application request failed","status":"pending","age_hours":19.43,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00135","text":"Service unavailable","status":"open","age_hours":19.1,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00135","text":"Service unavailable","status":"open","age_hours":39.28,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00135","text":"Cannot access account","status":"open","age_hours":19.98,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00136","text":"Billing statement question","status":"open","age_hours":48.84,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00136","text":"Service unavailable","status":"open","age_hours":5.96,"retries":0,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00136","text":"Service unavailable","status":"pending","age_hours":37.12,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00137","text":"Cannot access account","status":"pending","age_hours":46.59,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00137","text":"Password reset request","status":"pending","age_hours":48.9,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00137","text":"Password reset request","status":"pending","age_hours":57.63,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00138","text":"Billing statement question","status":"pending","age_hours":32.13,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00138","text":"Application request failed","status":"open","age_hours":29.87,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00138","text":"Service unavailable","status":"open","age_hours":37.56,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00139","text":"Cannot access account","status":"pending","age_hours":58.22,"retries":1,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00139","text":"Service unavailable","status":"open","age_hours":52.28,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00139","text":"Cannot access account","status":"open","age_hours":47.78,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00140","text":"Cannot access account","status":"open","age_hours":5.42,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00140","text":"Billing statement question","status":"open","age_hours":3.07,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00140","text":"Cannot access account","status":"open","age_hours":52.46,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00141","text":"Cannot access account","status":"pending","age_hours":16.18,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00141","text":"Cannot access account","status":"pending","age_hours":6.13,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00141","text":"Service unavailable","status":"pending","age_hours":46.14,"retries":0,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00142","text":"Service unavailable","status":"pending","age_hours":14.48,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00142","text":"Application request failed","status":"pending","age_hours":53.11,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00142","text":"Billing statement question","status":"pending","age_hours":43.18,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00143","text":"Billing statement question","status":"pending","age_hours":48.54,"retries":4,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00143","text":"Application request failed","status":"pending","age_hours":28.87,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00143","text":"Billing statement question","status":"open","age_hours":38.75,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00144","text":"Application request failed","status":"pending","age_hours":29.23,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00144","text":"Cannot access account","status":"open","age_hours":56.75,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00144","text":"Application request failed","status":"pending","age_hours":1.84,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00145","text":"Cannot access account","status":"open","age_hours":0.05,"retries":3,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00145","text":"Password reset request","status":"pending","age_hours":35.41,"retries":4,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00145","text":"Password reset request","status":"pending","age_hours":51.7,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00146","text":"Application request failed","status":"open","age_hours":17.96,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00146","text":"Cannot access account","status":"pending","age_hours":43.92,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00146","text":"Cannot access account","status":"open","age_hours":59.93,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00147","text":"Password reset request","status":"pending","age_hours":18.01,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00147","text":"Application request failed","status":"open","age_hours":46.64,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00147","text":"Service unavailable","status":"pending","age_hours":32.31,"retries":0,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00148","text":"Password reset request","status":"pending","age_hours":10.98,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00148","text":"Password reset request","status":"pending","age_hours":35.84,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00148","text":"Password reset request","status":"open","age_hours":20.76,"retries":5,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00149","text":"Billing statement question","status":"open","age_hours":41.4,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00149","text":"Service unavailable","status":"pending","age_hours":15.16,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00149","text":"Billing statement question","status":"open","age_hours":44.76,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00150","text":"Password reset request","status":"pending","age_hours":27.03,"retries":3,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00150","text":"Billing statement question","status":"open","age_hours":25.92,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00150","text":"Password reset request","status":"pending","age_hours":5.65,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00151","text":"Cannot access account","status":"pending","age_hours":65.14,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00151","text":"Password reset request","status":"pending","age_hours":25.63,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00151","text":"Password reset request","status":"open","age_hours":48.85,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00152","text":"Application request failed","status":"open","age_hours":39.16,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00152","text":"Application request failed","status":"open","age_hours":59.9,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00152","text":"Password reset request","status":"open","age_hours":37.18,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00153","text":"Billing statement question","status":"open","age_hours":32.75,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00153","text":"Cannot access account","status":"open","age_hours":28.87,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00153","text":"Password reset request","status":"open","age_hours":5.4,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00154","text":"Billing statement question","status":"open","age_hours":52.42,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00154","text":"Service unavailable","status":"pending","age_hours":49.06,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00154","text":"Cannot access account","status":"open","age_hours":24.86,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00155","text":"Service unavailable","status":"pending","age_hours":13.58,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00155","text":"Application request failed","status":"open","age_hours":59.58,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00155","text":"Billing statement question","status":"open","age_hours":12.09,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00156","text":"Billing statement question","status":"pending","age_hours":42.69,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00156","text":"Password reset request","status":"open","age_hours":9.33,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00156","text":"Application request failed","status":"pending","age_hours":60.39,"retries":0,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00157","text":"Cannot access account","status":"open","age_hours":40.08,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00157","text":"Cannot access account","status":"pending","age_hours":3.58,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00157","text":"Cannot access account","status":"pending","age_hours":8.52,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00158","text":"Application request failed","status":"pending","age_hours":18.7,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00158","text":"Application request failed","status":"open","age_hours":24.54,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00158","text":"Password reset request","status":"open","age_hours":0.86,"retries":5,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00159","text":"Billing statement question","status":"open","age_hours":59.02,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00159","text":"Password reset request","status":"pending","age_hours":39.34,"retries":2,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00159","text":"Billing statement question","status":"pending","age_hours":29.26,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00160","text":"Password reset request","status":"pending","age_hours":38.92,"retries":3,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00160","text":"Cannot access account","status":"pending","age_hours":21.77,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00160","text":"Application request failed","status":"open","age_hours":31.71,"retries":5,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00161","text":"Cannot access account","status":"open","age_hours":14.3,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00161","text":"Application request failed","status":"pending","age_hours":42.96,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00161","text":"Service unavailable","status":"open","age_hours":55.01,"retries":1,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00162","text":"Service unavailable","status":"pending","age_hours":22.27,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00162","text":"Cannot access account","status":"pending","age_hours":17.84,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00162","text":"Service unavailable","status":"open","age_hours":18.16,"retries":1,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00163","text":"Password reset request","status":"pending","age_hours":49.97,"retries":1,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00163","text":"Service unavailable","status":"pending","age_hours":54.44,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00163","text":"Application request failed","status":"open","age_hours":19.01,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00164","text":"Service unavailable","status":"open","age_hours":30.25,"retries":3,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00164","text":"Password reset request","status":"open","age_hours":43.27,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00164","text":"Billing statement question","status":"open","age_hours":51.13,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00165","text":"Password reset request","status":"pending","age_hours":63.46,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00165","text":"Billing statement question","status":"pending","age_hours":28.0,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00165","text":"Application request failed","status":"open","age_hours":58.65,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00166","text":"Billing statement question","status":"pending","age_hours":11.49,"retries":4,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00166","text":"Password reset request","status":"pending","age_hours":40.08,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00166","text":"Cannot access account","status":"open","age_hours":51.87,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00167","text":"Application request failed","status":"pending","age_hours":58.73,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00167","text":"Billing statement question","status":"open","age_hours":55.85,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00167","text":"Application request failed","status":"pending","age_hours":49.38,"retries":3,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00168","text":"Password reset request","status":"open","age_hours":48.85,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00168","text":"Billing statement question","status":"pending","age_hours":46.84,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00168","text":"Cannot access account","status":"open","age_hours":17.93,"retries":0,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00169","text":"Cannot access account","status":"open","age_hours":38.26,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00169","text":"Billing statement question","status":"open","age_hours":60.37,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00169","text":"Application request failed","status":"open","age_hours":41.79,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00170","text":"Service unavailable","status":"pending","age_hours":18.84,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00170","text":"Service unavailable","status":"pending","age_hours":68.53,"retries":1,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00170","text":"Service unavailable","status":"open","age_hours":6.31,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00171","text":"Billing statement question","status":"open","age_hours":6.5,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00171","text":"Cannot access account","status":"pending","age_hours":55.44,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00171","text":"Cannot access account","status":"pending","age_hours":28.32,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00172","text":"Application request failed","status":"open","age_hours":67.38,"retries":1,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00172","text":"Service unavailable","status":"pending","age_hours":58.09,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00172","text":"Cannot access account","status":"open","age_hours":67.0,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00173","text":"Password reset request","status":"open","age_hours":24.08,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00173","text":"Billing statement question","status":"pending","age_hours":52.4,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00173","text":"Service unavailable","status":"open","age_hours":53.95,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00174","text":"Service unavailable","status":"open","age_hours":38.33,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00174","text":"Application request failed","status":"open","age_hours":42.29,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00174","text":"Service unavailable","status":"open","age_hours":47.08,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00175","text":"Billing statement question","status":"pending","age_hours":50.79,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00175","text":"Billing statement question","status":"pending","age_hours":41.18,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00175","text":"Service unavailable","status":"pending","age_hours":21.11,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00176","text":"Service unavailable","status":"pending","age_hours":11.34,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00176","text":"Cannot access account","status":"pending","age_hours":8.18,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00176","text":"Billing statement question","status":"pending","age_hours":31.75,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00177","text":"Cannot access account","status":"pending","age_hours":5.66,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00177","text":"Billing statement question","status":"open","age_hours":24.64,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00177","text":"Password reset request","status":"open","age_hours":39.89,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00178","text":"Billing statement question","status":"open","age_hours":28.05,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00178","text":"Cannot access account","status":"pending","age_hours":11.41,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00178","text":"Cannot access account","status":"pending","age_hours":28.4,"retries":5,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00179","text":"Billing statement question","status":"open","age_hours":56.44,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00179","text":"Service unavailable","status":"pending","age_hours":36.12,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00179","text":"Application request failed","status":"open","age_hours":34.16,"retries":0,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00180","text":"Cannot access account","status":"open","age_hours":26.59,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00180","text":"Cannot access account","status":"pending","age_hours":31.21,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00180","text":"Application request failed","status":"open","age_hours":1.7,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00181","text":"Service unavailable","status":"open","age_hours":70.6,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00181","text":"Password reset request","status":"pending","age_hours":40.41,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00181","text":"Application request failed","status":"open","age_hours":11.97,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00182","text":"Billing statement question","status":"open","age_hours":13.44,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00182","text":"Cannot access account","status":"pending","age_hours":58.26,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00182","text":"Application request failed","status":"open","age_hours":23.37,"retries":0,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00183","text":"Cannot access account","status":"pending","age_hours":26.27,"retries":0,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00183","text":"Password reset request","status":"pending","age_hours":13.05,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00183","text":"Cannot access account","status":"pending","age_hours":58.81,"retries":2,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00184","text":"Cannot access account","status":"pending","age_hours":0.05,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00184","text":"Password reset request","status":"pending","age_hours":40.38,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00184","text":"Cannot access account","status":"pending","age_hours":60.5,"retries":0,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00185","text":"Service unavailable","status":"open","age_hours":57.33,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00185","text":"Password reset request","status":"open","age_hours":11.01,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00185","text":"Application request failed","status":"open","age_hours":38.85,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00186","text":"Billing statement question","status":"open","age_hours":23.77,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00186","text":"Service unavailable","status":"pending","age_hours":33.81,"retries":0,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00186","text":"Cannot access account","status":"pending","age_hours":62.73,"retries":5,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00187","text":"Service unavailable","status":"open","age_hours":23.34,"retries":1,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00187","text":"Service unavailable","status":"pending","age_hours":7.95,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00187","text":"Service unavailable","status":"pending","age_hours":1.72,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00188","text":"Password reset request","status":"pending","age_hours":4.5,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00188","text":"Cannot access account","status":"pending","age_hours":61.71,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00188","text":"Billing statement question","status":"open","age_hours":26.02,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00189","text":"Password reset request","status":"open","age_hours":41.45,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00189","text":"Application request failed","status":"pending","age_hours":56.02,"retries":0,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00189","text":"Service unavailable","status":"open","age_hours":15.59,"retries":1,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00190","text":"Billing statement question","status":"open","age_hours":53.47,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00190","text":"Billing statement question","status":"pending","age_hours":43.05,"retries":2,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00190","text":"Password reset request","status":"pending","age_hours":39.88,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00191","text":"Billing statement question","status":"pending","age_hours":18.2,"retries":5,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00191","text":"Application request failed","status":"open","age_hours":12.28,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00191","text":"Billing statement question","status":"pending","age_hours":34.75,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00192","text":"Password reset request","status":"pending","age_hours":12.88,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00192","text":"Billing statement question","status":"pending","age_hours":15.38,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00192","text":"Password reset request","status":"open","age_hours":33.54,"retries":0,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00193","text":"Service unavailable","status":"open","age_hours":24.04,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00193","text":"Password reset request","status":"pending","age_hours":15.07,"retries":5,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00193","text":"Billing statement question","status":"pending","age_hours":51.01,"retries":3,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00194","text":"Password reset request","status":"pending","age_hours":68.91,"retries":0,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00194","text":"Service unavailable","status":"pending","age_hours":20.68,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00194","text":"Billing statement question","status":"pending","age_hours":41.11,"retries":0,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00195","text":"Cannot access account","status":"open","age_hours":58.61,"retries":2,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00195","text":"Password reset request","status":"open","age_hours":60.84,"retries":5,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00195","text":"Cannot access account","status":"open","age_hours":2.51,"retries":2,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00196","text":"Service unavailable","status":"pending","age_hours":19.88,"retries":4,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00196","text":"Cannot access account","status":"open","age_hours":63.16,"retries":4,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00196","text":"Application request failed","status":"pending","age_hours":57.48,"retries":4,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00197","text":"Service unavailable","status":"open","age_hours":33.86,"retries":1,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00197","text":"Service unavailable","status":"pending","age_hours":67.09,"retries":3,"is_urgent":1}
+{"tenant_id":"t3","ticket_id":"T-00197","text":"Service unavailable","status":"open","age_hours":2.12,"retries":1,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00198","text":"Billing statement question","status":"pending","age_hours":41.86,"retries":3,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00198","text":"Billing statement question","status":"open","age_hours":65.81,"retries":1,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00198","text":"Billing statement question","status":"pending","age_hours":37.35,"retries":4,"is_urgent":0}
+{"tenant_id":"t1","ticket_id":"T-00199","text":"Cannot access account","status":"open","age_hours":3.5,"retries":5,"is_urgent":1}
+{"tenant_id":"t2","ticket_id":"T-00199","text":"Password reset request","status":"pending","age_hours":13.58,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00199","text":"Billing statement question","status":"open","age_hours":62.06,"retries":5,"is_urgent":1}
+{"tenant_id":"t1","ticket_id":"T-00200","text":"Billing statement question","status":"open","age_hours":59.19,"retries":2,"is_urgent":0}
+{"tenant_id":"t2","ticket_id":"T-00200","text":"Password reset request","status":"pending","age_hours":9.92,"retries":3,"is_urgent":0}
+{"tenant_id":"t3","ticket_id":"T-00200","text":"Application request failed","status":"open","age_hours":29.97,"retries":3,"is_urgent":1}

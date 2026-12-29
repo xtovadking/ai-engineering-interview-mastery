@@ -1,0 +1,9 @@
+{"tenant_id":"t1","document_id":"policy-01","revision":"r1","text":"For account access issues, ask the customer to use the approved password reset process. Escalate if access is not restored."}
+{"tenant_id":"t1","document_id":"policy-02","revision":"r1","text":"For billing statement questions, verify the invoice period and line items. Send disputed charges to the billing review team."}
+{"tenant_id":"t1","document_id":"policy-03","revision":"r1","text":"For service unavailable incidents, check the approved service status dashboard. Escalate confirmed widespread outages to the incident response team."}
+{"tenant_id":"t1","document_id":"policy-04","revision":"r1","text":"For refund requests, review the eligibility policy and payment records. Staff authorization is required before approving any refund."}
+{"tenant_id":"t1","document_id":"policy-05","revision":"r1","text":"Prioritize urgent incidents when customers report repeated application failures. Record retry counts and ticket age. Escalate critical incidents to the designated response team. Never close an unresolved incident without staff approval and documented evidence."}
+{"tenant_id":"t1","document_id":"policy-06","revision":"r1","text":"Never request customer passwords or recovery codes. Escalate suspected account compromise to the security team and use approved identity verification procedures."}
+{"tenant_id":"t2","document_id":"policy-01","revision":"r1","text":"Account access issues require assistance from the tenant two administrator. Do not use the tenant one password reset procedure."}
+{"tenant_id":"t2","document_id":"policy-02","revision":"r1","text":"Billing inquiries for tenant two are handled by a dedicated finance team. Internal account numbers must remain confidential."}
+{"tenant_id":"t2","document_id":"private-02","revision":"r1","text":"Private tenant two incident escalation instructions are visible only to authorized members of tenant two."}
