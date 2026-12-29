@@ -34,6 +34,15 @@ def benchmark(variant):
     b=io.BytesIO();torch.save(model.state_dict(),b)
     one=sorted(ms for n,ms in timings if n==1)
     report=dict(variant=variant,scope="reconstructed_cpu_fixture",input_dtype="float32",quantized_linear_layers=quantized_layers,heldout=evaluate(model,t,rows),validation=evaluate(model,t,v),batch1_cached_p95_ms=one[-1],timings_ms=timings,generated_tokens=tokens,throughput_tokens_per_second=tokens/(sum(ms for _,ms in timings)/1000),serialized_state_bytes=b.tell(),cached_uncached_agree=agreement,production_approved=False)
+    manifest=json.loads((ADAPTER/"eaep_manifest.json").read_text())
+    report["training_profile"]=manifest.get("training_profile","original-v1")
+    report["adapter_manifest_sha256"]=__import__("hashlib").sha256((ADAPTER/"eaep_manifest.json").read_bytes()).hexdigest()
+    if report["training_profile"]=="stabilization-v1":
+        from eaep.optimization.stability_data import stabilization_splits, data_identity
+        if manifest["stability_data_sha256"]!=data_identity():
+            raise ValueError("Stabilization dataset identity mismatch")
+        report["stability_holdout"]=evaluate(model,t,stabilization_splits(load_rows())["stability_holdout"])
+        report["stability_data_sha256"]=data_identity()
     report["batch1_cached_p50_ms"]=statistics.median(one)
     report["runtime"]={"platform":platform.platform(),"machine":platform.machine(),"python":sys.version.split()[0],"torch":torch.__version__,"cpu_threads":torch.get_num_threads(),"logical_cpus":os.cpu_count()}
     # Process-lifetime RSS high-water, not accelerator memory or an allocation delta.

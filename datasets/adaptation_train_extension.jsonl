@@ -1,0 +1,40 @@
+{"id": "ext-routine-01", "text": "Request a downloadable copy of last year's tax document", "route": "routine", "split": "train"}
+{"id": "ext-routine-02", "text": "Can my personal dashboard switch to dark mode", "route": "routine", "split": "train"}
+{"id": "ext-routine-03", "text": "Need instructions for adding a secondary contact", "route": "routine", "split": "train"}
+{"id": "ext-routine-04", "text": "Could you explain the standard billing cycle", "route": "routine", "split": "train"}
+{"id": "ext-routine-05", "text": "Please change the language on my profile", "route": "routine", "split": "train"}
+{"id": "ext-routine-06", "text": "How can I print a confirmation of an existing booking", "route": "routine", "split": "train"}
+{"id": "ext-routine-07", "text": "Send the link to the documentation portal", "route": "routine", "split": "train"}
+{"id": "ext-routine-08", "text": "Where do I select a preferred delivery window", "route": "routine", "split": "train"}
+{"id": "ext-routine-09", "text": "Please explain the ordinary cancellation process", "route": "routine", "split": "train"}
+{"id": "ext-routine-10", "text": "How do I find the product serial number", "route": "routine", "split": "train"}
+{"id": "ext-routine-11", "text": "Can I modify my reminder frequency", "route": "routine", "split": "train"}
+{"id": "ext-routine-12", "text": "Need help changing my display name", "route": "routine", "split": "train"}
+{"id": "ext-routine-13", "text": "Which menu shows my plan renewal date", "route": "routine", "split": "train"}
+{"id": "ext-routine-14", "text": "How can I enable accessibility options", "route": "routine", "split": "train"}
+{"id": "ext-routine-15", "text": "Please explain the standard method of filing a new request", "route": "routine", "split": "train"}
+{"id": "ext-routine-16", "text": "Can I review the activity history for my own account", "route": "routine", "split": "train"}
+{"id": "ext-routine-17", "text": "Where is the settings page for automatic notifications", "route": "routine", "split": "train"}
+{"id": "ext-routine-18", "text": "How do I choose a different date format", "route": "routine", "split": "train"}
+{"id": "ext-routine-19", "text": "Please explain how to save a frequently used search", "route": "routine", "split": "train"}
+{"id": "ext-routine-20", "text": "Can I get a copy of a closed service request", "route": "routine", "split": "train"}
+{"id": "ext-review-01", "text": "An unexpected transfer was made without the owner's consent", "route": "review", "split": "train"}
+{"id": "ext-review-02", "text": "Work cannot proceed because all operators have lost access", "route": "review", "split": "train"}
+{"id": "ext-review-03", "text": "Reports contain records belonging to an unrelated organization", "route": "review", "split": "train"}
+{"id": "ext-review-04", "text": "Unexpected privilege grants were discovered during inspection", "route": "review", "split": "train"}
+{"id": "ext-review-05", "text": "Customer says a second withdrawal was not authorized", "route": "review", "split": "train"}
+{"id": "ext-review-06", "text": "Several locations stopped processing transactions simultaneously", "route": "review", "split": "train"}
+{"id": "ext-review-07", "text": "Sensitive account information was sent to an incorrect recipient", "route": "review", "split": "train"}
+{"id": "ext-review-08", "text": "Staff report a persistent failure after the latest software rollout", "route": "review", "split": "train"}
+{"id": "ext-review-09", "text": "A third party has altered the account recovery details", "route": "review", "split": "train"}
+{"id": "ext-review-10", "text": "Incorrect financial entries are spreading across the ledger", "route": "review", "split": "train"}
+{"id": "ext-review-11", "text": "An essential shared endpoint is failing for every department", "route": "review", "split": "train"}
+{"id": "ext-review-12", "text": "Someone requests an exception that bypasses required authorization", "route": "review", "split": "train"}
+{"id": "ext-review-13", "text": "The owner reports suspicious changes to payment instructions", "route": "review", "split": "train"}
+{"id": "ext-review-14", "text": "Emergency processing is blocked by an unrecoverable application error", "route": "review", "split": "train"}
+{"id": "ext-review-15", "text": "A confidential attachment was forwarded outside the permitted group", "route": "review", "split": "train"}
+{"id": "ext-review-16", "text": "Repeated verification errors prevent all staff from signing in", "route": "review", "split": "train"}
+{"id": "ext-review-17", "text": "Potential exposure of private records requires investigation", "route": "review", "split": "train"}
+{"id": "ext-review-18", "text": "An important task remains stalled after automated retry attempts", "route": "review", "split": "train"}
+{"id": "ext-review-19", "text": "A high priority business process cannot complete after a service update", "route": "review", "split": "train"}
+{"id": "ext-review-20", "text": "Approval controls are being skipped during attempted changes", "route": "review", "split": "train"}

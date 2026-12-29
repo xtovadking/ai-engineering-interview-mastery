@@ -47,5 +47,26 @@
     "rows": 8,
     "origin": "new reconstructed synthetic EAEP fixture; not historical lost dataset",
     "existing_manifest": "eval_golden.manifest.json"
+  },
+  {
+    "file": "adaptation_train_extension.jsonl",
+    "sha256": "7fffb9bef4337273f0de781b87653366b3b2bb045b41a432a09ebf7cd534d992",
+    "rows": 40,
+    "origin": "original synthetic training-only extension; no validation/test rows are used as training",
+    "existing_manifest": "adaptation_train_extension.manifest.json"
+  },
+  {
+    "file": "adaptation_stability_holdout.jsonl",
+    "sha256": "3cf510c17b304812ebbf678b0566e47af2b44154c40f8e04023d5b95fc795c59",
+    "rows": 16,
+    "origin": "new synthetic evaluation set fixed before candidate execution; not independent human-labeled or production data",
+    "existing_manifest": "adaptation_stability_holdout.manifest.json"
+  },
+  {
+    "file": "judge_stability_holdout.jsonl",
+    "sha256": "390a6da08f34365eaa8c3a5d557e01dd7ec48c51c686e324053a2d8784dcdc4f",
+    "rows": 20,
+    "origin": "new synthetic held-out checks fixed before inference; not independently human-labeled",
+    "existing_manifest": "judge_stability_holdout.manifest.json"
   }
 ]

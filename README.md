@@ -9,6 +9,8 @@ The Enterprise AI Engineering Platform is a fictional multi-tenant support-ticke
 
 [Kindle](https://www.amazon.com/dp/B0HWDXCFSX) · [Paperback](https://www.amazon.com/dp/B0HY8VVJDN) · [Hardcover](https://www.amazon.com/dp/B0HY99BQKB)
 
+This development branch includes an additional [stabilization candidate](STABILIZATION.md). It does not replace the published first-edition archive.
+
 ## Installation and usage
 
 From the extracted root, use Python 3.12.16. Linux/macOS:

@@ -16,3 +16,5 @@ Reconstructed fixtures: datasets/adaptation.jsonl and datasets/eval_golden.jsonl
 29 December 2026 additional pinned model-card checks: SmolLM2-135M-Instruct lists Apache-2.0, and the referenced LAION CLIP revision lists MIT. Only the model references and original synthetic fixtures are included, not pretrained weights, LAION training images or a broad redistribution grant. Model-card license tags are not a training-data clearance.
 - https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/tree/12fd25f77366fa6b3b4b768ec3050bf629380bac
 - https://huggingface.co/laion/CLIP-ViT-B-32-laion2B-s34B-b79K/tree/1a25a446712ba5ee05982a381eed697ef9b435cf
+
+Stabilization candidate: cross-encoder/nli-deberta-v3-small, revision fa2804872c3b4bd748f38c0185cc85775361e735, Apache-2.0 as declared by the model card. Downloaded weights are not bundled; see STABILIZATION.md for limitations. Model card: https://huggingface.co/cross-encoder/nli-deberta-v3-small/tree/fa2804872c3b4bd748f38c0185cc85775361e735

@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "rows": 20,
+  "sha256": "390a6da08f34365eaa8c3a5d557e01dd7ec48c51c686e324053a2d8784dcdc4f",
+  "source": "new synthetic held-out checks fixed before inference; not independently human-labeled"
+}

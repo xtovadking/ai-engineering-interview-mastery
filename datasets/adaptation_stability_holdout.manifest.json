@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "rows": 16,
+  "sha256": "3cf510c17b304812ebbf678b0566e47af2b44154c40f8e04023d5b95fc795c59",
+  "source": "new synthetic evaluation set fixed before candidate execution; not independent human-labeled or production data"
+}

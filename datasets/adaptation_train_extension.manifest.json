@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "rows": 40,
+  "sha256": "7fffb9bef4337273f0de781b87653366b3b2bb045b41a432a09ebf7cd534d992",
+  "source": "original synthetic training-only extension; no validation/test rows are used as training"
+}
