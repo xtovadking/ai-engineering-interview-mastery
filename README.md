@@ -107,3 +107,9 @@ Download the attached `ai-engineering-interview-mastery-eaep-v1.0.0.zip` and rel
 Original edition-specific release retained for readers following the printed book: https://github.com/xtovadking/ai-engineering-interview-mastery/releases/tag/v0.2.6-first-edition — original attached `ai-engineering-interview-mastery-eaep-v0.2.6-first-edition.zip` (original SHA-256 `3aced9925c8cefe7222a5bcc73d7cba93a494247dca4cb80498383d97e224b5c`). Neither the original archive nor the printed-book instructions is replaced. This is an individual-study resource, not a production-ready system or a general open-source licensing grant.
 
 Report reproducible issues through GitHub Issues using the repository Issues tab: include section/challenge ID, Python/platform, sanitized command and traceback, and expected versus observed behavior. Never include API tokens, actual customer data, full manuscript pages or confidential employer materials. See USAGE.md for approved educational-use terms and THIRD_PARTY_NOTICES.md for independent third-party terms.
+
+## XTOV Engineering Newsletter
+
+Build Better AI Systems. Join our free weekly newsletter for practical AI engineering, intelligent automation, data engineering, AI agents, and production-ready systems.
+
+**[Subscribe for free](https://xtov-engineering.kit.com/newsletter)** · [Visit the newsletter website](https://xtov-engineering.kit.com/profile)
